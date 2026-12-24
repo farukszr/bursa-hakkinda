@@ -52,7 +52,6 @@ function ikiRenk(baslik) {
   const n = iki && iki < s.length ? iki : Math.ceil(s.length * 0.62);
   return `<span>${e(s.slice(0, n).join(' '))}</span>${n < s.length ? ` <span class="vur">${e(s.slice(n).join(' '))}</span>` : ''}`;
 }
-const fotoNotu = (f) => `${dis(f.sayfa, e(f.yazar))}, ${f.lisansUrl ? dis(f.lisansUrl, e(f.lisans)) : e(f.lisans)}, kırpılmıştır`;
 
 export function siteUret({ ayarlar, gruplar, mansetler, ayniOlay, bilgi, simdi }) {
   const adres = ayarlar.siteAdresi.replace(/\/+$/, '');
@@ -154,7 +153,7 @@ ${l.length ? `<section class="kutu"><h2><a href="${kok}son-dakika.html">Son habe
   // Video bağlantısı YouTube'a gider; JavaScript açıksa sayfadan çıkmadan oynar (site.js).
   const videoKarti = (v, sinif = '') => `<a class="video ${sinif}" href="https://www.youtube.com/${v.kisa ? 'shorts/' : 'watch?v='}${v.id}" data-video="${v.id}"${v.kisa ? ' data-dik' : ''} target="_blank" rel="noopener"><div class="resim"><img src="https://i.ytimg.com/vi/${v.id}/${v.kisa ? 'oar2' : 'hqdefault'}.jpg" width="${v.kisa ? 360 : 480}" height="${v.kisa ? 640 : 360}" loading="lazy" decoding="async" alt="">${IKON.oynat}</div><div><h3>${e(v.baslik)}</h3><small>${e(v.kanal)} · ${zaman(v.zaman)}</small></div></a>`;
 
-  const fotoOge = (f, icerik) => `<a href="${e(f.url)}" data-foto="${e(`${f.alt}. Fotoğraf: ${f.yazar}, ${f.lisans}`)}">${icerik}</a>`;
+  const fotoOge = (f, icerik) => `<a href="${e(f.url)}" data-foto="${e(f.alt)}">${icerik}</a>`;
 
   // Günlük bilgi haberlerinden aranan konudaki en yenisine, yoksa bölümün sayfasına gider.
   function gunlukLink(kok, desen) {
@@ -438,7 +437,7 @@ ${h.ozet ? `<p class="spot">${e(h.ozet)}</p>` : ''}
 </div></div>
 <div class="bant"><div class="ic iki"><div><article class="haber kutulu">
 <div class="devam"><p>Haberin tamamı <b>${e(ilk.ad)}</b> sitesinde.</p>${dis(ilk.link, 'Haberin tamamını oku', 'dugme')}${h.kaynaklar.length > 1 ? `<p class="diger">Bu haberi yazan diğer gazeteler: ${h.kaynaklar.slice(1).map((x) => dis(x.link, e(x.ad))).join(', ')}</p>` : ''}</div>
-${f ? `<figure><div>${img(f, { buyuk: true, ilk: true, alt: f.alt })}</div><figcaption>Arşiv: ${e(f.alt)}. Fotoğraf: ${fotoNotu(f)}</figcaption></figure>` : `<figure><div>${kapak(h)}</div></figure>`}
+${f ? `<figure><div>${img(f, { buyuk: true, ilk: true, alt: f.alt })}</div></figure>` : `<figure><div>${kapak(h)}</div></figure>`}
 ${h.ilceler.length ? `<div class="cipler">${h.ilceler.map((i) => `<a href="../ilce/${ILCELER[i]}.html">${e(i)} haberleri</a>`).join('')}</div>` : ''}
 ${ilgili.length ? `<section class="bolum">${bolumBasi('İlgili haberler')}<div class="kartlar">${ilgili.map((x) => k.kart(x)).join('')}</div></section>` : ''}
 </article>${secki.length ? `<section class="secki" aria-label="Seçilen haberler">${secki.map((x) => `<a href="${k.haberLinki(x)}"><div class="resim">${k.resim(x)}</div><div><small>Bunu da oku</small><h3>${e(x.baslik)}</h3></div></a>`).join('')}</section>` : ''}</div><aside aria-label="Son haberler">${sonHaberler('../', k, h)}</aside></div></div>`;
@@ -462,11 +461,10 @@ ${ilgili.length ? `<section class="bolum">${bolumBasi('İlgili haberler')}<div c
       const f = fotoBul(r.foto);
       const id = (i) => `bolum-${i + 1}`;
       const govde = `<article class="yazi"><header class="kapak buyuk">${img(f, { buyuk: true, ilk: true, alt: f.alt })}<div><h1>${e(r.baslik)}</h1><p>${e(r.kisa)}</p></div></header>
-<p class="fotonot">Fotoğraf: ${e(f.alt)}, ${fotoNotu(f)}</p>
 <div class="iki"><div class="kutulu metin"><p class="spot">${e(r.giris)}</p>
 ${r.bolumler.map((b, i) => {
     const g = b.foto && fotoBul(b.foto);
-    return `<section id="${id(i)}"><h2>${e(b.baslik)}</h2>${g ? `<figure><div>${img(g, { buyuk: true, alt: g.alt })}</div><figcaption>${e(g.alt)}. Fotoğraf: ${fotoNotu(g)}</figcaption></figure>` : ''}${b.metin.map((p) => `<p>${e(p)}</p>`).join('')}${b.ilce ? `<p><a href="../ilce/${ILCELER[b.ilce]}.html">${e(b.ilce)} haberlerine bak</a></p>` : ''}</section>`;
+    return `<section id="${id(i)}"><h2>${e(b.baslik)}</h2>${g ? `<figure><div>${img(g, { buyuk: true, alt: g.alt })}</div><figcaption>${e(g.alt)}</figcaption></figure>` : ''}${b.metin.map((p) => `<p>${e(p)}</p>`).join('')}${b.ilce ? `<p><a href="../ilce/${ILCELER[b.ilce]}.html">${e(b.ilce)} haberlerine bak</a></p>` : ''}</section>`;
   }).join('')}
 <section class="kaynakca"><h2>Kaynaklar</h2><ul>${r.kaynaklar.map(([ad, u]) => `<li>${dis(u, e(ad))}</li>`).join('')}</ul><p class="soluk">Son kontrol: <time datetime="${REHBER_TARIHI}">${kisaGun.format(ogle(REHBER_TARIHI))} ${REHBER_TARIHI.slice(0, 4)}</time>. Açılış saatleri, ücretler ve seferler değişebilir; gitmeden önce ilgili kurumdan kontrol et.</p></section></div>
 <aside aria-label="Sayfa içeriği"><nav class="kutu icindekiler" aria-label="Bu sayfada"><h2>Bu sayfada</h2><ol>${r.bolumler.map((b, i) => `<li><a href="#${id(i)}">${e(b.baslik)}</a></li>`).join('')}</ol></nav></aside></div></article>
@@ -535,7 +533,7 @@ ${varOlan.map((i) => `<section class="bolum" id="${ILCELER[i]}"><div class="bas"
 
     sayfa('galeri.html', {
       baslik: 'Bursa Fotoğrafları: Foto Galeri', aciklama: "Uludağ, Cumalıkızık, Koza Han, Gölyazı ve Bursa'nın ilçelerinden fotoğraflar. Albümlere göre foto galeri.", ust: 'Foto galeri', secili: 'Foto galeri', kirinti: [['Foto galeri']], foto: albumListesi[0].fotolar[0], degisim: Date.parse(REHBER_TARIHI),
-      govde: `<section class="kutulu"><p class="giris">Bursa'dan albümler. Büyütmek için fotoğrafa dokun. Fotoğrafların çekenleri ve lisansları <a href="fotograflar.html">bu sayfada</a>.</p><nav class="cipler" aria-label="Albümler">${albumListesi.map((a) => `<a href="#${a.id}">${e(a.ad)}</a>`).join('')}</nav></section>
+      govde: `<section class="kutulu"><p class="giris">Bursa'dan albümler. Büyütmek için fotoğrafa dokun.</p><nav class="cipler" aria-label="Albümler">${albumListesi.map((a) => `<a href="#${a.id}">${e(a.ad)}</a>`).join('')}</nav></section>
 ${albumListesi.map((a) => `<section class="bolum" id="${a.id}">${bolumBasi(a.ad)}<div class="fotolar">${a.fotolar.map((f) => fotoOge(f, `${img(f, { alt: f.alt })}<span>${e(f.alt)}</span>`)).join('')}</div></section>`).join('')}`,
     });
   }
