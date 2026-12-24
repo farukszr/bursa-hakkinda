@@ -1,0 +1,48 @@
+name: Haberleri güncelle
+
+on:
+  schedule:
+    - cron: '7,37 * * * *' # yarım saatte bir
+  workflow_dispatch: # Actions sekmesinden elle başlatmak için
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: guncelle
+  cancel-in-progress: false
+
+jobs:
+  guncelle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.yayin.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - id: pages
+        uses: actions/configure-pages@v6
+
+      - name: Haberleri topla ve siteyi üret
+        run: node guncelle.mjs
+        env:
+          SITE_ADRESI: ${{ steps.pages.outputs.base_url }}
+
+      - name: Arşivi kaydet
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add veri
+          git diff --cached --quiet || (git commit -m "Haberler güncellendi" && git push)
+
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+      - id: yayin
+        uses: actions/deploy-pages@v5
