@@ -1,6 +1,6 @@
 {
  "hava": {
-  "simdi": 11,
+  "simdi": 10,
   "kod": 3,
   "gunler": [
    {
@@ -17,7 +17,7 @@
    },
    {
     "gun": "2026-12-26",
-    "kod": 61,
+    "kod": 63,
     "enYuksek": 10,
     "enDusuk": 8
    },
@@ -25,16 +25,16 @@
     "gun": "2026-12-27",
     "kod": 61,
     "enYuksek": 9,
-    "enDusuk": 8
+    "enDusuk": 7
    },
    {
     "gun": "2026-12-28",
     "kod": 61,
-    "enYuksek": 8,
-    "enDusuk": 7
+    "enYuksek": 7,
+    "enDusuk": 6
    }
   ],
-  "alindi": 1798128023033
+  "alindi": 1798133297167
  },
  "namaz": {
   "gun": "2026-12-24",
@@ -64,7 +64,7 @@
     "19:15"
    ]
   ],
-  "alindi": 1798128023033
+  "alindi": 1798133297167
  },
  "doviz": {
   "tarih": "24.12.2026",
@@ -76,20 +76,20 @@
    "euro": 0.04162909746663335,
    "sterlin": 0.07107665951850972
   },
-  "alindi": 1798128023033
+  "alindi": 1798133297167
  },
  "ilceHava": {
   "ilceler": {
    "Osmangazi": {
-    "simdi": 11,
+    "simdi": 10,
     "kod": 3
    },
    "Nilüfer": {
-    "simdi": 11,
+    "simdi": 10,
     "kod": 3
    },
    "Yıldırım": {
-    "simdi": 11,
+    "simdi": 10,
     "kod": 3
    },
    "İnegöl": {
@@ -97,11 +97,11 @@
     "kod": 3
    },
    "Gemlik": {
-    "simdi": 12,
+    "simdi": 11,
     "kod": 3
    },
    "Mudanya": {
-    "simdi": 12,
+    "simdi": 11,
     "kod": 3
    },
    "Gürsu": {
@@ -109,15 +109,15 @@
     "kod": 3
    },
    "Kestel": {
-    "simdi": 11,
+    "simdi": 10,
     "kod": 3
    },
    "Mustafakemalpaşa": {
-    "simdi": 11,
+    "simdi": 10,
     "kod": 3
    },
    "Karacabey": {
-    "simdi": 11,
+    "simdi": 10,
     "kod": 3
    },
    "Orhangazi": {
@@ -129,11 +129,11 @@
     "kod": 3
    },
    "Yenişehir": {
-    "simdi": 12,
+    "simdi": 10,
     "kod": 3
    },
    "Orhaneli": {
-    "simdi": 10,
+    "simdi": 9,
     "kod": 3
    },
    "Keles": {
@@ -145,11 +145,11 @@
     "kod": 3
    },
    "Harmancık": {
-    "simdi": 9,
+    "simdi": 8,
     "kod": 3
    }
   },
-  "alindi": 1798128023033
+  "alindi": 1798133297167
  },
  "video": {
   "liste": [
@@ -514,7 +514,7 @@
     "kisa": false
    }
   ],
-  "alindi": 1798128023033
+  "alindi": 1798133297167
  },
  "lig": {
   "lig": "1. Lig",
@@ -628,7 +628,7 @@
     0
    ]
   },
-  "alindi": 1798126740185
+  "alindi": 1798133297167
  },
  "deprem": {
   "liste": [
@@ -654,7 +654,7 @@
     "zaman": 1797929892000
    }
   ],
-  "alindi": 1798128023033
+  "alindi": 1798133297167
  },
  "eczane": {
   "liste": [
