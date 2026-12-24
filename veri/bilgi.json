@@ -1,0 +1,1024 @@
+{
+ "hava": {
+  "simdi": 15,
+  "kod": 3,
+  "gunler": [
+   {
+    "gun": "2026-12-24",
+    "kod": 3,
+    "enYuksek": 15,
+    "enDusuk": 6
+   },
+   {
+    "gun": "2026-12-25",
+    "kod": 63,
+    "enYuksek": 11,
+    "enDusuk": 7
+   },
+   {
+    "gun": "2026-12-26",
+    "kod": 61,
+    "enYuksek": 10,
+    "enDusuk": 8
+   },
+   {
+    "gun": "2026-12-27",
+    "kod": 61,
+    "enYuksek": 9,
+    "enDusuk": 8
+   },
+   {
+    "gun": "2026-12-28",
+    "kod": 61,
+    "enYuksek": 8,
+    "enDusuk": 7
+   }
+  ],
+  "alindi": 1798120550400
+ },
+ "namaz": {
+  "gun": "2026-12-24",
+  "vakitler": [
+   [
+    "İmsak",
+    "06:36"
+   ],
+   [
+    "Güneş",
+    "08:17"
+   ],
+   [
+    "Öğle",
+    "13:08"
+   ],
+   [
+    "İkindi",
+    "15:29"
+   ],
+   [
+    "Akşam",
+    "17:50"
+   ],
+   [
+    "Yatsı",
+    "19:15"
+   ]
+  ],
+  "alindi": 1798120550400
+ },
+ "doviz": {
+  "tarih": "24.12.2026",
+  "dolar": 51.5072,
+  "euro": 55.0325,
+  "sterlin": 65.8912,
+  "degisim": {
+   "dolar": 0.029907674620033298,
+   "euro": 0.04162909746663335,
+   "sterlin": 0.07107665951850972
+  },
+  "alindi": 1798120550400
+ },
+ "ilceHava": {
+  "ilceler": {
+   "Osmangazi": {
+    "simdi": 15,
+    "kod": 3
+   },
+   "Nilüfer": {
+    "simdi": 14,
+    "kod": 3
+   },
+   "Yıldırım": {
+    "simdi": 15,
+    "kod": 3
+   },
+   "İnegöl": {
+    "simdi": 12,
+    "kod": 3
+   },
+   "Gemlik": {
+    "simdi": 15,
+    "kod": 3
+   },
+   "Mudanya": {
+    "simdi": 14,
+    "kod": 3
+   },
+   "Gürsu": {
+    "simdi": 15,
+    "kod": 3
+   },
+   "Kestel": {
+    "simdi": 15,
+    "kod": 3
+   },
+   "Mustafakemalpaşa": {
+    "simdi": 12,
+    "kod": 3
+   },
+   "Karacabey": {
+    "simdi": 13,
+    "kod": 3
+   },
+   "Orhangazi": {
+    "simdi": 13,
+    "kod": 3
+   },
+   "İznik": {
+    "simdi": 16,
+    "kod": 3
+   },
+   "Yenişehir": {
+    "simdi": 14,
+    "kod": 3
+   },
+   "Orhaneli": {
+    "simdi": 14,
+    "kod": 3
+   },
+   "Keles": {
+    "simdi": 12,
+    "kod": 3
+   },
+   "Büyükorhan": {
+    "simdi": 12,
+    "kod": 3
+   },
+   "Harmancık": {
+    "simdi": 13,
+    "kod": 3
+   }
+  },
+  "alindi": 1798120550400
+ },
+ "video": {
+  "liste": [
+   {
+    "id": "l_bRiyCPF7A",
+    "baslik": "Tonlarca Toprak Bir Anda Etrafına Saçıldı!",
+    "kanal": "Olay",
+    "hepsi": false,
+    "zaman": 1798110887000,
+    "kisa": true
+   },
+   {
+    "id": "YgLNUDo1Nvw",
+    "baslik": "Ertuğrul Ersoy’un Gözünde Süper Lig’i Gördüm",
+    "kanal": "Bursa Hakimiyet",
+    "hepsi": false,
+    "zaman": 1798110348000,
+    "kisa": true
+   },
+   {
+    "id": "0awAb_QRYQA",
+    "baslik": "Osmangazi Belediye Başkanı Erkan Aydın 1000 Günü Değerlendirdi",
+    "kanal": "Olay",
+    "hepsi": false,
+    "zaman": 1798108886000,
+    "kisa": false
+   },
+   {
+    "id": "yDB8hml9WQk",
+    "baslik": "Bursa’da Çay Ocağının Maskotu Herkesi Gülümsetiyor!",
+    "kanal": "Olay",
+    "hepsi": false,
+    "zaman": 1798108442000,
+    "kisa": true
+   },
+   {
+    "id": "Bh7u0T5AWNY",
+    "baslik": "28 Yıllık Otomobiline Duygusal Şekilde Veda Eden Bayram Dede Sosyal Medyada İlgi Gördü",
+    "kanal": "Bursa Hakimiyet",
+    "hepsi": false,
+    "zaman": 1798107758000,
+    "kisa": true
+   },
+   {
+    "id": "1qoM_D-hEw8",
+    "baslik": "Bursa'da 200 Yıllık Üftade Türbesi Yıkım Nedeniyle Ziyarete Kapatıldı",
+    "kanal": "Bursa Hakimiyet",
+    "hepsi": false,
+    "zaman": 1798104469000,
+    "kisa": true
+   },
+   {
+    "id": "gZX4N2YjJVQ",
+    "baslik": "2027 yılı 2021 yılının aynısı olacak!",
+    "kanal": "Bursa Hakimiyet",
+    "hepsi": false,
+    "zaman": 1798104160000,
+    "kisa": true
+   },
+   {
+    "id": "Ws_1JbF9MkI",
+    "baslik": "Bursa'da \"Başkan\" Adlı Papağan İlgi Odağı Oldu",
+    "kanal": "Bursa Hakimiyet",
+    "hepsi": false,
+    "zaman": 1798103755000,
+    "kisa": true
+   },
+   {
+    "id": "Ez3NGZIv1ys",
+    "baslik": "Erkan Aydın \"Ak Parti'ye Katılma Teklifi Aldınız mı?\" Sorusunu Cevapladı",
+    "kanal": "Bursa Hakimiyet",
+    "hepsi": false,
+    "zaman": 1798103138000,
+    "kisa": true
+   },
+   {
+    "id": "2WBzw3v-E3E",
+    "baslik": "Bursa’da Sokak Ortasında Gergin Anlar!",
+    "kanal": "Olay",
+    "hepsi": false,
+    "zaman": 1798102133000,
+    "kisa": true
+   },
+   {
+    "id": "9080YesnBmM",
+    "baslik": "Bursa’da Restorana Kundaklama!",
+    "kanal": "Olay",
+    "hepsi": false,
+    "zaman": 1798102042000,
+    "kisa": true
+   },
+   {
+    "id": "oMhDwHrTAP8",
+    "baslik": "Toral Bayramov’un Bölgesinde Revizyon Şart!",
+    "kanal": "Bursa Hakimiyet",
+    "hepsi": false,
+    "zaman": 1798101888000,
+    "kisa": true
+   },
+   {
+    "id": "LttrePL5sMg",
+    "baslik": "40 Gram Altından, Değeri 250 Bin TL Olan Kahve Fincanı Üretildi",
+    "kanal": "Bursa Hakimiyet",
+    "hepsi": false,
+    "zaman": 1798101401000,
+    "kisa": true
+   },
+   {
+    "id": "5hJ-oVkcMoY",
+    "baslik": "Bursa'da Osmangazi Belediye Başkanı Erkan Aydın, Basın Mensuplarıyla Bir Araya Geldi",
+    "kanal": "Bursa Hakimiyet",
+    "hepsi": false,
+    "zaman": 1798099550000,
+    "kisa": true
+   },
+   {
+    "id": "5z4VeEOFzog",
+    "baslik": "Burası Bursa, Taşın Altında Kalırlar!",
+    "kanal": "Bursa Hakimiyet",
+    "hepsi": false,
+    "zaman": 1798097748000,
+    "kisa": true
+   },
+   {
+    "id": "MfNbv6KJ-ts",
+    "baslik": "8 Yaşındaki Sümeyra'dan Geriye Videoları Kaldı",
+    "kanal": "Bursa Hakimiyet",
+    "hepsi": false,
+    "zaman": 1798096305000,
+    "kisa": true
+   },
+   {
+    "id": "fnEA3BN8Tdc",
+    "baslik": "Alkolmetreye Üflememek için Direndi, Alkollü Çıkınca Polisi 112'Ye Şikayet Etti",
+    "kanal": "Bursa Hakimiyet",
+    "hepsi": false,
+    "zaman": 1798094486000,
+    "kisa": true
+   },
+   {
+    "id": "gNxX4rWrN2A",
+    "baslik": "Komşuların Bitmeyen Gürültüsüne 17 Bin 700 Lira Ceza Geliyor!",
+    "kanal": "Bursa Hakimiyet",
+    "hepsi": false,
+    "zaman": 1798092304000,
+    "kisa": true
+   },
+   {
+    "id": "gLkWnv4cVxA",
+    "baslik": "Bursa’da küle dönen restoranın kundaklandığı ortaya çıktı",
+    "kanal": "Bursa Hakimiyet",
+    "hepsi": false,
+    "zaman": 1798088991000,
+    "kisa": true
+   },
+   {
+    "id": "w6ITzbL4ji0",
+    "baslik": "Bursa’da Fiyat Denetimleri!",
+    "kanal": "Olay",
+    "hepsi": false,
+    "zaman": 1798032585000,
+    "kisa": true
+   },
+   {
+    "id": "1iG707YYHRc",
+    "baslik": "U19 Gelişim Ligi | Bursaspor - Pendikspor | CANLI",
+    "kanal": "Bursaspor",
+    "hepsi": true,
+    "zaman": 1798032524000,
+    "kisa": false
+   },
+   {
+    "id": "Xbf2dU1pUuQ",
+    "baslik": "Bursa’da Hayat Kurtaran Müdahale Kamerada!",
+    "kanal": "Olay",
+    "hepsi": false,
+    "zaman": 1798032074000,
+    "kisa": true
+   },
+   {
+    "id": "SqUt2rNigTQ",
+    "baslik": "U19 Gelişim Ligi | Bursaspor - Pendikspor | CANLI",
+    "kanal": "Bursaspor",
+    "hepsi": true,
+    "zaman": 1798031239000,
+    "kisa": false
+   },
+   {
+    "id": "J7EhIl9psVI",
+    "baslik": "Bursaspor Ağır Taştır Altında Kalırsınız! | Pres",
+    "kanal": "Bursa Hakimiyet",
+    "hepsi": false,
+    "zaman": 1798028520000,
+    "kisa": true
+   },
+   {
+    "id": "x3_JKyTMUzw",
+    "baslik": "Bursadan Dünyaya Uzanan Büyük Başarı!",
+    "kanal": "Olay",
+    "hepsi": false,
+    "zaman": 1798018182000,
+    "kisa": true
+   },
+   {
+    "id": "re0gpGlZfBc",
+    "baslik": "Bursada 200 Yıllık Yapı için Kritik Karar!",
+    "kanal": "Olay",
+    "hepsi": false,
+    "zaman": 1798017938000,
+    "kisa": true
+   },
+   {
+    "id": "ZD5NPlkuvyo",
+    "baslik": "Bursanın O İlçesinde Dönüşüm!",
+    "kanal": "Olay",
+    "hepsi": false,
+    "zaman": 1798015482000,
+    "kisa": true
+   },
+   {
+    "id": "JhRoj1YgcQY",
+    "baslik": "7 İlçede Sanat Rüzgârı Esecek!",
+    "kanal": "Olay",
+    "hepsi": false,
+    "zaman": 1798015342000,
+    "kisa": true
+   },
+   {
+    "id": "91DAYJqLTp0",
+    "baslik": "Bursada Öyle Bir Yoğunluk Yaşanıyor ki!",
+    "kanal": "Olay",
+    "hepsi": false,
+    "zaman": 1798015058000,
+    "kisa": true
+   },
+   {
+    "id": "md66tkgfMNI",
+    "baslik": "Ulaşım sorunu nedeniyle sanayiciler, işçiler ve lojistik sektörü temsilcileri eylem yaptı.",
+    "kanal": "Olay",
+    "hepsi": false,
+    "zaman": 1797935158000,
+    "kisa": true
+   },
+   {
+    "id": "7sLxb_h7X6k",
+    "baslik": "Bursada Okul Kapısında Şok!",
+    "kanal": "Olay",
+    "hepsi": false,
+    "zaman": 1797930440000,
+    "kisa": true
+   },
+   {
+    "id": "zyPZEWCwxqw",
+    "baslik": "Bursa’da Üreticinin Beklemediği Kabus!",
+    "kanal": "Olay",
+    "hepsi": false,
+    "zaman": 1797927753000,
+    "kisa": true
+   },
+   {
+    "id": "uRsqMOSrHgM",
+    "baslik": "Çok Çalışacağız, Devam Edeceğiz! | Ümraniyespor Maçının Hikayesi",
+    "kanal": "Bursaspor",
+    "hepsi": true,
+    "zaman": 1797865183000,
+    "kisa": false
+   },
+   {
+    "id": "IuBvl1J8Ikc",
+    "baslik": "Arkamızda Şehrinin Takımını Tutan Çok Büyük Bir Kitle Var! | Sarıyer SK Maçının Hikayesi",
+    "kanal": "Bursaspor",
+    "hepsi": true,
+    "zaman": 1797357570000,
+    "kisa": false
+   },
+   {
+    "id": "UJifDOrRlQs",
+    "baslik": "MAÇ GÜNÜ 18. Hafta Sarıyer SK 19:00 Yusuf Ziya Öniş Stadyumu TRT Spor / Bein Sports 2",
+    "kanal": "Bursaspor",
+    "hepsi": true,
+    "zaman": 1797109381000,
+    "kisa": true
+   },
+   {
+    "id": "k9tYVYC2u1Y",
+    "baslik": "İstediğimiz Yerdeyiz! | Boluspor Maçının Hikayesi!",
+    "kanal": "Bursaspor",
+    "hepsi": true,
+    "zaman": 1796837439000,
+    "kisa": false
+   },
+   {
+    "id": "oOzjtyf0vjw",
+    "baslik": "U19 Gelişim Ligi | Bursaspor - Eskişehirspor | CANLI",
+    "kanal": "Bursaspor",
+    "hepsi": true,
+    "zaman": 1796821504000,
+    "kisa": false
+   },
+   {
+    "id": "fsDiHgd4FjA",
+    "baslik": "Teknik Direktörümüz Mustafa Er Basın Mensuplarına Açıklamalarda Bulunuyor",
+    "kanal": "Bursaspor",
+    "hepsi": true,
+    "zaman": 1796389514000,
+    "kisa": false
+   },
+   {
+    "id": "c6snkdsXK3s",
+    "baslik": "Teknik Direktörümüz Mustafa Er Basın Mensuplarına Açıklamalarda Bulunuyor",
+    "kanal": "Bursaspor",
+    "hepsi": true,
+    "zaman": 1795689102000,
+    "kisa": false
+   },
+   {
+    "id": "Plz4Vl7kdcM",
+    "baslik": "Bu Taraftara Layık Şampiyonluklar! | Sivasspor Maçının Hikayesi",
+    "kanal": "Bursaspor",
+    "hepsi": true,
+    "zaman": 1795618786000,
+    "kisa": false
+   },
+   {
+    "id": "UN5K55AU7cw",
+    "baslik": "U19 Gelişim Ligi | Bursaspor - Bandırmaspor | CANLI",
+    "kanal": "Bursaspor",
+    "hepsi": true,
+    "zaman": 1795612869000,
+    "kisa": false
+   },
+   {
+    "id": "gGG-q-HtlPQ",
+    "baslik": "MAÇ GÜNÜ 15. Hafta Sivasspor 19:00 Atatürk Spor Kompleksi Matlı Stadyumu",
+    "kanal": "Bursaspor",
+    "hepsi": true,
+    "zaman": 1795295215000,
+    "kisa": true
+   },
+   {
+    "id": "qzr2YJ0lk3E",
+    "baslik": "U19 Gelişim Ligi | Bursaspor - Balıkesirspor | CANLI",
+    "kanal": "Bursaspor",
+    "hepsi": true,
+    "zaman": 1794834201000,
+    "kisa": false
+   },
+   {
+    "id": "x1HDdoCbB-c",
+    "baslik": "Lewis Baker ile",
+    "kanal": "Bursaspor",
+    "hepsi": true,
+    "zaman": 1794673794000,
+    "kisa": false
+   },
+   {
+    "id": "6WqL11uujgQ",
+    "baslik": "Her Hafta Daha İyisini Yapmak Zorundayız! | Bandırmaspor Maçının Hikayesi",
+    "kanal": "Bursaspor",
+    "hepsi": true,
+    "zaman": 1793710793000,
+    "kisa": false
+   }
+  ],
+  "alindi": 1798120550400
+ },
+ "lig": {
+  "lig": "1. Lig",
+  "tablo": [
+   {
+    "sira": 1,
+    "takim": "Bursaspor",
+    "mac": 19,
+    "averaj": 27,
+    "puan": 45
+   },
+   {
+    "sira": 2,
+    "takim": "Kayserispor",
+    "mac": 19,
+    "averaj": 24,
+    "puan": 38
+   },
+   {
+    "sira": 3,
+    "takim": "Iğdır",
+    "mac": 19,
+    "averaj": 9,
+    "puan": 38
+   },
+   {
+    "sira": 4,
+    "takim": "Batman Petrolspor",
+    "mac": 19,
+    "averaj": 9,
+    "puan": 36
+   },
+   {
+    "sira": 5,
+    "takim": "Esenler Erokspor",
+    "mac": 19,
+    "averaj": 15,
+    "puan": 33
+   }
+  ],
+  "hafta": 20,
+  "maclar": [
+   {
+    "ev": "Kayserispor",
+    "dep": "Vanspor",
+    "zaman": 1799600400000,
+    "skor": null
+   },
+   {
+    "ev": "Bursaspor",
+    "dep": "Bodrum",
+    "zaman": 1799600400000,
+    "skor": null
+   },
+   {
+    "ev": "İstanbulspor",
+    "dep": "Bandırmaspor",
+    "zaman": 1799600400000,
+    "skor": null
+   },
+   {
+    "ev": "Fatih Karagümrük",
+    "dep": "Iğdır",
+    "zaman": 1799600400000,
+    "skor": null
+   },
+   {
+    "ev": "Ankara Keçiörengücü",
+    "dep": "Antalyaspor",
+    "zaman": 1799600400000,
+    "skor": null
+   },
+   {
+    "ev": "Manisa",
+    "dep": "Boluspor",
+    "zaman": 1799600400000,
+    "skor": null
+   },
+   {
+    "ev": "Mardin 1969",
+    "dep": "Ümraniyespor",
+    "zaman": 1799600400000,
+    "skor": null
+   },
+   {
+    "ev": "Batman Petrolspor",
+    "dep": "Pendikspor",
+    "zaman": 1799600400000,
+    "skor": null
+   },
+   {
+    "ev": "Esenler Erokspor",
+    "dep": "Sivasspor",
+    "zaman": 1799600400000,
+    "skor": null
+   },
+   {
+    "ev": "Muğlaspor",
+    "dep": "Sarıyer",
+    "zaman": 1799600400000,
+    "skor": null
+   }
+  ],
+  "saatBelli": false,
+  "onceki": {
+   "ev": "Bursaspor",
+   "dep": "Ümraniyespor",
+   "zaman": 1797613200000,
+   "skor": [
+    2,
+    0
+   ]
+  },
+  "alindi": 1798118099351
+ },
+ "deprem": {
+  "liste": [
+   {
+    "yer": "Gümüşpınar, Mustafakemalpaşa",
+    "il": "Bursa",
+    "buyukluk": 1.1,
+    "derinlik": 6.98,
+    "zaman": 1798105050000
+   },
+   {
+    "yer": "Yolağzı, Mustafakemalpaşa",
+    "il": "Bursa",
+    "buyukluk": 1.2,
+    "derinlik": 7.02,
+    "zaman": 1798089170000
+   },
+   {
+    "yer": "Kozluca, Harmancık",
+    "il": "Bursa",
+    "buyukluk": 3.1,
+    "derinlik": 6.29,
+    "zaman": 1797929892000
+   }
+  ],
+  "alindi": 1798120550400
+ },
+ "eczane": {
+  "liste": [
+   {
+    "ad": "Yunus Emre Turan Eczanesi",
+    "ilce": "Nilüfer",
+    "semt": "",
+    "bas": 1798126200000,
+    "bit": 1798176600000,
+    "adres": "Balkan Mah. Filibe (610) Sok. No:6A/A (Naim Süleymanoğlu Bulvarı)",
+    "tel": "0224 503 44 04",
+    "konum": "40.20655548073309,28.81204320226433"
+   },
+   {
+    "ad": "Parla Eczanesi",
+    "ilce": "Nilüfer",
+    "semt": "",
+    "bas": 1798126200000,
+    "bit": 1798176600000,
+    "adres": "Konak Mah. Beşevler Cad. No:40/C (Öğretmen Mehmet Aras İlkokulu Karşısı)",
+    "tel": "0530 108 33 40",
+    "konum": "40.2064397,28.9814541"
+   },
+   {
+    "ad": "Cihan Eczanesi",
+    "ilce": "Nilüfer",
+    "semt": "",
+    "bas": 1798126200000,
+    "bit": 1798176600000,
+    "adres": "Gümüştepe Mah. Düzgün Sok. A-Blok No:1Ad (İkon Yaşam Merkezi Karşısı)",
+    "tel": "0543 806 11 96",
+    "konum": "40.1932025,28.9634964"
+   },
+   {
+    "ad": "Selanik Eczanesi",
+    "ilce": "Nilüfer",
+    "semt": "",
+    "bas": 1798126200000,
+    "bit": 1798176600000,
+    "adres": "Altınşehir Mah. Abdi İpekçi Cad. No:32/A (Şahinkaya Çocuk Parkı Karşısı)",
+    "tel": "0224 413 74 84",
+    "konum": "40.227316,28.920282"
+   },
+   {
+    "ad": "Gökkuşağı Eczanesi",
+    "ilce": "Nilüfer",
+    "semt": "",
+    "bas": 1798126200000,
+    "bit": 1798176600000,
+    "adres": "İhsaniye Mah. Tuna Cad. No:46/A-B",
+    "tel": "0224 249 52 23",
+    "konum": "40.2200794,28.9923706"
+   },
+   {
+    "ad": "Nilüfer Yaşam Eczanesi",
+    "ilce": "Nilüfer",
+    "semt": "",
+    "bas": 1798126200000,
+    "bit": 1798176600000,
+    "adres": "Cumhuriyet Mah. Gazi Cad. Mavi Sok. No:6/D (Kapalı Pazar Yeri Karşısı)",
+    "tel": "0224 452 81 62",
+    "konum": "40.222545,28.973266"
+   },
+   {
+    "ad": "Çaçar Eczanesi",
+    "ilce": "Osmangazi",
+    "semt": "",
+    "bas": 1798126200000,
+    "bit": 1798176600000,
+    "adres": "Hüdavendigar Mah. 1.Kanal Cad. No:40/A (Çekirge Devlet Hastanesi Arkası - Formback Otel Yanı)",
+    "tel": "0224 238 00 10",
+    "konum": "40.20111313892848,29.010704385260475"
+   },
+   {
+    "ad": "Bahar Eczanesi",
+    "ilce": "Osmangazi",
+    "semt": "",
+    "bas": 1798126200000,
+    "bit": 1798176600000,
+    "adres": "Bahar Mah. Nasip Sok. No:7 (Bahar Asm Karşısı - Çınar Lisesi Altı)",
+    "tel": "0224 271 69 37",
+    "konum": "40.2037964,29.0663588"
+   },
+   {
+    "ad": "Ayhan Eczanesi",
+    "ilce": "Osmangazi",
+    "semt": "",
+    "bas": 1798126200000,
+    "bit": 1798176600000,
+    "adres": "Emek Zekai Gümüşdiş Mah. 7.Oğuz Sok. No:22 (19 Nolu Aile Sağlığı Merkezi Yanı)",
+    "tel": "0224 243 11 22",
+    "konum": "40.2538817,28.9572739"
+   },
+   {
+    "ad": "Burak Ün Eczanesi",
+    "ilce": "Osmangazi",
+    "semt": "",
+    "bas": 1798126200000,
+    "bit": 1798176600000,
+    "adres": "Güneştepe Mah. Hacı Arif Sok. No:7/A (Güneştepe Cami Çaprazı)",
+    "tel": "0551 230 36 77",
+    "konum": "40.2503,29.00412"
+   },
+   {
+    "ad": "Soğanlı Şengül Eczanesi",
+    "ilce": "Osmangazi",
+    "semt": "",
+    "bas": 1798126200000,
+    "bit": 1798176600000,
+    "adres": "Soğanlı Mah. Sevgi Sok. No:13/A (Soğanlı Sağlık Ocağı Yanı)",
+    "tel": "0224 233 77 71",
+    "konum": "40.207582,29.0429807"
+   },
+   {
+    "ad": "Haşim Eczanesi",
+    "ilce": "Osmangazi",
+    "semt": "",
+    "bas": 1798126200000,
+    "bit": 1798176600000,
+    "adres": "Demirtaşpaşa Mah. Gazcılar C.Bayar Cad. No:4/E (Petek Bozkaya İş Merkezi A-Blok)",
+    "tel": "0224 272 50 40",
+    "konum": "40.1888527,29.0704626"
+   },
+   {
+    "ad": "Ahıska Eczanesi",
+    "ilce": "Yıldırım",
+    "semt": "",
+    "bas": 1798126200000,
+    "bit": 1798176600000,
+    "adres": "Sıracevizler Mah. Kurtbasan Cad. No:33/A (Kurtbasan Cad. Eski Ptt Yeri)",
+    "tel": "0501 298 16 22",
+    "konum": "40.1773836,29.0902363"
+   },
+   {
+    "ad": "Furkan Eczanesi",
+    "ilce": "Yıldırım",
+    "semt": "",
+    "bas": 1798126200000,
+    "bit": 1798176600000,
+    "adres": "Ortabağlar Mah. Çelik Sok. No:4 (Eski Fakülte Karşısı - Gözlükçüler Üstü)",
+    "tel": "0224 366 59 31",
+    "konum": "40.190644,29.1111889"
+   },
+   {
+    "ad": "Berna Keskin Eczanesi",
+    "ilce": "Yıldırım",
+    "semt": "",
+    "bas": 1798126200000,
+    "bit": 1798176600000,
+    "adres": "Yiğitler Mah. E-224.Sok. No:35/A (Yiğitler Muhtarlığı ve Asm Karşısı)",
+    "tel": "0224 342 38 34",
+    "konum": "40.18935,29.154638"
+   },
+   {
+    "ad": "Ayşe Eczanesi",
+    "ilce": "Yıldırım",
+    "semt": "",
+    "bas": 1798126200000,
+    "bit": 1798176600000,
+    "adres": "Millet Mah. Cengizhan Cad. No:26/D (Millet Mah. Muhtarlığı ve Sağlık Ocağı Karşısı)",
+    "tel": "0224 360 60 86",
+    "konum": "40.2102731,29.0951871"
+   },
+   {
+    "ad": "Yeni Orhan Eczanesi",
+    "ilce": "Büyükorhan",
+    "semt": "",
+    "bas": 1798128000000,
+    "bit": 1798176600000,
+    "adres": "Orhan Mah. Dr.İbrahim Öktem Cad. No:35",
+    "tel": "0506 226 03 44",
+    "konum": "39.7753387,28.881834"
+   },
+   {
+    "ad": "Bayer Eczanesi",
+    "ilce": "Gemlik",
+    "semt": "",
+    "bas": 1798126200000,
+    "bit": 1798176600000,
+    "adres": "Dr.Ziya Kaya Mah. İstiklal Cad. No:121/A",
+    "tel": "0224 513 01 43",
+    "konum": "40.430487,29.155666"
+   },
+   {
+    "ad": "Gemlik Körfez Eczanesi",
+    "ilce": "Gemlik",
+    "semt": "",
+    "bas": 1798126200000,
+    "bit": 1798146000000,
+    "adres": "Eşref Dinçer Mah. Ömer Halisdemir Cad. No:34",
+    "tel": "0224 512 25 12",
+    "konum": "40.428264,29.169989"
+   },
+   {
+    "ad": "Eslina Eczanesi",
+    "ilce": "Gürsu",
+    "semt": "",
+    "bas": 1798126200000,
+    "bit": 1798178400000,
+    "adres": "Kurtuluş Mah. Şehit Cüneyt Yıldız Cad. No:35/B (35'Lik Yol Üzeri - Garanti Bankası Yanı)",
+    "tel": "0536 298 72 16",
+    "konum": "40.2167,29.188154"
+   },
+   {
+    "ad": "Derman Eczanesi",
+    "ilce": "Harmancık",
+    "semt": "",
+    "bas": 1798124400000,
+    "bit": 1798176600000,
+    "adres": "Merkez Mah. Fevzi Paşa Cad. No:11/1",
+    "tel": "0224 881 22 95",
+    "konum": "39.6792308,29.1551839"
+   },
+   {
+    "ad": "Sıla Eczanesi",
+    "ilce": "İnegöl",
+    "semt": "",
+    "bas": 1798124400000,
+    "bit": 1798149600000,
+    "adres": "Turgut Alp Mah. Mahmut Esat Bey Cad. No:128/C",
+    "tel": "0224 715 84 57",
+    "konum": "40.07737,29.50202"
+   },
+   {
+    "ad": "Burcu Eczanesi",
+    "ilce": "İnegöl",
+    "semt": "",
+    "bas": 1798124400000,
+    "bit": 1798149600000,
+    "adres": "Fatih Mah. Mimar Samyeli Cad. No:18/1A (Alanyurt Köyiçi - Ahıska Parkı Karşısı)",
+    "tel": "0224 713 89 93",
+    "konum": "40.110904,29.511981"
+   },
+   {
+    "ad": "Güven Eczanesi",
+    "ilce": "İnegöl",
+    "semt": "",
+    "bas": 1798124400000,
+    "bit": 1798176600000,
+    "adres": "Cuma Mah. Atatürk Bulvarı No:39/A (Eski Belediye Ek Hizmet Binası - İnegöl Kent Konseyi Yanı)",
+    "tel": "0224 715 13 74",
+    "konum": "40.07716,29.50972"
+   },
+   {
+    "ad": "İznik Eczanesi",
+    "ilce": "İznik",
+    "semt": "",
+    "bas": 1798126200000,
+    "bit": 1798176600000,
+    "adres": "Mustafakemalpaşa Mah. Orhangazi Cad. No:74/4 (İznik Devlet Hastanesi Yanı)",
+    "tel": "0224 757 10 17",
+    "konum": "40.442758,29.717106"
+   },
+   {
+    "ad": "Müberra Eczanesi",
+    "ilce": "Karacabey",
+    "semt": "",
+    "bas": 1798126200000,
+    "bit": 1798176600000,
+    "adres": "Karacaahmet Mah. Runguçpaşa Cad. No:110/A",
+    "tel": "0224 662 21 27",
+    "konum": "40.212026,28.358907"
+   },
+   {
+    "ad": "Keles Eczanesi",
+    "ilce": "Keles",
+    "semt": "",
+    "bas": 1798124400000,
+    "bit": 1798176600000,
+    "adres": "Cuma Mah. Atatürk Cad. No:20/A",
+    "tel": "0224 861 23 63",
+    "konum": "39.9132133,29.2329712"
+   },
+   {
+    "ad": "Bayraktar Eczanesi",
+    "ilce": "Kestel",
+    "semt": "",
+    "bas": 1798124400000,
+    "bit": 1798176600000,
+    "adres": "Vani Mehmet Mah. Hakim Aytekin Baysal Sok. No:7/A",
+    "tel": "0224 373 07 77",
+    "konum": "40.199452323548655,29.213321290839428"
+   },
+   {
+    "ad": "Çalı Derman Eczanesi",
+    "ilce": "Nilüfer",
+    "semt": "Çalı",
+    "bas": 1798124400000,
+    "bit": 1798131600000,
+    "adres": "Çalı Mah. Bursa Cad. No:3 (İcap Nöbetçidir)",
+    "tel": "0224 482 32 18",
+    "konum": "40.1686614,28.9193624"
+   },
+   {
+    "ad": "Azim Eczanesi",
+    "ilce": "Mudanya",
+    "semt": "Güzelyalı",
+    "bas": 1798124400000,
+    "bit": 1798176600000,
+    "adres": "Yeni Mah. Eski Mudanya Yolu Cad. 518.Sok. No:5/A (Falez Evleri / A-101 Market)",
+    "tel": "0224 554 44 23",
+    "konum": "40.355364,28.90928"
+   },
+   {
+    "ad": "Doğançay Eczanesi",
+    "ilce": "Mudanya",
+    "semt": "",
+    "bas": 1798124400000,
+    "bit": 1798176600000,
+    "adres": "Mütareke Mah. Mustafakemalpaşa Cad. No:36",
+    "tel": "0224 544 59 54",
+    "konum": "40.378543,28.88184"
+   },
+   {
+    "ad": "Trakyalı Eczanesi",
+    "ilce": "Mustafakemalpaşa",
+    "semt": "",
+    "bas": 1798126200000,
+    "bit": 1798176600000,
+    "adres": "Şeyhmüftü Mah. Balıkesir Cad. No:36/B",
+    "tel": "0224 613 97 95",
+    "konum": "40.034347,28.409353"
+   },
+   {
+    "ad": "Ümit Eczanesi",
+    "ilce": "Orhaneli",
+    "semt": "",
+    "bas": 1798124400000,
+    "bit": 1798176600000,
+    "adres": "İsmetpaşa Mah. Hastane Cad. No:11/A",
+    "tel": "0224 817 19 99",
+    "konum": "39.9014554,28.9872515"
+   },
+   {
+    "ad": "Tuğçe Eczanesi",
+    "ilce": "Orhangazi",
+    "semt": "",
+    "bas": 1798126200000,
+    "bit": 1798176600000,
+    "adres": "Camikebir Mah. Tozkoparan Cad. No:16",
+    "tel": "0224 572 25 96",
+    "konum": "40.489942,29.308946"
+   },
+   {
+    "ad": "Okyanus Eczanesi",
+    "ilce": "Osmangazi",
+    "semt": "Demirtaş",
+    "bas": 1798126200000,
+    "bit": 1798176600000,
+    "adres": "Demirtaş Dumlupınar Mah. 47.Cad. No:66/A (Dosab Semt Polikliniği Yanı)",
+    "tel": "0224 262 14 74",
+    "konum": "40.2704264,29.080321"
+   },
+   {
+    "ad": "Uysal Eczanesi",
+    "ilce": "Yenişehir",
+    "semt": "",
+    "bas": 1798124400000,
+    "bit": 1798174800000,
+    "adres": "Çayır Mah. Cumhuriyet Cad. No:38 16900",
+    "tel": "0224 773 03 55",
+    "konum": "40.262624,29.649993"
+   }
+  ],
+  "alindi": 1798118125088
+ }
+}
