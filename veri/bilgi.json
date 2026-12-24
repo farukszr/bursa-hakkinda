@@ -1,6 +1,6 @@
 {
  "hava": {
-  "simdi": 15,
+  "simdi": 14,
   "kod": 3,
   "gunler": [
    {
@@ -34,7 +34,7 @@
     "enDusuk": 7
    }
   ],
-  "alindi": 1798120550400
+  "alindi": 1798122527273
  },
  "namaz": {
   "gun": "2026-12-24",
@@ -64,7 +64,7 @@
     "19:15"
    ]
   ],
-  "alindi": 1798120550400
+  "alindi": 1798122527273
  },
  "doviz": {
   "tarih": "24.12.2026",
@@ -76,12 +76,12 @@
    "euro": 0.04162909746663335,
    "sterlin": 0.07107665951850972
   },
-  "alindi": 1798120550400
+  "alindi": 1798122527273
  },
  "ilceHava": {
   "ilceler": {
    "Osmangazi": {
-    "simdi": 15,
+    "simdi": 14,
     "kod": 3
    },
    "Nilüfer": {
@@ -89,7 +89,7 @@
     "kod": 3
    },
    "Yıldırım": {
-    "simdi": 15,
+    "simdi": 14,
     "kod": 3
    },
    "İnegöl": {
@@ -97,7 +97,7 @@
     "kod": 3
    },
    "Gemlik": {
-    "simdi": 15,
+    "simdi": 14,
     "kod": 3
    },
    "Mudanya": {
@@ -105,11 +105,11 @@
     "kod": 3
    },
    "Gürsu": {
-    "simdi": 15,
+    "simdi": 14,
     "kod": 3
    },
    "Kestel": {
-    "simdi": 15,
+    "simdi": 14,
     "kod": 3
    },
    "Mustafakemalpaşa": {
@@ -117,7 +117,7 @@
     "kod": 3
    },
    "Karacabey": {
-    "simdi": 13,
+    "simdi": 12,
     "kod": 3
    },
    "Orhangazi": {
@@ -125,7 +125,7 @@
     "kod": 3
    },
    "İznik": {
-    "simdi": 16,
+    "simdi": 15,
     "kod": 3
    },
    "Yenişehir": {
@@ -137,7 +137,7 @@
     "kod": 3
    },
    "Keles": {
-    "simdi": 12,
+    "simdi": 11,
     "kod": 3
    },
    "Büyükorhan": {
@@ -149,7 +149,7 @@
     "kod": 3
    }
   },
-  "alindi": 1798120550400
+  "alindi": 1798122527273
  },
  "video": {
   "liste": [
@@ -514,7 +514,7 @@
     "kisa": false
    }
   ],
-  "alindi": 1798120550400
+  "alindi": 1798122527273
  },
  "lig": {
   "lig": "1. Lig",
@@ -628,7 +628,7 @@
     0
    ]
   },
-  "alindi": 1798118099351
+  "alindi": 1798122527273
  },
  "deprem": {
   "liste": [
@@ -654,7 +654,7 @@
     "zaman": 1797929892000
    }
   ],
-  "alindi": 1798120550400
+  "alindi": 1798122527273
  },
  "eczane": {
   "liste": [
