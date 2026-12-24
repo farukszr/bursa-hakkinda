@@ -4,7 +4,7 @@ import { readdir, readFile } from 'node:fs/promises';
 import { dirname, join, relative, resolve, sep } from 'node:path';
 import { ayarlar } from './ayarlar.mjs';
 import { dovizOku, eczaneOku, havaOku, videoOku } from './bilgi.mjs';
-import { ayniOlay, baslikDuzelt, birlestir, bursaMi, ilceleri, kategorisi, mansetSec, rssOku } from './guncelle.mjs';
+import { ayniOlay, baslikDuzelt, birlestir, bursaMi, girisAl, ilceleri, kategorisi, mansetSec, rssOku } from './guncelle.mjs';
 import { fotoSec } from './fotolar.mjs';
 import { siteUret } from './sayfa.mjs';
 
@@ -28,6 +28,14 @@ assert.ok(fotoSec({ ...haber('Uludağ teleferik seferleri'), kategori: 'Şehir',
 assert.equal(mansetSec(birlestir([haber('Bursa eski başkanı vefat etti')]), simdi).length, 0);
 assert.equal(baslikDuzelt('BURSASPOR BAŞKANI ENES ÇELİK’E TFF CEZASI'), 'Bursaspor Başkanı Enes Çelik’e TFF Cezası');
 assert.equal(baslikDuzelt("Bursa'da BTSO toplantısı"), "Bursa'da BTSO toplantısı");
+
+// Haberin girişi tam cümlelerle biter; tamamı hiçbir zaman alınmaz.
+const uzunHaber = `<p>Prof. Dr. Ayşe Yılmaz, Bursa'da 2. Etap için konuştu. ${'Çalışma sürüyor. '.repeat(12)}</p><p>${'Yeni durak açıldı. '.repeat(30)}</p>`;
+const giris = girisAl(uzunHaber);
+assert.ok(giris[0].startsWith("Prof. Dr. Ayşe Yılmaz, Bursa'da 2. Etap için konuştu. Çalışma"));
+assert.ok(giris.join(' ').length <= ayarlar.girisUzunlugu && giris.every((p) => p.endsWith('.')));
+assert.deepEqual(girisAl('Kısa özet. İkinci cümle.'), ['Kısa özet. İkinci cümle.']);
+assert.deepEqual(girisAl(''), []);
 
 // Sonradan gelen gazete, haberin adresini değiştirmemeli.
 const ilk = haber('İnegöl Belediye Başkanı Taban esnafla buluştu', { slug: 'ilk', zaman: simdi - 3600_000 });

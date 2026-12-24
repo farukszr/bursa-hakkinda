@@ -33,6 +33,31 @@ function kisalt(metin, sinir) {
   return kesik.slice(0, kesik.lastIndexOf(' ')).replace(/[\s.,;:]+$/, '') + '…';
 }
 
+// Cümle sonu: ardından büyük harf gelen nokta. "Prof. Dr. A. Yılmaz" ve "2. Etap" gibi yerler sayılmaz.
+const CUMLE_SONU = /(?<=[.!?…]["'”’)]*)(?<!(?<!\p{L})(?:\p{Lu}|Prof|Dr|Doç|Av|Op|Uz|Öğr|Gör|Yrd|Sn|Mah|Cad|Sok|No|Hz|\d{1,2})\.)\s+(?=["'“‘(]?[\p{Lu}\d])/u;
+
+// Haberin giriş bölümü, tam cümleler hâlinde. Akışında haberin tamamını veren gazeteden en çok %40'ı alınır.
+export function girisAl(html, sinir = ayarlar.girisUzunlugu) {
+  const p = [...html.matchAll(/<p[^>]*>([\s\S]*?)<\/p>/g)].map((m) => duzMetin(m[1])).filter(Boolean);
+  const paragraflar = p.length ? p : [duzMetin(html)].filter(Boolean);
+  const hak = p.length ? Math.min(sinir, Math.max(ayarlar.ozetUzunlugu, paragraflar.join(' ').length * 0.4)) : sinir;
+  const giris = [];
+  let uzunluk = 0;
+  for (const paragraf of paragraflar) {
+    const alinan = [];
+    for (const cumle of paragraf.split(CUMLE_SONU)) {
+      if (uzunluk + cumle.length > hak) {
+        if (!uzunluk) return [kisalt(cumle, hak)];
+        return alinan.length ? [...giris, alinan.join(' ')] : giris;
+      }
+      alinan.push(cumle);
+      uzunluk += cumle.length;
+    }
+    giris.push(alinan.join(' '));
+  }
+  return giris;
+}
+
 // Yalnızca kaynağın kendi sitesine giden bağlantılar kabul edilir.
 function gecerliLink(link, site) {
   try {
@@ -66,6 +91,7 @@ export function rssOku(xml, kaynak, simdi) {
       kaynak: kaynak.ad,
       zaman: Math.min(zaman, simdi),
       ozet: kisalt(duzMetin(ilkParagraf), ayarlar.ozetUzunlugu),
+      giris: girisAl(aciklama),
       etiketler: etiketler(parca, 'category').map(duzMetin),
     });
   }
@@ -168,7 +194,7 @@ export function birlestir(haberler) {
       if (h.zaman - g.zaman > (ayniKaynak ? 24 : 48) * SAAT) return false;
       return benzerlik(g.kokler, k) >= (ayniKaynak ? 0.8 : 0.45) || ortusme(g.icerik, icerik) >= 0.66;
     });
-    const kayit = { ad: h.kaynak, link: h.link, slug: h.slug };
+    const kayit = { ad: h.kaynak, link: h.link, slug: h.slug, giris: h.giris ?? [h.ozet].filter(Boolean) };
     if (!grup) {
       gruplar.push({ ...h, kokler: k, icerik, kategori, ilceler: ilceleri(h), kaynaklar: [kayit], digerSluglar: [] });
       continue;

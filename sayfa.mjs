@@ -425,19 +425,21 @@ ${tanitimYazisi()}`);
     const secki = mansetler.filter((x) => x !== h && !ilgili.includes(x)).slice(6, 9);
     const yol = `haber/${h.slug}.html`;
     const url = adres && tamAdres(yol);
-    const ilk = h.kaynaklar[0];
+    // Haberi birkaç gazete yazdıysa girişi en uzun olan esas alınır; düğme de o gazeteye gider.
+    const uzunluk = (x) => x.giris.join('').length;
+    const [ilk, ...digerleri] = [...h.kaynaklar].sort((a, b) => uzunluk(b) - uzunluk(a));
     const paylas = encodeURIComponent(url);
     const metin = encodeURIComponent(h.baslik);
 
     const govde = `<div class="haberust bant"><div class="ic">${kirintiYaz('../', [[h.kategori, `kategori/${KATEGORILER[h.kategori]}.html`]])}
 <h1>${e(h.baslik)}</h1>
-${h.ozet ? `<p class="spot">${e(h.ozet)}</p>` : ''}
 <div class="kunyesi"><p class="soluk">${zaman(h.zaman)} · Kaynak: ${e(h.kaynaklar.map((x) => x.ad).join(', '))}</p>
 <div class="dugmeler paylas"><b>Paylaş</b>${url ? dis(`https://wa.me/?text=${metin}%20${paylas}`, 'WhatsApp', 'dugme bos') + dis(`https://x.com/intent/post?text=${metin}&url=${paylas}`, 'X', 'dugme bos') + dis(`https://www.facebook.com/sharer/sharer.php?u=${paylas}`, 'Facebook', 'dugme bos') : ''}<button class="dugme bos" id="kopyala" type="button">Bağlantıyı kopyala</button></div></div>
 </div></div>
 <div class="bant"><div class="ic iki"><div><article class="haber kutulu">
-<div class="devam"><p>Haberin tamamı <b>${e(ilk.ad)}</b> sitesinde.</p>${dis(ilk.link, 'Haberin tamamını oku', 'dugme')}${h.kaynaklar.length > 1 ? `<p class="diger">Bu haberi yazan diğer gazeteler: ${h.kaynaklar.slice(1).map((x) => dis(x.link, e(x.ad))).join(', ')}</p>` : ''}</div>
 ${f ? `<figure><div>${img(f, { buyuk: true, ilk: true, alt: f.alt })}</div></figure>` : `<figure><div>${kapak(h)}</div></figure>`}
+<div class="yazisi">${ilk.giris.map((p) => `<p>${e(p)}</p>`).join('')}</div>
+<div class="devam"><p>Haberin tamamı <b>${e(ilk.ad)}</b> sitesinde.</p>${dis(ilk.link, 'Haberin tamamını oku', 'dugme')}${digerleri.length ? `<p class="diger">Bu haberi yazan diğer gazeteler: ${digerleri.map((x) => dis(x.link, e(x.ad))).join(', ')}</p>` : ''}</div>
 ${h.ilceler.length ? `<div class="cipler">${h.ilceler.map((i) => `<a href="../ilce/${ILCELER[i]}.html">${e(i)} haberleri</a>`).join('')}</div>` : ''}
 ${ilgili.length ? `<section class="bolum">${bolumBasi('İlgili haberler')}<div class="kartlar">${ilgili.map((x) => k.kart(x)).join('')}</div></section>` : ''}
 </article>${secki.length ? `<section class="secki" aria-label="Seçilen haberler">${secki.map((x) => `<a href="${k.haberLinki(x)}"><div class="resim">${k.resim(x)}</div><div><small>Bunu da oku</small><h3>${e(x.baslik)}</h3></div></a>`).join('')}</section>` : ''}</div><aside aria-label="Son haberler">${sonHaberler('../', k, h)}</aside></div></div>`;

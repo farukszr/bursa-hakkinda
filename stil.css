@@ -146,8 +146,11 @@ dl{margin:0}
 /* Haber sayfası */
 .haberust{background:var(--bg)}.haberust>.ic{padding-bottom:16px}.haberust .yol{padding-block:12px 4px}
 .haberust h1{font-size:clamp(28px,4.2vw,48px);line-height:1.1;font-weight:780;text-wrap:balance;margin-bottom:12px}
-.haberust .spot{font-size:20px;line-height:1.45;max-width:80ch;margin-bottom:10px}
-.haber .bolum{padding:0;margin-top:28px}.haber .devam{margin-top:0}
+
+.haber .bolum{padding:0;margin-top:28px}.haber figure:first-child{margin-top:0}
+.haber .yazisi{font-size:19px;line-height:1.65;max-width:72ch}
+.haber .yazisi p{margin-bottom:14px}
+.haber .yazisi p:first-child{font-size:21px;line-height:1.5;font-weight:600}
 .haber figure{margin-block:20px}
 .haber figure div{aspect-ratio:2/1;border-radius:4px;overflow:hidden}
 figcaption{font-size:14px;color:var(--soluk);margin-top:8px}figcaption a{text-decoration:underline}

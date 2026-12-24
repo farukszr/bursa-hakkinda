@@ -25,6 +25,9 @@ export const ayarlar = {
   kacGunSaklansin: 14,
   enFazlaHaber: 1500,
   ozetUzunlugu: 170,
+  // Haber sayfasındaki giriş yazısı en çok bu kadar harf olur. Haberin tamamı gazetenin sitesindedir;
+  // tamamını yayımlamak için gazeteden yazılı izin gerekir.
+  girisUzunlugu: 450,
 
   kaynaklar: [
     { ad: 'Olay', site: 'olay.com.tr', rss: 'https://www.olay.com.tr/rss' },
