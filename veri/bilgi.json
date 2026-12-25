@@ -6,7 +6,7 @@
    {
     "gun": "2026-12-25",
     "kod": 80,
-    "enYuksek": 12,
+    "enYuksek": 11,
     "enDusuk": 7
    },
    {
@@ -25,16 +25,16 @@
     "gun": "2026-12-28",
     "kod": 61,
     "enYuksek": 9,
-    "enDusuk": 6
+    "enDusuk": 7
    },
    {
     "gun": "2026-12-29",
-    "kod": 3,
+    "kod": 45,
     "enYuksek": 10,
     "enDusuk": 4
    }
   ],
-  "alindi": 1798185511349
+  "alindi": 1798213168177
  },
  "namaz": {
   "gun": "2026-12-25",
@@ -64,19 +64,19 @@
     "19:16"
    ]
   ],
-  "alindi": 1798185511349
+  "alindi": 1798213168177
  },
  "doviz": {
-  "tarih": "24.12.2026",
-  "dolar": 51.5072,
-  "euro": 55.0325,
-  "sterlin": 65.8912,
+  "tarih": "25.12.2026",
+  "dolar": 51.5492,
+  "euro": 55.1722,
+  "sterlin": 66.0705,
   "degisim": {
-   "dolar": 0.029907674620033298,
-   "euro": 0.04162909746663335,
-   "sterlin": 0.07107665951850972
+   "dolar": 0.08154199801193585,
+   "euro": 0.2538499977286168,
+   "sterlin": 0.2721152445243069
   },
-  "alindi": 1798185511349
+  "alindi": 1798213168177
  },
  "ilceHava": {
   "ilceler": {
@@ -86,15 +86,15 @@
    },
    "Nilüfer": {
     "simdi": 9,
-    "kod": 2
+    "kod": 3
    },
    "Yıldırım": {
     "simdi": 10,
-    "kod": 2
+    "kod": 3
    },
    "İnegöl": {
-    "simdi": 9,
-    "kod": 2
+    "simdi": 10,
+    "kod": 80
    },
    "Gemlik": {
     "simdi": 10,
@@ -105,54 +105,198 @@
     "kod": 3
    },
    "Gürsu": {
-    "simdi": 12,
-    "kod": 1
-   },
-   "Kestel": {
-    "simdi": 11,
-    "kod": 2
-   },
-   "Mustafakemalpaşa": {
-    "simdi": 9,
-    "kod": 45
-   },
-   "Karacabey": {
-    "simdi": 8,
-    "kod": 80
-   },
-   "Orhangazi": {
-    "simdi": 11,
-    "kod": 1
-   },
-   "İznik": {
-    "simdi": 13,
-    "kod": 2
-   },
-   "Yenişehir": {
-    "simdi": 10,
-    "kod": 1
-   },
-   "Orhaneli": {
     "simdi": 11,
     "kod": 3
    },
+   "Kestel": {
+    "simdi": 10,
+    "kod": 3
+   },
+   "Mustafakemalpaşa": {
+    "simdi": 10,
+    "kod": 61
+   },
+   "Karacabey": {
+    "simdi": 10,
+    "kod": 61
+   },
+   "Orhangazi": {
+    "simdi": 10,
+    "kod": 3
+   },
+   "İznik": {
+    "simdi": 12,
+    "kod": 3
+   },
+   "Yenişehir": {
+    "simdi": 11,
+    "kod": 3
+   },
+   "Orhaneli": {
+    "simdi": 10,
+    "kod": 3
+   },
    "Keles": {
-    "simdi": 8,
-    "kod": 2
+    "simdi": 7,
+    "kod": 80
    },
    "Büyükorhan": {
-    "simdi": 9,
-    "kod": 2
+    "simdi": 8,
+    "kod": 61
    },
    "Harmancık": {
-    "simdi": 11,
-    "kod": 1
+    "simdi": 9,
+    "kod": 95
    }
   },
-  "alindi": 1798185511349
+  "alindi": 1798213168177
  },
  "video": {
   "liste": [
+   {
+    "id": "B7Qepy6LNVc",
+    "baslik": "Bedensel Engelli Derya'nın Gelinlik Hayali Gerçek Oldu!",
+    "kanal": "Bursa Hakimiyet",
+    "hepsi": false,
+    "zaman": 1798199726000,
+    "kisa": true
+   },
+   {
+    "id": "ir7R7clAAV4",
+    "baslik": "Bursaspor’un Transfer Gündemi ve Futboldaki Skandallar! | Yorumlayalım",
+    "kanal": "Bursa Hakimiyet",
+    "hepsi": false,
+    "zaman": 1798196978000,
+    "kisa": true
+   },
+   {
+    "id": "pUhyVwHr8M8",
+    "baslik": "Bursaspor’un Transfer Gündemi ve Futboldaki Skandallar! | Yorumlayalım",
+    "kanal": "Bursa Hakimiyet",
+    "hepsi": false,
+    "zaman": 1798196954000,
+    "kisa": false
+   },
+   {
+    "id": "9rzJSlhGKXc",
+    "baslik": "Bursa'da Emekliler Yeni Maaşlardan Ne Bekliyor",
+    "kanal": "Olay",
+    "hepsi": false,
+    "zaman": 1798196811000,
+    "kisa": true
+   },
+   {
+    "id": "qynfjeSmLcE",
+    "baslik": "Torunundan 87 Yaşındaki Dedeye Unutulmaz Sürpriz!",
+    "kanal": "Olay",
+    "hepsi": false,
+    "zaman": 1798196584000,
+    "kisa": true
+   },
+   {
+    "id": "KLhG5-v5TSs",
+    "baslik": "Bursanın O Mahallesinde Yollar Yenilendi!",
+    "kanal": "Olay",
+    "hepsi": false,
+    "zaman": 1798196073000,
+    "kisa": true
+   },
+   {
+    "id": "CNepUMRw3kA",
+    "baslik": "Dedesini uçakla Bursa'dan Konya'ya cuma namazı kılmaya götürdü",
+    "kanal": "Bursa Hakimiyet",
+    "hepsi": false,
+    "zaman": 1798194642000,
+    "kisa": true
+   },
+   {
+    "id": "BYA_Z_QtmKM",
+    "baslik": "Bursa'da milyonluk makaron operasyonu, 5 kişi tutuklandı",
+    "kanal": "Bursa Hakimiyet",
+    "hepsi": false,
+    "zaman": 1798190436000,
+    "kisa": true
+   },
+   {
+    "id": "GAZSZjnV4EQ",
+    "baslik": "Yatırım Yapacaklar Dikkat! Altın Alınmalı mı? 2027’de Rakamlar Ne Olacak?",
+    "kanal": "Bursa Hakimiyet",
+    "hepsi": false,
+    "zaman": 1798188628000,
+    "kisa": true
+   },
+   {
+    "id": "NwMQ-HczoaE",
+    "baslik": "Bursada Yıkım Öncesi Şaşırtan Hareket!",
+    "kanal": "Olay",
+    "hepsi": false,
+    "zaman": 1798187374000,
+    "kisa": true
+   },
+   {
+    "id": "Xz1Kh_CJcEA",
+    "baslik": "Yatırım Yapacaklar Dikkat! Altın Alınmalı mı? 2027’de Rakamlar Ne Olacak? | Mahfel",
+    "kanal": "Bursa Hakimiyet",
+    "hepsi": false,
+    "zaman": 1798186856000,
+    "kisa": false
+   },
+   {
+    "id": "RiE8S2CPnK8",
+    "baslik": "Bursada Bir Anda Ortalık Karıştı!",
+    "kanal": "Olay",
+    "hepsi": false,
+    "zaman": 1798186256000,
+    "kisa": true
+   },
+   {
+    "id": "grlNDnpPR_Q",
+    "baslik": "Okul Önünde Yaşananlar Kamerada!",
+    "kanal": "Olay",
+    "hepsi": false,
+    "zaman": 1798185425000,
+    "kisa": true
+   },
+   {
+    "id": "D-xLTt4_yEQ",
+    "baslik": "Bursada Kafe Önünde Neler Yaşandı?",
+    "kanal": "Olay",
+    "hepsi": false,
+    "zaman": 1798185227000,
+    "kisa": true
+   },
+   {
+    "id": "7DvdUBFi_n0",
+    "baslik": "Mudanya’da kaçak yapı yıkımına çatıya çıkarak engel olmak istedi",
+    "kanal": "Bursa Hakimiyet",
+    "hepsi": false,
+    "zaman": 1798185106000,
+    "kisa": true
+   },
+   {
+    "id": "2sU6amSGack",
+    "baslik": "Bursa'da okul önünde kadın veliler birbirine girdi",
+    "kanal": "Bursa Hakimiyet",
+    "hepsi": false,
+    "zaman": 1798183647000,
+    "kisa": true
+   },
+   {
+    "id": "4vXazO1TryQ",
+    "baslik": "Bursa'da 'laf' atma kavgası: Uçan tekmeler, yumruklar konuştu",
+    "kanal": "Bursa Hakimiyet",
+    "hepsi": false,
+    "zaman": 1798181853000,
+    "kisa": true
+   },
+   {
+    "id": "0qg1CvJP3XQ",
+    "baslik": "Bursa'da uyuşturucu operasyonu: O anlar kamerada",
+    "kanal": "Bursa Hakimiyet",
+    "hepsi": false,
+    "zaman": 1798176287000,
+    "kisa": true
+   },
    {
     "id": "l_bRiyCPF7A",
     "baslik": "Tonlarca Toprak Bir Anda Etrafına Saçıldı!",
@@ -210,22 +354,6 @@
     "kisa": true
    },
    {
-    "id": "Ws_1JbF9MkI",
-    "baslik": "Bursa'da \"Başkan\" Adlı Papağan İlgi Odağı Oldu",
-    "kanal": "Bursa Hakimiyet",
-    "hepsi": false,
-    "zaman": 1798103755000,
-    "kisa": true
-   },
-   {
-    "id": "Ez3NGZIv1ys",
-    "baslik": "Erkan Aydın \"Ak Parti'ye Katılma Teklifi Aldınız mı?\" Sorusunu Cevapladı",
-    "kanal": "Bursa Hakimiyet",
-    "hepsi": false,
-    "zaman": 1798103138000,
-    "kisa": true
-   },
-   {
     "id": "2WBzw3v-E3E",
     "baslik": "Bursa’da Sokak Ortasında Gergin Anlar!",
     "kanal": "Olay",
@@ -239,70 +367,6 @@
     "kanal": "Olay",
     "hepsi": false,
     "zaman": 1798102042000,
-    "kisa": true
-   },
-   {
-    "id": "oMhDwHrTAP8",
-    "baslik": "Toral Bayramov’un Bölgesinde Revizyon Şart!",
-    "kanal": "Bursa Hakimiyet",
-    "hepsi": false,
-    "zaman": 1798101888000,
-    "kisa": true
-   },
-   {
-    "id": "LttrePL5sMg",
-    "baslik": "40 Gram Altından, Değeri 250 Bin TL Olan Kahve Fincanı Üretildi",
-    "kanal": "Bursa Hakimiyet",
-    "hepsi": false,
-    "zaman": 1798101401000,
-    "kisa": true
-   },
-   {
-    "id": "5hJ-oVkcMoY",
-    "baslik": "Bursa'da Osmangazi Belediye Başkanı Erkan Aydın, Basın Mensuplarıyla Bir Araya Geldi",
-    "kanal": "Bursa Hakimiyet",
-    "hepsi": false,
-    "zaman": 1798099550000,
-    "kisa": true
-   },
-   {
-    "id": "5z4VeEOFzog",
-    "baslik": "Burası Bursa, Taşın Altında Kalırlar!",
-    "kanal": "Bursa Hakimiyet",
-    "hepsi": false,
-    "zaman": 1798097748000,
-    "kisa": true
-   },
-   {
-    "id": "MfNbv6KJ-ts",
-    "baslik": "8 Yaşındaki Sümeyra'dan Geriye Videoları Kaldı",
-    "kanal": "Bursa Hakimiyet",
-    "hepsi": false,
-    "zaman": 1798096305000,
-    "kisa": true
-   },
-   {
-    "id": "fnEA3BN8Tdc",
-    "baslik": "Alkolmetreye Üflememek için Direndi, Alkollü Çıkınca Polisi 112'Ye Şikayet Etti",
-    "kanal": "Bursa Hakimiyet",
-    "hepsi": false,
-    "zaman": 1798094486000,
-    "kisa": true
-   },
-   {
-    "id": "gNxX4rWrN2A",
-    "baslik": "Komşuların Bitmeyen Gürültüsüne 17 Bin 700 Lira Ceza Geliyor!",
-    "kanal": "Bursa Hakimiyet",
-    "hepsi": false,
-    "zaman": 1798092304000,
-    "kisa": true
-   },
-   {
-    "id": "gLkWnv4cVxA",
-    "baslik": "Bursa’da küle dönen restoranın kundaklandığı ortaya çıktı",
-    "kanal": "Bursa Hakimiyet",
-    "hepsi": false,
-    "zaman": 1798088991000,
     "kisa": true
    },
    {
@@ -338,75 +402,11 @@
     "kisa": false
    },
    {
-    "id": "J7EhIl9psVI",
-    "baslik": "Bursaspor Ağır Taştır Altında Kalırsınız! | Pres",
-    "kanal": "Bursa Hakimiyet",
-    "hepsi": false,
-    "zaman": 1798028520000,
-    "kisa": true
-   },
-   {
     "id": "x3_JKyTMUzw",
     "baslik": "Bursadan Dünyaya Uzanan Büyük Başarı!",
     "kanal": "Olay",
     "hepsi": false,
     "zaman": 1798018182000,
-    "kisa": true
-   },
-   {
-    "id": "re0gpGlZfBc",
-    "baslik": "Bursada 200 Yıllık Yapı için Kritik Karar!",
-    "kanal": "Olay",
-    "hepsi": false,
-    "zaman": 1798017938000,
-    "kisa": true
-   },
-   {
-    "id": "ZD5NPlkuvyo",
-    "baslik": "Bursanın O İlçesinde Dönüşüm!",
-    "kanal": "Olay",
-    "hepsi": false,
-    "zaman": 1798015482000,
-    "kisa": true
-   },
-   {
-    "id": "JhRoj1YgcQY",
-    "baslik": "7 İlçede Sanat Rüzgârı Esecek!",
-    "kanal": "Olay",
-    "hepsi": false,
-    "zaman": 1798015342000,
-    "kisa": true
-   },
-   {
-    "id": "91DAYJqLTp0",
-    "baslik": "Bursada Öyle Bir Yoğunluk Yaşanıyor ki!",
-    "kanal": "Olay",
-    "hepsi": false,
-    "zaman": 1798015058000,
-    "kisa": true
-   },
-   {
-    "id": "md66tkgfMNI",
-    "baslik": "Ulaşım sorunu nedeniyle sanayiciler, işçiler ve lojistik sektörü temsilcileri eylem yaptı.",
-    "kanal": "Olay",
-    "hepsi": false,
-    "zaman": 1797935158000,
-    "kisa": true
-   },
-   {
-    "id": "7sLxb_h7X6k",
-    "baslik": "Bursada Okul Kapısında Şok!",
-    "kanal": "Olay",
-    "hepsi": false,
-    "zaman": 1797930440000,
-    "kisa": true
-   },
-   {
-    "id": "zyPZEWCwxqw",
-    "baslik": "Bursa’da Üreticinin Beklemediği Kabus!",
-    "kanal": "Olay",
-    "hepsi": false,
-    "zaman": 1797927753000,
     "kisa": true
    },
    {
@@ -514,7 +514,7 @@
     "kisa": false
    }
   ],
-  "alindi": 1798162303443
+  "alindi": 1798213168177
  },
  "lig": {
   "lig": "1. Lig",
@@ -628,10 +628,17 @@
     0
    ]
   },
-  "alindi": 1798185511349
+  "alindi": 1798213168177
  },
  "deprem": {
   "liste": [
+   {
+    "yer": "Örnekköy, Orhangazi",
+    "il": "Bursa",
+    "buyukluk": 1.7,
+    "derinlik": 7,
+    "zaman": 1798203550000
+   },
    {
     "yer": "Vakıf, Yıldırım",
     "il": "Bursa",
@@ -668,10 +675,30 @@
     "zaman": 1797929892000
    }
   ],
-  "alindi": 1798185511349
+  "alindi": 1798213168177
  },
  "eczane": {
   "liste": [
+   {
+    "ad": "Derman Sağlık Eczanesi",
+    "ilce": "Nilüfer",
+    "semt": "",
+    "bas": 1798212600000,
+    "bit": 1798268400000,
+    "adres": "Fethiye Mah. Dr.Mehmet Oktay Sok. No:5/B (Yüksek İhtisas Eğt. Arş. Hst. Nilüfer Ek Bina Karşısı)",
+    "tel": "0224 711 22 28",
+    "konum": "40.2316284,28.9807333"
+   },
+   {
+    "ad": "Aslı Eczanesi",
+    "ilce": "Nilüfer",
+    "semt": "",
+    "bas": 1798212600000,
+    "bit": 1798268400000,
+    "adres": "100.Yıl Mah. Prof.Dr.Erdal İnönü Cad. No: 25/9-I (Özlüce Park İş Merkezi - Saygınkent Yanı)",
+    "tel": "0224 413 75 33",
+    "konum": "40.2258659,28.9063784"
+   },
    {
     "ad": "Beril Eczanesi",
     "ilce": "Nilüfer",
@@ -713,24 +740,14 @@
     "konum": "40.194597,28.983758"
    },
    {
-    "ad": "Derman Sağlık Eczanesi",
-    "ilce": "Nilüfer",
+    "ad": "Genç Eczanesi",
+    "ilce": "Osmangazi",
     "semt": "",
     "bas": 1798212600000,
-    "bit": 1798268400000,
-    "adres": "Fethiye Mah. Dr.Mehmet Oktay Sok. No:5/B (Yüksek İhtisas Eğt. Arş. Hst. Nilüfer Ek Bina Karşısı)",
-    "tel": "0224 711 22 28",
-    "konum": "40.2316284,28.9807333"
-   },
-   {
-    "ad": "Aslı Eczanesi",
-    "ilce": "Nilüfer",
-    "semt": "",
-    "bas": 1798212600000,
-    "bit": 1798268400000,
-    "adres": "100.Yıl Mah. Prof.Dr.Erdal İnönü Cad. No: 25/9-I (Özlüce Park İş Merkezi - Saygınkent Yanı)",
-    "tel": "0224 413 75 33",
-    "konum": "40.2258659,28.9063784"
+    "bit": 1798263000000,
+    "adres": "Soğukkuyu Mah. 1.Hürriyet Cad. No:36/B (Hürriyet Askeri Lojmanları Yanı)",
+    "tel": "0224 502 78 05",
+    "konum": "40.2178228,29.0101231"
    },
    {
     "ad": "Yüksel Eczanesi",
@@ -781,16 +798,6 @@
     "adres": "Altıparmak Mah. Altıparmak Cad. No:86/A (Garanti Bankası Yanı)",
     "tel": "0224 223 84 19",
     "konum": "40.1905989,29.0506411"
-   },
-   {
-    "ad": "Genç Eczanesi",
-    "ilce": "Osmangazi",
-    "semt": "",
-    "bas": 1798212600000,
-    "bit": 1798263000000,
-    "adres": "Soğukkuyu Mah. 1.Hürriyet Cad. No:36/B (Hürriyet Askeri Lojmanları Yanı)",
-    "tel": "0224 502 78 05",
-    "konum": "40.2178228,29.0101231"
    },
    {
     "ad": "Selçukbey Eczanesi",
@@ -1023,6 +1030,6 @@
     "konum": "40.267959,29.651851"
    }
   ],
-  "alindi": 1798185511349
+  "alindi": 1798213168177
  }
 }
