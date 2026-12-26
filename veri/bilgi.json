@@ -1,18 +1,12 @@
 {
  "hava": {
-  "simdi": 9,
-  "kod": 61,
+  "simdi": 8,
+  "kod": 53,
   "gunler": [
    {
-    "gun": "2026-12-25",
-    "kod": 80,
-    "enYuksek": 12,
-    "enDusuk": 7
-   },
-   {
     "gun": "2026-12-26",
-    "kod": 80,
-    "enYuksek": 9,
+    "kod": 61,
+    "enYuksek": 10,
     "enDusuk": 7
    },
    {
@@ -30,22 +24,28 @@
    {
     "gun": "2026-12-29",
     "kod": 45,
-    "enYuksek": 8,
-    "enDusuk": 4
+    "enYuksek": 9,
+    "enDusuk": 3
+   },
+   {
+    "gun": "2026-12-30",
+    "kod": 0,
+    "enYuksek": 10,
+    "enDusuk": 1
    }
   ],
-  "alindi": 1798232102606
+  "alindi": 1798247117847
  },
  "namaz": {
-  "gun": "2026-12-25",
+  "gun": "2026-12-26",
   "vakitler": [
    [
     "İmsak",
-    "06:36"
+    "06:37"
    ],
    [
     "Güneş",
-    "08:17"
+    "08:18"
    ],
    [
     "Öğle",
@@ -53,18 +53,18 @@
    ],
    [
     "İkindi",
-    "15:29"
+    "15:30"
    ],
    [
     "Akşam",
-    "17:50"
+    "17:51"
    ],
    [
     "Yatsı",
     "19:16"
    ]
   ],
-  "alindi": 1798232102606
+  "alindi": 1798247117847
  },
  "doviz": {
   "tarih": "25.12.2026",
@@ -76,16 +76,16 @@
    "euro": 0.2538499977286168,
    "sterlin": 0.2721152445243069
   },
-  "alindi": 1798232102606
+  "alindi": 1798247117847
  },
  "ilceHava": {
   "ilceler": {
    "Osmangazi": {
-    "simdi": 9,
-    "kod": 61
+    "simdi": 8,
+    "kod": 53
    },
    "Nilüfer": {
-    "simdi": 9,
+    "simdi": 8,
     "kod": 61
    },
    "Yıldırım": {
@@ -93,15 +93,15 @@
     "kod": 61
    },
    "İnegöl": {
-    "simdi": 9,
-    "kod": 45
+    "simdi": 8,
+    "kod": 61
    },
    "Gemlik": {
     "simdi": 10,
     "kod": 61
    },
    "Mudanya": {
-    "simdi": 9,
+    "simdi": 10,
     "kod": 61
    },
    "Gürsu": {
@@ -114,27 +114,27 @@
    },
    "Mustafakemalpaşa": {
     "simdi": 9,
-    "kod": 3
+    "kod": 61
    },
    "Karacabey": {
     "simdi": 9,
-    "kod": 3
+    "kod": 61
    },
    "Orhangazi": {
     "simdi": 9,
-    "kod": 80
+    "kod": 61
    },
    "İznik": {
-    "simdi": 11,
-    "kod": 3
+    "simdi": 10,
+    "kod": 61
    },
    "Yenişehir": {
     "simdi": 9,
-    "kod": 3
+    "kod": 61
    },
    "Orhaneli": {
-    "simdi": 8,
-    "kod": 45
+    "simdi": 7,
+    "kod": 51
    },
    "Keles": {
     "simdi": 5,
@@ -142,14 +142,14 @@
    },
    "Büyükorhan": {
     "simdi": 6,
-    "kod": 45
+    "kod": 53
    },
    "Harmancık": {
     "simdi": 7,
-    "kod": 3
+    "kod": 80
    }
   },
-  "alindi": 1798232102606
+  "alindi": 1798247117847
  },
  "video": {
   "liste": [
@@ -514,7 +514,7 @@
     "kisa": false
    }
   ],
-  "alindi": 1798232102606
+  "alindi": 1798247117847
  },
  "lig": {
   "lig": "1. Lig",
@@ -628,7 +628,7 @@
     0
    ]
   },
-  "alindi": 1798232102606
+  "alindi": 1798247117847
  },
  "deprem": {
   "liste": [
@@ -675,10 +675,30 @@
     "zaman": 1797929892000
    }
   ],
-  "alindi": 1798232102606
+  "alindi": 1798247117847
  },
  "eczane": {
   "liste": [
+   {
+    "ad": "Sakura Eczanesi",
+    "ilce": "Nilüfer",
+    "semt": "",
+    "bas": 1798212600000,
+    "bit": 1798268400000,
+    "adres": "Konak Mah. Yıldırım Cad. No:125/A",
+    "tel": "0224 504 15 10",
+    "konum": "40.209571,28.979029"
+   },
+   {
+    "ad": "Yeni Çamlıca Eczanesi",
+    "ilce": "Nilüfer",
+    "semt": "",
+    "bas": 1798212600000,
+    "bit": 1798268400000,
+    "adres": "Çamlıca Mah. Kavakdere Cad. No:154/A (Pazar Yeri Çaprazı)",
+    "tel": "0224 453 24 16",
+    "konum": "40.194597,28.983758"
+   },
    {
     "ad": "Derman Sağlık Eczanesi",
     "ilce": "Nilüfer",
@@ -720,24 +740,14 @@
     "konum": "40.2148699,28.998723"
    },
    {
-    "ad": "Sakura Eczanesi",
-    "ilce": "Nilüfer",
+    "ad": "Cadde Park Eczanesi",
+    "ilce": "Osmangazi",
     "semt": "",
     "bas": 1798212600000,
     "bit": 1798268400000,
-    "adres": "Konak Mah. Yıldırım Cad. No:125/A",
-    "tel": "0224 504 15 10",
-    "konum": "40.209571,28.979029"
-   },
-   {
-    "ad": "Yeni Çamlıca Eczanesi",
-    "ilce": "Nilüfer",
-    "semt": "",
-    "bas": 1798212600000,
-    "bit": 1798268400000,
-    "adres": "Çamlıca Mah. Kavakdere Cad. No:154/A (Pazar Yeri Çaprazı)",
-    "tel": "0224 453 24 16",
-    "konum": "40.194597,28.983758"
+    "adres": "Altıparmak Mah. Altıparmak Cad. No:86/A (Garanti Bankası Yanı)",
+    "tel": "0224 223 84 19",
+    "konum": "40.1905989,29.0506411"
    },
    {
     "ad": "Genç Eczanesi",
@@ -790,26 +800,6 @@
     "konum": "40.262327,28.950891"
    },
    {
-    "ad": "Cadde Park Eczanesi",
-    "ilce": "Osmangazi",
-    "semt": "",
-    "bas": 1798212600000,
-    "bit": 1798268400000,
-    "adres": "Altıparmak Mah. Altıparmak Cad. No:86/A (Garanti Bankası Yanı)",
-    "tel": "0224 223 84 19",
-    "konum": "40.1905989,29.0506411"
-   },
-   {
-    "ad": "Selçukbey Eczanesi",
-    "ilce": "Yıldırım",
-    "semt": "",
-    "bas": 1798212600000,
-    "bit": 1798268400000,
-    "adres": "Ertuğrulgazi Mah. Selçukbey Cad. No:96/A (Mesken/Siteler Arası - Özdilek Altı)",
-    "tel": "0224 366 37 69",
-    "konum": "40.1800537,29.1177499"
-   },
-   {
     "ad": "Berke Eczanesi",
     "ilce": "Yıldırım",
     "semt": "",
@@ -830,6 +820,16 @@
     "konum": "40.1866559,29.0786188"
    },
    {
+    "ad": "Selçukbey Eczanesi",
+    "ilce": "Yıldırım",
+    "semt": "",
+    "bas": 1798212600000,
+    "bit": 1798268400000,
+    "adres": "Ertuğrulgazi Mah. Selçukbey Cad. No:96/A (Mesken/Siteler Arası - Özdilek Altı)",
+    "tel": "0224 366 37 69",
+    "konum": "40.1800537,29.1177499"
+   },
+   {
     "ad": "Büyükorhan Eczanesi",
     "ilce": "Büyükorhan",
     "semt": "",
@@ -838,16 +838,6 @@
     "adres": "Orhan Mah. Dr.İbrahim Öktem Cad. No:13/B",
     "tel": "0224 841 23 70",
     "konum": "39.7746398,28.8825165"
-   },
-   {
-    "ad": "Fırtına Eczanesi",
-    "ilce": "Gemlik",
-    "semt": "",
-    "bas": 1798212600000,
-    "bit": 1798232400000,
-    "adres": "Hisar Mah. Kına Sok. No:35/I-A",
-    "tel": "0224 513 37 37",
-    "konum": "40.421106,29.157668"
    },
    {
     "ad": "Sevinç Saral Eczanesi",
@@ -880,26 +870,6 @@
     "konum": "39.6791425,29.1549664"
    },
    {
-    "ad": "Hayat Eczanesi",
-    "ilce": "İnegöl",
-    "semt": "",
-    "bas": 1798210800000,
-    "bit": 1798236000000,
-    "adres": "Süleymaniye Mah. Koyuncu Sok. No:8/A",
-    "tel": "0224 713 56 63",
-    "konum": "40.0857,29.50598"
-   },
-   {
-    "ad": "Enver Eczanesi",
-    "ilce": "İnegöl",
-    "semt": "",
-    "bas": 1798210800000,
-    "bit": 1798236000000,
-    "adres": "Fatih Mah. Alanyurt Cad. No:113/D (İnegöl Ağız ve Diş Sağlığı Hastanesi Karşısı)",
-    "tel": "0224 504 80 80",
-    "konum": "40.10834,29.51384"
-   },
-   {
     "ad": "Eslem Eczanesi",
     "ilce": "İnegöl",
     "semt": "",
@@ -930,16 +900,6 @@
     "konum": "40.211564,28.361444"
    },
    {
-    "ad": "Çınar Eczanesi",
-    "ilce": "Keles",
-    "semt": "",
-    "bas": 1798210800000,
-    "bit": 1798232400000,
-    "adres": "Cuma Mah. Tahir Hoca Cad. No:1",
-    "tel": "0224 861 30 72",
-    "konum": "39.9132654,29.2327243"
-   },
-   {
     "ad": "İlker Eczanesi",
     "ilce": "Kestel",
     "semt": "",
@@ -948,16 +908,6 @@
     "adres": "Vani Mehmet Mah. Hakim Aytekin Baysal Sok. No:9/B",
     "tel": "0224 372 44 20",
     "konum": "40.199286,29.213564"
-   },
-   {
-    "ad": "Çalı Ceren Eczanesi",
-    "ilce": "Nilüfer",
-    "semt": "Çalı",
-    "bas": 1798210800000,
-    "bit": 1798218000000,
-    "adres": "Çalı Mah. 149. Sokak No:4/A (İcap Nöbetçidir)",
-    "tel": "0224 482 28 28",
-    "konum": "40.1721521,28.9203544"
    },
    {
     "ad": "Kutluay Eczanesi",
@@ -1030,6 +980,6 @@
     "konum": "40.267959,29.651851"
    }
   ],
-  "alindi": 1798213168177
+  "alindi": 1798247117847
  }
 }
