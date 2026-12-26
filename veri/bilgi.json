@@ -1,18 +1,18 @@
 {
  "hava": {
-  "simdi": 8,
-  "kod": 53,
+  "simdi": 9,
+  "kod": 3,
   "gunler": [
    {
     "gun": "2026-12-26",
     "kod": 61,
-    "enYuksek": 10,
+    "enYuksek": 9,
     "enDusuk": 7
    },
    {
     "gun": "2026-12-27",
     "kod": 61,
-    "enYuksek": 8,
+    "enYuksek": 9,
     "enDusuk": 7
    },
    {
@@ -23,18 +23,18 @@
    },
    {
     "gun": "2026-12-29",
-    "kod": 45,
-    "enYuksek": 9,
-    "enDusuk": 3
+    "kod": 61,
+    "enYuksek": 10,
+    "enDusuk": 5
    },
    {
     "gun": "2026-12-30",
-    "kod": 0,
+    "kod": 80,
     "enYuksek": 10,
-    "enDusuk": 1
+    "enDusuk": 3
    }
   ],
-  "alindi": 1798247117847
+  "alindi": 1798269147541
  },
  "namaz": {
   "gun": "2026-12-26",
@@ -64,7 +64,7 @@
     "19:16"
    ]
   ],
-  "alindi": 1798247117847
+  "alindi": 1798269147541
  },
  "doviz": {
   "tarih": "25.12.2026",
@@ -76,53 +76,53 @@
    "euro": 0.2538499977286168,
    "sterlin": 0.2721152445243069
   },
-  "alindi": 1798247117847
+  "alindi": 1798269147541
  },
  "ilceHava": {
   "ilceler": {
    "Osmangazi": {
-    "simdi": 8,
-    "kod": 53
+    "simdi": 9,
+    "kod": 3
    },
    "Nilüfer": {
-    "simdi": 8,
-    "kod": 61
+    "simdi": 9,
+    "kod": 3
    },
    "Yıldırım": {
     "simdi": 9,
-    "kod": 61
+    "kod": 3
    },
    "İnegöl": {
     "simdi": 8,
-    "kod": 61
+    "kod": 45
    },
    "Gemlik": {
     "simdi": 10,
-    "kod": 61
+    "kod": 3
    },
    "Mudanya": {
     "simdi": 10,
-    "kod": 61
+    "kod": 3
    },
    "Gürsu": {
     "simdi": 10,
-    "kod": 61
+    "kod": 3
    },
    "Kestel": {
     "simdi": 9,
-    "kod": 61
+    "kod": 3
    },
    "Mustafakemalpaşa": {
     "simdi": 9,
-    "kod": 61
+    "kod": 3
    },
    "Karacabey": {
     "simdi": 9,
-    "kod": 61
+    "kod": 3
    },
    "Orhangazi": {
     "simdi": 9,
-    "kod": 61
+    "kod": 3
    },
    "İznik": {
     "simdi": 10,
@@ -134,22 +134,22 @@
    },
    "Orhaneli": {
     "simdi": 7,
-    "kod": 51
+    "kod": 45
    },
    "Keles": {
     "simdi": 5,
-    "kod": 80
+    "kod": 3
    },
    "Büyükorhan": {
-    "simdi": 6,
-    "kod": 53
+    "simdi": 5,
+    "kod": 45
    },
    "Harmancık": {
     "simdi": 7,
-    "kod": 80
+    "kod": 45
    }
   },
-  "alindi": 1798247117847
+  "alindi": 1798269147541
  },
  "video": {
   "liste": [
@@ -628,7 +628,7 @@
     0
    ]
   },
-  "alindi": 1798247117847
+  "alindi": 1798269147541
  },
  "deprem": {
   "liste": [
@@ -675,7 +675,7 @@
     "zaman": 1797929892000
    }
   ],
-  "alindi": 1798247117847
+  "alindi": 1798269147541
  },
  "eczane": {
   "liste": [
