@@ -1,6 +1,6 @@
 {
  "hava": {
-  "simdi": 9,
+  "simdi": 8,
   "kod": 3,
   "gunler": [
    {
@@ -12,29 +12,29 @@
    {
     "gun": "2026-12-27",
     "kod": 61,
-    "enYuksek": 9,
-    "enDusuk": 7
+    "enYuksek": 8,
+    "enDusuk": 6
    },
    {
     "gun": "2026-12-28",
     "kod": 61,
     "enYuksek": 7,
-    "enDusuk": 6
+    "enDusuk": 5
    },
    {
     "gun": "2026-12-29",
     "kod": 61,
     "enYuksek": 10,
-    "enDusuk": 5
+    "enDusuk": 4
    },
    {
     "gun": "2026-12-30",
-    "kod": 80,
+    "kod": 3,
     "enYuksek": 10,
-    "enDusuk": 3
+    "enDusuk": 2
    }
   ],
-  "alindi": 1798269147541
+  "alindi": 1798294126545
  },
  "namaz": {
   "gun": "2026-12-26",
@@ -64,7 +64,7 @@
     "19:16"
    ]
   ],
-  "alindi": 1798269147541
+  "alindi": 1798294126545
  },
  "doviz": {
   "tarih": "25.12.2026",
@@ -76,16 +76,16 @@
    "euro": 0.2538499977286168,
    "sterlin": 0.2721152445243069
   },
-  "alindi": 1798269147541
+  "alindi": 1798294126545
  },
  "ilceHava": {
   "ilceler": {
    "Osmangazi": {
-    "simdi": 9,
+    "simdi": 8,
     "kod": 3
    },
    "Nilüfer": {
-    "simdi": 9,
+    "simdi": 8,
     "kod": 3
    },
    "Yıldırım": {
@@ -94,15 +94,15 @@
    },
    "İnegöl": {
     "simdi": 8,
-    "kod": 45
+    "kod": 61
    },
    "Gemlik": {
     "simdi": 10,
     "kod": 3
    },
    "Mudanya": {
-    "simdi": 10,
-    "kod": 3
+    "simdi": 9,
+    "kod": 61
    },
    "Gürsu": {
     "simdi": 10,
@@ -113,7 +113,7 @@
     "kod": 3
    },
    "Mustafakemalpaşa": {
-    "simdi": 9,
+    "simdi": 8,
     "kod": 3
    },
    "Karacabey": {
@@ -121,12 +121,12 @@
     "kod": 3
    },
    "Orhangazi": {
-    "simdi": 9,
+    "simdi": 8,
     "kod": 3
    },
    "İznik": {
     "simdi": 10,
-    "kod": 61
+    "kod": 3
    },
    "Yenişehir": {
     "simdi": 9,
@@ -134,25 +134,185 @@
    },
    "Orhaneli": {
     "simdi": 7,
-    "kod": 45
+    "kod": 3
    },
    "Keles": {
     "simdi": 5,
-    "kod": 3
+    "kod": 2
    },
    "Büyükorhan": {
-    "simdi": 5,
-    "kod": 45
+    "simdi": 4,
+    "kod": 3
    },
    "Harmancık": {
     "simdi": 7,
-    "kod": 45
+    "kod": 3
    }
   },
-  "alindi": 1798269147541
+  "alindi": 1798294126545
  },
  "video": {
   "liste": [
+   {
+    "id": "_loUhz9c_Ns",
+    "baslik": "Etiyopya Federasyonu Dahi Ceza Keser!",
+    "kanal": "Bursa Hakimiyet",
+    "hepsi": false,
+    "zaman": 1798288854000,
+    "kisa": true
+   },
+   {
+    "id": "nQtl_7G0kfs",
+    "baslik": "Yerli ve Milli Savaş Uçağı Kaan'ın Yeni Görüntüleri Paylaşıldı",
+    "kanal": "Bursa Hakimiyet",
+    "hepsi": false,
+    "zaman": 1798285531000,
+    "kisa": true
+   },
+   {
+    "id": "yAQw5Nu9Ils",
+    "baslik": "Uludağ’da telesiyej arızasında mahsur kalan vatandaşlar o anları anlattı",
+    "kanal": "Bursa Hakimiyet",
+    "hepsi": false,
+    "zaman": 1798285298000,
+    "kisa": true
+   },
+   {
+    "id": "zBPW2jHMdVs",
+    "baslik": "Uludağda Telesiyejde Mahsur Kaldı, Yaşadıklarını Anlattı!",
+    "kanal": "Olay",
+    "hepsi": false,
+    "zaman": 1798284629000,
+    "kisa": true
+   },
+   {
+    "id": "yo0LYYln3vQ",
+    "baslik": "Uludağda Kurtarma Anları Kamerada!",
+    "kanal": "Olay",
+    "hepsi": false,
+    "zaman": 1798281285000,
+    "kisa": true
+   },
+   {
+    "id": "OZC-nlUMAiA",
+    "baslik": "Uludağda Korku Dolu Anlar!",
+    "kanal": "Olay",
+    "hepsi": false,
+    "zaman": 1798281162000,
+    "kisa": true
+   },
+   {
+    "id": "pfh24-jWJRo",
+    "baslik": "Yılbaşını Uludağda Karşılamanın Bedeli Belli Oldu!",
+    "kanal": "Olay",
+    "hepsi": false,
+    "zaman": 1798281095000,
+    "kisa": true
+   },
+   {
+    "id": "O3sipw-PovQ",
+    "baslik": "Bursada Buz Tutan Gölette Şaşırtan Görüntüler!",
+    "kanal": "Olay",
+    "hepsi": false,
+    "zaman": 1798281010000,
+    "kisa": true
+   },
+   {
+    "id": "2-VCJo0SUzM",
+    "baslik": "Uludağ'da Telesiyejde Mahsur Kalıp Kurtarılan Kadın O Anları Anlattı",
+    "kanal": "Bursa Hakimiyet",
+    "hepsi": false,
+    "zaman": 1798280898000,
+    "kisa": true
+   },
+   {
+    "id": "pKGXGBEXWNI",
+    "baslik": "Uludağ’da telesiyej arızasında 72 kişi mahsur kaldı: 2 vatandaş halatla böyle kurtarıldı.",
+    "kanal": "Bursa Hakimiyet",
+    "hepsi": false,
+    "zaman": 1798279191000,
+    "kisa": true
+   },
+   {
+    "id": "tVhgEdNIkPk",
+    "baslik": "Uludağ’da telesiyej arızası: Mahsur kalan 72 kişiyi kurtarma çalışmaları sürüyor",
+    "kanal": "Bursa Hakimiyet",
+    "hepsi": false,
+    "zaman": 1798278746000,
+    "kisa": true
+   },
+   {
+    "id": "FOiIBUxye-A",
+    "baslik": "Bursa Uludağ'da Telesiyej Arızalandı: 72 Kişi Mahsur Kaldı!",
+    "kanal": "Bursa Hakimiyet",
+    "hepsi": false,
+    "zaman": 1798278743000,
+    "kisa": true
+   },
+   {
+    "id": "dXU61WBZgj4",
+    "baslik": "Bursada Trafikte Korkutan Dakikalar!",
+    "kanal": "Olay",
+    "hepsi": false,
+    "zaman": 1798275358000,
+    "kisa": true
+   },
+   {
+    "id": "EMXhX01cR0w",
+    "baslik": "Handa Korkutan Anlar!",
+    "kanal": "Olay",
+    "hepsi": false,
+    "zaman": 1798275170000,
+    "kisa": true
+   },
+   {
+    "id": "KphjRdRgYhk",
+    "baslik": "Bursa'da Buz Tutan Göletin Üzerinde Yürüdü, Buzu Kırıp Suya Girdi!",
+    "kanal": "Bursa Hakimiyet",
+    "hepsi": false,
+    "zaman": 1798273466000,
+    "kisa": true
+   },
+   {
+    "id": "9PUvTGDy7MM",
+    "baslik": "Ece Naz Macit Soruşturmasında Yeni Detaylar Ortaya Çıktı!",
+    "kanal": "Bursa Hakimiyet",
+    "hepsi": false,
+    "zaman": 1798272510000,
+    "kisa": true
+   },
+   {
+    "id": "m-h1IJYeXh4",
+    "baslik": "Iphone Alabilmek için Böbreğini Sattı!",
+    "kanal": "Bursa Hakimiyet",
+    "hepsi": false,
+    "zaman": 1798271798000,
+    "kisa": true
+   },
+   {
+    "id": "XAE-k6d7s6A",
+    "baslik": "Bursaspor’un Listesinde Var",
+    "kanal": "Bursa Hakimiyet",
+    "hepsi": false,
+    "zaman": 1798269108000,
+    "kisa": true
+   },
+   {
+    "id": "qG_lVGFs6sE",
+    "baslik": "Destici'den 'Made In Europe' Değerlendirmesi",
+    "kanal": "Bursa Hakimiyet",
+    "hepsi": false,
+    "zaman": 1798266530000,
+    "kisa": true
+   },
+   {
+    "id": "BTDCkFdzb_g",
+    "baslik": "Bursa'nın 1060 Mahallesi Tek Tuşla Analiz Edilecek!",
+    "kanal": "Bursa Hakimiyet",
+    "hepsi": false,
+    "zaman": 1798265838000,
+    "kisa": true
+   },
    {
     "id": "B7Qepy6LNVc",
     "baslik": "Bedensel Engelli Derya'nın Gelinlik Hayali Gerçek Oldu!",
@@ -168,14 +328,6 @@
     "hepsi": false,
     "zaman": 1798196978000,
     "kisa": true
-   },
-   {
-    "id": "pUhyVwHr8M8",
-    "baslik": "Bursaspor’un Transfer Gündemi ve Futboldaki Skandallar! | Yorumlayalım",
-    "kanal": "Bursa Hakimiyet",
-    "hepsi": false,
-    "zaman": 1798196954000,
-    "kisa": false
    },
    {
     "id": "9rzJSlhGKXc",
@@ -202,44 +354,12 @@
     "kisa": true
    },
    {
-    "id": "CNepUMRw3kA",
-    "baslik": "Dedesini uçakla Bursa'dan Konya'ya cuma namazı kılmaya götürdü",
-    "kanal": "Bursa Hakimiyet",
-    "hepsi": false,
-    "zaman": 1798194642000,
-    "kisa": true
-   },
-   {
-    "id": "BYA_Z_QtmKM",
-    "baslik": "Bursa'da milyonluk makaron operasyonu, 5 kişi tutuklandı",
-    "kanal": "Bursa Hakimiyet",
-    "hepsi": false,
-    "zaman": 1798190436000,
-    "kisa": true
-   },
-   {
-    "id": "GAZSZjnV4EQ",
-    "baslik": "Yatırım Yapacaklar Dikkat! Altın Alınmalı mı? 2027’de Rakamlar Ne Olacak?",
-    "kanal": "Bursa Hakimiyet",
-    "hepsi": false,
-    "zaman": 1798188628000,
-    "kisa": true
-   },
-   {
     "id": "NwMQ-HczoaE",
     "baslik": "Bursada Yıkım Öncesi Şaşırtan Hareket!",
     "kanal": "Olay",
     "hepsi": false,
     "zaman": 1798187374000,
     "kisa": true
-   },
-   {
-    "id": "Xz1Kh_CJcEA",
-    "baslik": "Yatırım Yapacaklar Dikkat! Altın Alınmalı mı? 2027’de Rakamlar Ne Olacak? | Mahfel",
-    "kanal": "Bursa Hakimiyet",
-    "hepsi": false,
-    "zaman": 1798186856000,
-    "kisa": false
    },
    {
     "id": "RiE8S2CPnK8",
@@ -266,115 +386,11 @@
     "kisa": true
    },
    {
-    "id": "7DvdUBFi_n0",
-    "baslik": "Mudanya’da kaçak yapı yıkımına çatıya çıkarak engel olmak istedi",
-    "kanal": "Bursa Hakimiyet",
-    "hepsi": false,
-    "zaman": 1798185106000,
-    "kisa": true
-   },
-   {
-    "id": "2sU6amSGack",
-    "baslik": "Bursa'da okul önünde kadın veliler birbirine girdi",
-    "kanal": "Bursa Hakimiyet",
-    "hepsi": false,
-    "zaman": 1798183647000,
-    "kisa": true
-   },
-   {
-    "id": "4vXazO1TryQ",
-    "baslik": "Bursa'da 'laf' atma kavgası: Uçan tekmeler, yumruklar konuştu",
-    "kanal": "Bursa Hakimiyet",
-    "hepsi": false,
-    "zaman": 1798181853000,
-    "kisa": true
-   },
-   {
-    "id": "0qg1CvJP3XQ",
-    "baslik": "Bursa'da uyuşturucu operasyonu: O anlar kamerada",
-    "kanal": "Bursa Hakimiyet",
-    "hepsi": false,
-    "zaman": 1798176287000,
-    "kisa": true
-   },
-   {
     "id": "l_bRiyCPF7A",
     "baslik": "Tonlarca Toprak Bir Anda Etrafına Saçıldı!",
     "kanal": "Olay",
     "hepsi": false,
     "zaman": 1798110887000,
-    "kisa": true
-   },
-   {
-    "id": "YgLNUDo1Nvw",
-    "baslik": "Ertuğrul Ersoy’un Gözünde Süper Lig’i Gördüm",
-    "kanal": "Bursa Hakimiyet",
-    "hepsi": false,
-    "zaman": 1798110348000,
-    "kisa": true
-   },
-   {
-    "id": "0awAb_QRYQA",
-    "baslik": "Osmangazi Belediye Başkanı Erkan Aydın 1000 Günü Değerlendirdi",
-    "kanal": "Olay",
-    "hepsi": false,
-    "zaman": 1798108886000,
-    "kisa": false
-   },
-   {
-    "id": "yDB8hml9WQk",
-    "baslik": "Bursa’da Çay Ocağının Maskotu Herkesi Gülümsetiyor!",
-    "kanal": "Olay",
-    "hepsi": false,
-    "zaman": 1798108442000,
-    "kisa": true
-   },
-   {
-    "id": "Bh7u0T5AWNY",
-    "baslik": "28 Yıllık Otomobiline Duygusal Şekilde Veda Eden Bayram Dede Sosyal Medyada İlgi Gördü",
-    "kanal": "Bursa Hakimiyet",
-    "hepsi": false,
-    "zaman": 1798107758000,
-    "kisa": true
-   },
-   {
-    "id": "1qoM_D-hEw8",
-    "baslik": "Bursa'da 200 Yıllık Üftade Türbesi Yıkım Nedeniyle Ziyarete Kapatıldı",
-    "kanal": "Bursa Hakimiyet",
-    "hepsi": false,
-    "zaman": 1798104469000,
-    "kisa": true
-   },
-   {
-    "id": "gZX4N2YjJVQ",
-    "baslik": "2027 yılı 2021 yılının aynısı olacak!",
-    "kanal": "Bursa Hakimiyet",
-    "hepsi": false,
-    "zaman": 1798104160000,
-    "kisa": true
-   },
-   {
-    "id": "2WBzw3v-E3E",
-    "baslik": "Bursa’da Sokak Ortasında Gergin Anlar!",
-    "kanal": "Olay",
-    "hepsi": false,
-    "zaman": 1798102133000,
-    "kisa": true
-   },
-   {
-    "id": "9080YesnBmM",
-    "baslik": "Bursa’da Restorana Kundaklama!",
-    "kanal": "Olay",
-    "hepsi": false,
-    "zaman": 1798102042000,
-    "kisa": true
-   },
-   {
-    "id": "w6ITzbL4ji0",
-    "baslik": "Bursa’da Fiyat Denetimleri!",
-    "kanal": "Olay",
-    "hepsi": false,
-    "zaman": 1798032585000,
     "kisa": true
    },
    {
@@ -386,28 +402,12 @@
     "kisa": false
    },
    {
-    "id": "Xbf2dU1pUuQ",
-    "baslik": "Bursa’da Hayat Kurtaran Müdahale Kamerada!",
-    "kanal": "Olay",
-    "hepsi": false,
-    "zaman": 1798032074000,
-    "kisa": true
-   },
-   {
     "id": "SqUt2rNigTQ",
     "baslik": "U19 Gelişim Ligi | Bursaspor - Pendikspor | CANLI",
     "kanal": "Bursaspor",
     "hepsi": true,
     "zaman": 1798031239000,
     "kisa": false
-   },
-   {
-    "id": "x3_JKyTMUzw",
-    "baslik": "Bursadan Dünyaya Uzanan Büyük Başarı!",
-    "kanal": "Olay",
-    "hepsi": false,
-    "zaman": 1798018182000,
-    "kisa": true
    },
    {
     "id": "uRsqMOSrHgM",
@@ -514,7 +514,7 @@
     "kisa": false
    }
   ],
-  "alindi": 1798247117847
+  "alindi": 1798294126545
  },
  "lig": {
   "lig": "1. Lig",
@@ -628,7 +628,7 @@
     0
    ]
   },
-  "alindi": 1798269147541
+  "alindi": 1798294126545
  },
  "deprem": {
   "liste": [
@@ -675,7 +675,7 @@
     "zaman": 1797929892000
    }
   ],
-  "alindi": 1798269147541
+  "alindi": 1798294126545
  },
  "eczane": {
   "liste": [
