@@ -34,7 +34,7 @@
     "enDusuk": 1
    }
   ],
-  "alindi": 1798324105263
+  "alindi": 1798335971530
  },
  "namaz": {
   "gun": "2026-12-27",
@@ -64,7 +64,7 @@
     "19:17"
    ]
   ],
-  "alindi": 1798324105263
+  "alindi": 1798335971530
  },
  "doviz": {
   "tarih": "25.12.2026",
@@ -76,7 +76,7 @@
    "euro": 0.2538499977286168,
    "sterlin": 0.2721152445243069
   },
-  "alindi": 1798324105263
+  "alindi": 1798335971530
  },
  "ilceHava": {
   "ilceler": {
@@ -94,10 +94,10 @@
    },
    "İnegöl": {
     "simdi": 6,
-    "kod": 61
+    "kod": 3
    },
    "Gemlik": {
-    "simdi": 8,
+    "simdi": 7,
     "kod": 3
    },
    "Mudanya": {
@@ -117,11 +117,11 @@
     "kod": 3
    },
    "Karacabey": {
-    "simdi": 7,
+    "simdi": 8,
     "kod": 3
    },
    "Orhangazi": {
-    "simdi": 7,
+    "simdi": 6,
     "kod": 3
    },
    "İznik": {
@@ -129,7 +129,7 @@
     "kod": 3
    },
    "Yenişehir": {
-    "simdi": 7,
+    "simdi": 6,
     "kod": 3
    },
    "Orhaneli": {
@@ -141,15 +141,15 @@
     "kod": 3
    },
    "Büyükorhan": {
-    "simdi": 3,
-    "kod": 3
+    "simdi": 2,
+    "kod": 45
    },
    "Harmancık": {
-    "simdi": 5,
-    "kod": 61
+    "simdi": 4,
+    "kod": 3
    }
   },
-  "alindi": 1798324105263
+  "alindi": 1798335971530
  },
  "video": {
   "liste": [
@@ -514,7 +514,7 @@
     "kisa": false
    }
   ],
-  "alindi": 1798324105263
+  "alindi": 1798335971530
  },
  "lig": {
   "lig": "1. Lig",
@@ -628,7 +628,7 @@
     0
    ]
   },
-  "alindi": 1798324105263
+  "alindi": 1798335971530
  },
  "deprem": {
   "liste": [
@@ -675,7 +675,7 @@
     "zaman": 1797929892000
    }
   ],
-  "alindi": 1798324105263
+  "alindi": 1798335971530
  },
  "eczane": {
   "liste": [
