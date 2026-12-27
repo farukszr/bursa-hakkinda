@@ -1,29 +1,29 @@
 {
  "hava": {
   "simdi": 7,
-  "kod": 3,
+  "kod": 61,
   "gunler": [
    {
     "gun": "2026-12-27",
     "kod": 61,
-    "enYuksek": 8,
+    "enYuksek": 7,
     "enDusuk": 6
    },
    {
     "gun": "2026-12-28",
     "kod": 61,
     "enYuksek": 7,
-    "enDusuk": 4
+    "enDusuk": 5
    },
    {
     "gun": "2026-12-29",
     "kod": 61,
-    "enYuksek": 9,
+    "enYuksek": 10,
     "enDusuk": 4
    },
    {
     "gun": "2026-12-30",
-    "kod": 2,
+    "kod": 80,
     "enYuksek": 10,
     "enDusuk": 3
    },
@@ -34,7 +34,7 @@
     "enDusuk": 1
    }
   ],
-  "alindi": 1798335971530
+  "alindi": 1798357829696
  },
  "namaz": {
   "gun": "2026-12-27",
@@ -53,7 +53,7 @@
    ],
    [
     "İkindi",
-    "15:31"
+    "15:30"
    ],
    [
     "Akşam",
@@ -64,7 +64,7 @@
     "19:17"
    ]
   ],
-  "alindi": 1798335971530
+  "alindi": 1798357829696
  },
  "doviz": {
   "tarih": "25.12.2026",
@@ -76,13 +76,13 @@
    "euro": 0.2538499977286168,
    "sterlin": 0.2721152445243069
   },
-  "alindi": 1798335971530
+  "alindi": 1798357829696
  },
  "ilceHava": {
   "ilceler": {
    "Osmangazi": {
     "simdi": 7,
-    "kod": 3
+    "kod": 61
    },
    "Nilüfer": {
     "simdi": 7,
@@ -90,14 +90,14 @@
    },
    "Yıldırım": {
     "simdi": 7,
-    "kod": 3
+    "kod": 61
    },
    "İnegöl": {
     "simdi": 6,
-    "kod": 3
+    "kod": 61
    },
    "Gemlik": {
-    "simdi": 7,
+    "simdi": 8,
     "kod": 3
    },
    "Mudanya": {
@@ -106,22 +106,22 @@
    },
    "Gürsu": {
     "simdi": 8,
-    "kod": 3
+    "kod": 61
    },
    "Kestel": {
     "simdi": 7,
-    "kod": 3
+    "kod": 61
    },
    "Mustafakemalpaşa": {
-    "simdi": 7,
-    "kod": 3
+    "simdi": 8,
+    "kod": 61
    },
    "Karacabey": {
     "simdi": 8,
     "kod": 3
    },
    "Orhangazi": {
-    "simdi": 6,
+    "simdi": 7,
     "kod": 3
    },
    "İznik": {
@@ -130,26 +130,26 @@
    },
    "Yenişehir": {
     "simdi": 6,
-    "kod": 3
+    "kod": 61
    },
    "Orhaneli": {
-    "simdi": 5,
-    "kod": 45
+    "simdi": 4,
+    "kod": 61
    },
    "Keles": {
-    "simdi": 2,
-    "kod": 3
+    "simdi": 4,
+    "kod": 61
    },
    "Büyükorhan": {
     "simdi": 2,
-    "kod": 45
+    "kod": 61
    },
    "Harmancık": {
-    "simdi": 4,
-    "kod": 3
+    "simdi": 5,
+    "kod": 61
    }
   },
-  "alindi": 1798335971530
+  "alindi": 1798357829696
  },
  "video": {
   "liste": [
@@ -628,7 +628,7 @@
     0
    ]
   },
-  "alindi": 1798335971530
+  "alindi": 1798357829696
  },
  "deprem": {
   "liste": [
@@ -675,311 +675,381 @@
     "zaman": 1797929892000
    }
   ],
-  "alindi": 1798335971530
+  "alindi": 1798357829696
  },
  "eczane": {
   "liste": [
    {
-    "ad": "Sakura Eczanesi",
+    "ad": "Sezgi Eczanesi",
     "ilce": "Nilüfer",
     "semt": "",
-    "bas": 1798212600000,
-    "bit": 1798268400000,
-    "adres": "Konak Mah. Yıldırım Cad. No:125/A",
-    "tel": "0224 504 15 10",
-    "konum": "40.209571,28.979029"
+    "bas": 1798349400000,
+    "bit": 1798435800000,
+    "adres": "Altınşehir Mah. Uğur Mumcu Bulvarı No:76A/D (Taşyakan Sitesi A-Blok)",
+    "tel": "0224 413 50 75",
+    "konum": "40.2209687,28.9165338"
    },
    {
-    "ad": "Yeni Çamlıca Eczanesi",
+    "ad": "Emre Eryılmaz Eczanesi",
     "ilce": "Nilüfer",
     "semt": "",
-    "bas": 1798212600000,
-    "bit": 1798268400000,
-    "adres": "Çamlıca Mah. Kavakdere Cad. No:154/A (Pazar Yeri Çaprazı)",
-    "tel": "0224 453 24 16",
-    "konum": "40.194597,28.983758"
+    "bas": 1798349400000,
+    "bit": 1798435800000,
+    "adres": "İhsaniye Mah. Okul Cad. No:68/A (Cavit Çağlar Ortaokulu Altı - Şok Market Yanı)",
+    "tel": "0224 408 48 98",
+    "konum": "40.221059,28.988036"
    },
    {
-    "ad": "Derman Sağlık Eczanesi",
+    "ad": "Merkez Nilüfer Eczanesi",
     "ilce": "Nilüfer",
     "semt": "",
-    "bas": 1798212600000,
-    "bit": 1798268400000,
-    "adres": "Fethiye Mah. Dr.Mehmet Oktay Sok. No:5/B (Yüksek İhtisas Eğt. Arş. Hst. Nilüfer Ek Bina Karşısı)",
-    "tel": "0224 711 22 28",
-    "konum": "40.2316284,28.9807333"
+    "bas": 1798349400000,
+    "bit": 1798435800000,
+    "adres": "Konak Mah. Yıldırım Cad. No:25 Beşevler (Özel Jimer Hastanesi Sırası Beşevler Girişi)",
+    "tel": "0224 451 06 66",
+    "konum": "40.2075779,28.989822"
    },
    {
-    "ad": "Aslı Eczanesi",
+    "ad": "İrem Eczanesi",
     "ilce": "Nilüfer",
     "semt": "",
-    "bas": 1798212600000,
-    "bit": 1798268400000,
-    "adres": "100.Yıl Mah. Prof.Dr.Erdal İnönü Cad. No: 25/9-I (Özlüce Park İş Merkezi - Saygınkent Yanı)",
-    "tel": "0224 413 75 33",
-    "konum": "40.2258659,28.9063784"
+    "bas": 1798349400000,
+    "bit": 1798435800000,
+    "adres": "Demirci Mah. Kavaklıdere Cad. No:22B/11 (Altın Davet Düğün Salonu - Bim/İsra Market Arası)",
+    "tel": "0224 236 47 36",
+    "konum": "40.192752,28.940672"
    },
    {
-    "ad": "Beril Eczanesi",
+    "ad": "Gamze Çiçek Eczanesi",
     "ilce": "Nilüfer",
     "semt": "",
-    "bas": 1798212600000,
-    "bit": 1798268400000,
-    "adres": "30 Ağustos Zafer Mah. Çamlık Bulvarı No:15A/D (Kale Trend Sitesi Altı - A101 Market Yanı)",
-    "tel": "0224 999 24 30",
-    "konum": "40.1995737,28.8428176"
+    "bas": 1798349400000,
+    "bit": 1798435800000,
+    "adres": "23 Nisan Mah. Mithatpaşa Cad. No:17A/E (Çiçek Park Evleri A-Blok)",
+    "tel": "0224 443 15 51",
+    "konum": "40.2205097,28.9423642"
    },
    {
-    "ad": "Onur Yücesoy Eczanesi",
+    "ad": "Doğanköy Eczanesi",
     "ilce": "Nilüfer",
     "semt": "",
-    "bas": 1798212600000,
-    "bit": 1798268400000,
-    "adres": "Karaman Mah. Gürbüzler Cad. No:20 (İzmir Yolu Durak Muhallebicisi Arkası)",
-    "tel": "0224 246 11 66",
-    "konum": "40.2148699,28.998723"
+    "bas": 1798349400000,
+    "bit": 1798435800000,
+    "adres": "Doğanköy Mah. Cumhuriyet Cad. No:62Ad (Şehir Hastanesi Karşısı - Doğanköy Doku Kumova Sitesi Altı)",
+    "tel": "0555 209 16 16",
+    "konum": "40.25805561772355,28.919874114709934"
    },
    {
-    "ad": "Cadde Park Eczanesi",
+    "ad": "Mert Eczanesi",
+    "ilce": "Nilüfer",
+    "semt": "",
+    "bas": 1798349400000,
+    "bit": 1798435800000,
+    "adres": "Kurtuluş Mah. 1.(510) Sok. No:1-A/B (Görükle Göçmen Konutları Asm Karşısı ve Psikiyatri Hastanesi Yukarısı)",
+    "tel": "0224 999 52 82",
+    "konum": "40.2178453,28.825136"
+   },
+   {
+    "ad": "Maksem Sağlık Eczanesi",
     "ilce": "Osmangazi",
     "semt": "",
-    "bas": 1798212600000,
-    "bit": 1798268400000,
-    "adres": "Altıparmak Mah. Altıparmak Cad. No:86/A (Garanti Bankası Yanı)",
-    "tel": "0224 223 84 19",
-    "konum": "40.1905989,29.0506411"
+    "bas": 1798349400000,
+    "bit": 1798435800000,
+    "adres": "Maksem Mah. Maksem Cad. 8.Murat Sok. No:1/2C (Heykel Ptt Yokuşu)",
+    "tel": "0224 224 31 41",
+    "konum": "40.1780741,29.0615147"
    },
    {
-    "ad": "Genç Eczanesi",
+    "ad": "Çağla Eczanesi",
     "ilce": "Osmangazi",
     "semt": "",
-    "bas": 1798212600000,
-    "bit": 1798263000000,
-    "adres": "Soğukkuyu Mah. 1.Hürriyet Cad. No:36/B (Hürriyet Askeri Lojmanları Yanı)",
-    "tel": "0224 502 78 05",
-    "konum": "40.2178228,29.0101231"
+    "bas": 1798349400000,
+    "bit": 1798435800000,
+    "adres": "Alemdar Mah. 1.Ormanlar Yolu Cad. No:57/A (Alemdar Sağlık Ocağı ve Muhtarlığı Yanı)",
+    "tel": "0224 232 01 96",
+    "konum": "40.2082641,29.0371281"
    },
    {
-    "ad": "Yüksel Eczanesi",
+    "ad": "Ayşenur Eczanesi",
     "ilce": "Osmangazi",
     "semt": "",
-    "bas": 1798212600000,
-    "bit": 1798268400000,
-    "adres": "Kükürtlü Mah. Kükürtlü Cad. No:14/B",
-    "tel": "0224 236 52 54",
-    "konum": "40.2063837,29.022038"
+    "bas": 1798349400000,
+    "bit": 1798435800000,
+    "adres": "Hamitler Mah. 2.Coşkun Sok. No:3/A (Macera Park Yanı ve 53 Nolu Şehit Ütğm. Aykut Köroğlu Asm Karşısı)",
+    "tel": "0224 999 55 76",
+    "konum": "40.2496789,28.9836504"
    },
    {
-    "ad": "Prestij Eczanesi",
+    "ad": "Tolga Eczanesi",
     "ilce": "Osmangazi",
     "semt": "",
-    "bas": 1798212600000,
-    "bit": 1798268400000,
-    "adres": "Yunuseli Mah. Recep Tayyip Erdoğan Bulvarı No:7/D (Prestij Park Sitesi I-Blok)",
-    "tel": "0224 502 49 88",
-    "konum": "40.2395839,29.0112056"
+    "bas": 1798349400000,
+    "bit": 1798435800000,
+    "adres": "Çekirge Mah. Doburca Cad. No:43 (Çekirge Devlet Hastanesi - Doburca Yolu)",
+    "tel": "0224 239 40 62",
+    "konum": "40.1973811,29.0131143"
    },
    {
-    "ad": "Gençosman Eczanesi",
+    "ad": "Gözde Eczanesi",
     "ilce": "Osmangazi",
     "semt": "",
-    "bas": 1798212600000,
-    "bit": 1798268400000,
-    "adres": "Kemerçeşme Mah. İstanbul Yolu Cad. No:38/D (Gençosman Ptt Karşısı - Pazar Pazarı Girişi)",
-    "tel": "0224 271 15 15",
-    "konum": "40.199249,29.0628548"
+    "bas": 1798349400000,
+    "bit": 1798435800000,
+    "adres": "Küçükbalıklı Mah. Okul Cad. No:6 (Havuzlu Meydan)",
+    "tel": "0224 215 15 75",
+    "konum": "40.2161665,29.0729839"
    },
    {
-    "ad": "Geçit Ali Eczanesi",
+    "ad": "Dereli Eczanesi",
     "ilce": "Osmangazi",
     "semt": "",
-    "bas": 1798212600000,
-    "bit": 1798268400000,
-    "adres": "Geçit Mah. Sanayi Cad. Evke Plaza No:646/A (Mudanya Yolu Üzeri - Endülüs Park Avm Karşısı)",
-    "tel": "0224 243 23 73",
-    "konum": "40.262327,28.950891"
+    "bas": 1798349400000,
+    "bit": 1798435800000,
+    "adres": "Kırcaali Mah. Kayalı Sok. No:34/A (Özel Vm Medicalpark Acil Çıkışı)",
+    "tel": "0224 999 55 01",
+    "konum": "40.1934607,29.0606269"
    },
    {
-    "ad": "Berke Eczanesi",
+    "ad": "Hansa Eczanesi",
     "ilce": "Yıldırım",
     "semt": "",
-    "bas": 1798212600000,
-    "bit": 1798268400000,
-    "adres": "Yunus Emre Mah. Kırkpınar Cad. No:66/A (Devlet Su İşleri Altı - Yunus Emre Asm Yanı)",
-    "tel": "0224 363 17 17",
-    "konum": "40.2001781,29.1039694"
+    "bas": 1798349400000,
+    "bit": 1798435800000,
+    "adres": "Bağlaraltı Mah. 2.Cad. No:26B/9 (Şevket Yılmaz Hastanesi Arkası - Erikli Üstü)",
+    "tel": "0224 341 47 41",
+    "konum": "40.1804472,29.1328669"
    },
    {
-    "ad": "Pehlivan Eczanesi",
+    "ad": "Sıhhat Eczanesi",
     "ilce": "Yıldırım",
     "semt": "",
-    "bas": 1798212600000,
-    "bit": 1798268400000,
-    "adres": "Yıldırım Mah. Beyazıt Cad. No:5/C (Yıldırım Et Balık Satış Mağazası Çaprazı)",
-    "tel": "0224 364 24 16",
-    "konum": "40.1866559,29.0786188"
+    "bas": 1798349400000,
+    "bit": 1798435800000,
+    "adres": "Şükraniye Mah. 2.Selam Sok. No:4 (Şükraniye Sağlık Ocağı Batı Kapısı Yanı)",
+    "tel": "0224 361 71 24",
+    "konum": "40.1901517,29.0948117"
    },
    {
-    "ad": "Selçukbey Eczanesi",
+    "ad": "Demirkol Eczanesi",
     "ilce": "Yıldırım",
     "semt": "",
-    "bas": 1798212600000,
-    "bit": 1798268400000,
-    "adres": "Ertuğrulgazi Mah. Selçukbey Cad. No:96/A (Mesken/Siteler Arası - Özdilek Altı)",
-    "tel": "0224 366 37 69",
-    "konum": "40.1800537,29.1177499"
+    "bas": 1798349400000,
+    "bit": 1798435800000,
+    "adres": "Zümrütevler Mah. Çiçek Cad. No:179/A (Zümrütevler Aile Sağlığı Merkezi Yanı)",
+    "tel": "0224 329 41 51",
+    "konum": "40.173795,29.099232"
    },
    {
-    "ad": "Büyükorhan Eczanesi",
+    "ad": "Kardeş Eczanesi",
+    "ilce": "Yıldırım",
+    "semt": "",
+    "bas": 1798349400000,
+    "bit": 1798435800000,
+    "adres": "Arabayatağı Mah. Yakut Sok. No:62 (Devlet Malzeme Ofisi Altı)",
+    "tel": "0224 367 23 33",
+    "konum": "40.1963454,29.1279517"
+   },
+   {
+    "ad": "Yeni Orhan Eczanesi",
     "ilce": "Büyükorhan",
     "semt": "",
-    "bas": 1798214400000,
-    "bit": 1798263000000,
-    "adres": "Orhan Mah. Dr.İbrahim Öktem Cad. No:13/B",
-    "tel": "0224 841 23 70",
-    "konum": "39.7746398,28.8825165"
+    "bas": 1798387200000,
+    "bit": 1798435800000,
+    "adres": "Orhan Mah. Dr.İbrahim Öktem Cad. No:35",
+    "tel": "0506 226 03 44",
+    "konum": "39.7753387,28.881834"
    },
    {
-    "ad": "Sevinç Saral Eczanesi",
+    "ad": "Denizyıldızı Eczanesi",
     "ilce": "Gemlik",
     "semt": "",
-    "bas": 1798212600000,
-    "bit": 1798266600000,
-    "adres": "Cumhuriyet Mah. Gül Cad. No:184/B",
-    "tel": "0224 513 29 73",
-    "konum": "40.432557,29.154679"
+    "bas": 1798349400000,
+    "bit": 1798435800000,
+    "adres": "Eşref Dinçer Mah. Şehit Ömer Halisdemir Cad. No:44/B",
+    "tel": "0224 512 00 63",
+    "konum": "40.4319201,29.1718343"
    },
    {
-    "ad": "Leyla Eczanesi",
+    "ad": "Beyza Akgün Eczanesi",
+    "ilce": "Gemlik",
+    "semt": "",
+    "bas": 1798349400000,
+    "bit": 1798405200000,
+    "adres": "Demirsubaşı Mah. Şehit Gökhan Aydınlı Sok. No:1",
+    "tel": "0224 514 72 62",
+    "konum": "40.431942,29.155044"
+   },
+   {
+    "ad": "Yaşam Pınarı Eczanesi",
     "ilce": "Gürsu",
     "semt": "",
-    "bas": 1798212600000,
-    "bit": 1798268400000,
-    "adres": "İstiklal Mah. Fatih Cad. No:6/B",
-    "tel": "0224 371 97 97",
-    "konum": "40.213224,29.193762"
+    "bas": 1798351200000,
+    "bit": 1798437600000,
+    "adres": "Kurtuluş Mah. Sinan Paşa Sok. No:1/B (35'Lik Yol Üzeri - Garanti Bankası Üst Arası)",
+    "tel": "0532 387 32 41",
+    "konum": "40.216446,29.18872"
    },
    {
     "ad": "Ulaş Eczanesi",
     "ilce": "Harmancık",
     "semt": "",
-    "bas": 1798210800000,
-    "bit": 1798263000000,
+    "bas": 1798349400000,
+    "bit": 1798435800000,
     "adres": "Merkez Mah. Fevzi Paşa Cad. No:9/A",
     "tel": "0224 881 22 72",
     "konum": "39.6791425,29.1549664"
    },
    {
-    "ad": "Eslem Eczanesi",
+    "ad": "Demirel Eczanesi",
     "ilce": "İnegöl",
     "semt": "",
-    "bas": 1798210800000,
-    "bit": 1798270200000,
-    "adres": "Osmaniye Mah. Ahmet Akyollu Cad. No:41/B (Aydın Mutfak Yanı)",
-    "tel": "0539 730 70 12",
-    "konum": "40.08341,29.51066"
+    "bas": 1798349400000,
+    "bit": 1798435800000,
+    "adres": "Cuma Mah. Kasım Efendi Cad. No:24/A",
+    "tel": "0224 713 09 90",
+    "konum": "40.076587,29.512669"
    },
    {
-    "ad": "Yeni Eczanesi",
+    "ad": "Hazer Eczanesi",
+    "ilce": "İnegöl",
+    "semt": "",
+    "bas": 1798349400000,
+    "bit": 1798408800000,
+    "adres": "Mahmudiye Mah. Kasım Efendi Cad. No:232/A (Mahmudiye Mah. Muhtarlığı Karşısı)",
+    "tel": "0224 715 63 00",
+    "konum": "40.06813,29.51746"
+   },
+   {
+    "ad": "Sevim Eczanesi",
+    "ilce": "İnegöl",
+    "semt": "",
+    "bas": 1798349400000,
+    "bit": 1798408800000,
+    "adres": "Osmaniye Mah. 6 Eylül Cad. No:12/A (Grand Mavi Düğün Salonu Altı)",
+    "tel": "0552 829 22 16",
+    "konum": "40.088438,29.507916"
+   },
+   {
+    "ad": "Bektaş Eczanesi",
     "ilce": "İznik",
     "semt": "",
-    "bas": 1798212600000,
-    "bit": 1798263000000,
-    "adres": "Yeni Mah. Kılıçaslan Cad. No:134",
-    "tel": "0224 757 24 25",
-    "konum": "40.429211,29.722749"
+    "bas": 1798349400000,
+    "bit": 1798435800000,
+    "adres": "Beyler Mah. Kılıçaslan Cad. No:137",
+    "tel": "0224 757 50 30",
+    "konum": "40.42922,29.722948"
    },
    {
-    "ad": "Çınar Eczanesi",
+    "ad": "Işıl Eczanesi",
     "ilce": "Karacabey",
     "semt": "",
-    "bas": 1798212600000,
-    "bit": 1798266600000,
-    "adres": "Gazi Mah. Ortaokul Cad. No:43/A",
-    "tel": "0224 662 20 62",
-    "konum": "40.211564,28.361444"
+    "bas": 1798349400000,
+    "bit": 1798435800000,
+    "adres": "Runguçpaşa Mah. Park Cad. No:3/B",
+    "tel": "0224 676 60 81",
+    "konum": "40.21744,28.358747"
    },
    {
-    "ad": "İlker Eczanesi",
+    "ad": "Keles Eczanesi",
+    "ilce": "Keles",
+    "semt": "",
+    "bas": 1798318800000,
+    "bit": 1798405200000,
+    "adres": "Cuma Mah. Atatürk Cad. No:20/A",
+    "tel": "0224 861 23 63",
+    "konum": "39.9132133,29.2329712"
+   },
+   {
+    "ad": "Bera Eczanesi",
     "ilce": "Kestel",
     "semt": "",
-    "bas": 1798210800000,
-    "bit": 1798268400000,
-    "adres": "Vani Mehmet Mah. Hakim Aytekin Baysal Sok. No:9/B",
-    "tel": "0224 372 44 20",
-    "konum": "40.199286,29.213564"
+    "bas": 1798349400000,
+    "bit": 1798435800000,
+    "adres": "Ahmet Vefik Paşa Mah. Hal Cad. No:4/D (Kestel Devlet Hastanesi Acil Çıkışı)",
+    "tel": "0224 341 66 11",
+    "konum": "40.198911,29.20351"
    },
    {
-    "ad": "Kutluay Eczanesi",
+    "ad": "Doruk Eczanesi",
+    "ilce": "Nilüfer",
+    "semt": "Çalı",
+    "bas": 1798354800000,
+    "bit": 1798380000000,
+    "adres": "Çalı Mah. Bursa Cad. No:38/B (İcap Nöbetçidir)",
+    "tel": "0535 209 54 15",
+    "konum": "40.1716457,28.9211794"
+   },
+   {
+    "ad": "Arzu Eczanesi",
     "ilce": "Mudanya",
     "semt": "Güzelyalı",
-    "bas": 1798210800000,
-    "bit": 1798263000000,
-    "adres": "Güzelyalı Eğitim Mah. Lise Cad. Baysan Apt. No:25/A",
-    "tel": "0224 453 12 23",
-    "konum": "40.351212,28.928489"
+    "bas": 1798349400000,
+    "bit": 1798435800000,
+    "adres": "Güzelyalı Eğitim Mah. Lise Cad. No:25/D",
+    "tel": "0224 554 71 81",
+    "konum": "40.351569,28.928351"
    },
    {
-    "ad": "Arıman Eczanesi",
+    "ad": "Gümüş Eczanesi",
     "ilce": "Mudanya",
     "semt": "",
-    "bas": 1798210800000,
-    "bit": 1798263000000,
-    "adres": "Ömerbey Mah. Deniz Cad. C-Blok No:38C/A",
-    "tel": "0224 544 17 93",
-    "konum": "40.369687,28.890939"
+    "bas": 1798349400000,
+    "bit": 1798435800000,
+    "adres": "Ömerbey Mah. İpar Cad. No:55/B",
+    "tel": "0224 544 66 55",
+    "konum": "40.374902,28.885785"
    },
    {
-    "ad": "Sel Eczanesi",
+    "ad": "Trakyalı Eczanesi",
     "ilce": "Mustafakemalpaşa",
     "semt": "",
-    "bas": 1798212600000,
-    "bit": 1798268400000,
-    "adres": "Vıraca Mah. Bursa Cad. No:69/1-B",
-    "tel": "0224 614 13 19",
-    "konum": "40.038339,28.406553"
+    "bas": 1798349400000,
+    "bit": 1798435800000,
+    "adres": "Şeyhmüftü Mah. Balıkesir Cad. No:36/B",
+    "tel": "0224 613 97 95",
+    "konum": "40.034347,28.409353"
    },
    {
-    "ad": "Oral Eczanesi",
+    "ad": "Ezel Eczanesi",
     "ilce": "Orhaneli",
     "semt": "",
-    "bas": 1798210800000,
-    "bit": 1798263000000,
-    "adres": "İsmetpaşa Mah. Hastane Sok. No:1",
-    "tel": "0224 817 11 07",
-    "konum": "39.9075712,28.9890504"
+    "bas": 1798349400000,
+    "bit": 1798435800000,
+    "adres": "İsmet Paşa Mah. Hastane Sok. No:11",
+    "tel": "0224 817 36 37",
+    "konum": "39.9015593,28.9873508"
    },
    {
-    "ad": "Berna Eczanesi",
+    "ad": "Topçu Eczanesi",
     "ilce": "Orhangazi",
     "semt": "",
-    "bas": 1798212600000,
-    "bit": 1798266600000,
-    "adres": "Hürriyet Mah. Kulüp Sok. No:8",
-    "tel": "0224 572 53 13",
-    "konum": "40.481122,29.304612"
+    "bas": 1798349400000,
+    "bit": 1798435800000,
+    "adres": "Arapzade Mah. Tekneli Küp Fındıklı Yolu Cad. No:50/C",
+    "tel": "0224 572 44 77",
+    "konum": "40.498319,29.298394"
    },
    {
     "ad": "Demirtaş Eczanesi",
     "ilce": "Osmangazi",
     "semt": "Demirtaş",
-    "bas": 1798212600000,
-    "bit": 1798268400000,
+    "bas": 1798349400000,
+    "bit": 1798435800000,
     "adres": "Demirtaş Cumhuriyet Mah. Küçük Sanayi 3.Cad. No:67/A",
     "tel": "0555 007 74 01",
     "konum": "40.2643453,29.0966807"
    },
    {
-    "ad": "Engin Eczanesi",
+    "ad": "Koç Eczanesi",
     "ilce": "Yenişehir",
     "semt": "",
-    "bas": 1798210800000,
-    "bit": 1798261200000,
-    "adres": "Yeni Mah. Yarımağa Sok. No:33-1/A",
-    "tel": "0224 773 11 60",
-    "konum": "40.267959,29.651851"
+    "bas": 1798347600000,
+    "bit": 1798434000000,
+    "adres": "Yenigün Mah. Atatürk Cad. No:17/1",
+    "tel": "0224 773 41 89",
+    "konum": "40.267577,29.651628"
    }
   ],
-  "alindi": 1798247117847
+  "alindi": 1798357829696
  }
 }
