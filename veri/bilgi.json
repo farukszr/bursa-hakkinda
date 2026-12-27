@@ -18,23 +18,23 @@
    {
     "gun": "2026-12-29",
     "kod": 61,
-    "enYuksek": 10,
+    "enYuksek": 9,
     "enDusuk": 4
    },
    {
     "gun": "2026-12-30",
-    "kod": 80,
+    "kod": 3,
     "enYuksek": 10,
     "enDusuk": 3
    },
    {
     "gun": "2026-12-31",
-    "kod": 1,
+    "kod": 2,
     "enYuksek": 11,
     "enDusuk": 1
    }
   ],
-  "alindi": 1798357829696
+  "alindi": 1798383095491
  },
  "namaz": {
   "gun": "2026-12-27",
@@ -53,7 +53,7 @@
    ],
    [
     "İkindi",
-    "15:30"
+    "15:31"
    ],
    [
     "Akşam",
@@ -64,7 +64,7 @@
     "19:17"
    ]
   ],
-  "alindi": 1798357829696
+  "alindi": 1798383095491
  },
  "doviz": {
   "tarih": "25.12.2026",
@@ -76,7 +76,7 @@
    "euro": 0.2538499977286168,
    "sterlin": 0.2721152445243069
   },
-  "alindi": 1798357829696
+  "alindi": 1798383095491
  },
  "ilceHava": {
   "ilceler": {
@@ -86,26 +86,26 @@
    },
    "Nilüfer": {
     "simdi": 7,
-    "kod": 3
+    "kod": 61
    },
    "Yıldırım": {
     "simdi": 7,
     "kod": 61
    },
    "İnegöl": {
-    "simdi": 6,
+    "simdi": 5,
     "kod": 61
    },
    "Gemlik": {
     "simdi": 8,
-    "kod": 3
+    "kod": 61
    },
    "Mudanya": {
     "simdi": 8,
-    "kod": 3
+    "kod": 61
    },
    "Gürsu": {
-    "simdi": 8,
+    "simdi": 7,
     "kod": 61
    },
    "Kestel": {
@@ -113,20 +113,20 @@
     "kod": 61
    },
    "Mustafakemalpaşa": {
-    "simdi": 8,
+    "simdi": 7,
     "kod": 61
    },
    "Karacabey": {
-    "simdi": 8,
-    "kod": 3
+    "simdi": 7,
+    "kod": 61
    },
    "Orhangazi": {
     "simdi": 7,
-    "kod": 3
+    "kod": 61
    },
    "İznik": {
     "simdi": 8,
-    "kod": 3
+    "kod": 61
    },
    "Yenişehir": {
     "simdi": 6,
@@ -149,7 +149,7 @@
     "kod": 61
    }
   },
-  "alindi": 1798357829696
+  "alindi": 1798383095491
  },
  "video": {
   "liste": [
@@ -514,7 +514,7 @@
     "kisa": false
    }
   ],
-  "alindi": 1798335971530
+  "alindi": 1798383095491
  },
  "lig": {
   "lig": "1. Lig",
@@ -628,7 +628,7 @@
     0
    ]
   },
-  "alindi": 1798357829696
+  "alindi": 1798383095491
  },
  "deprem": {
   "liste": [
@@ -675,30 +675,10 @@
     "zaman": 1797929892000
    }
   ],
-  "alindi": 1798357829696
+  "alindi": 1798383095491
  },
  "eczane": {
   "liste": [
-   {
-    "ad": "Sezgi Eczanesi",
-    "ilce": "Nilüfer",
-    "semt": "",
-    "bas": 1798349400000,
-    "bit": 1798435800000,
-    "adres": "Altınşehir Mah. Uğur Mumcu Bulvarı No:76A/D (Taşyakan Sitesi A-Blok)",
-    "tel": "0224 413 50 75",
-    "konum": "40.2209687,28.9165338"
-   },
-   {
-    "ad": "Emre Eryılmaz Eczanesi",
-    "ilce": "Nilüfer",
-    "semt": "",
-    "bas": 1798349400000,
-    "bit": 1798435800000,
-    "adres": "İhsaniye Mah. Okul Cad. No:68/A (Cavit Çağlar Ortaokulu Altı - Şok Market Yanı)",
-    "tel": "0224 408 48 98",
-    "konum": "40.221059,28.988036"
-   },
    {
     "ad": "Merkez Nilüfer Eczanesi",
     "ilce": "Nilüfer",
@@ -750,14 +730,24 @@
     "konum": "40.2178453,28.825136"
    },
    {
-    "ad": "Maksem Sağlık Eczanesi",
-    "ilce": "Osmangazi",
+    "ad": "Sezgi Eczanesi",
+    "ilce": "Nilüfer",
     "semt": "",
     "bas": 1798349400000,
     "bit": 1798435800000,
-    "adres": "Maksem Mah. Maksem Cad. 8.Murat Sok. No:1/2C (Heykel Ptt Yokuşu)",
-    "tel": "0224 224 31 41",
-    "konum": "40.1780741,29.0615147"
+    "adres": "Altınşehir Mah. Uğur Mumcu Bulvarı No:76A/D (Taşyakan Sitesi A-Blok)",
+    "tel": "0224 413 50 75",
+    "konum": "40.2209687,28.9165338"
+   },
+   {
+    "ad": "Emre Eryılmaz Eczanesi",
+    "ilce": "Nilüfer",
+    "semt": "",
+    "bas": 1798349400000,
+    "bit": 1798435800000,
+    "adres": "İhsaniye Mah. Okul Cad. No:68/A (Cavit Çağlar Ortaokulu Altı - Şok Market Yanı)",
+    "tel": "0224 408 48 98",
+    "konum": "40.221059,28.988036"
    },
    {
     "ad": "Çağla Eczanesi",
@@ -810,14 +800,14 @@
     "konum": "40.1934607,29.0606269"
    },
    {
-    "ad": "Hansa Eczanesi",
-    "ilce": "Yıldırım",
+    "ad": "Maksem Sağlık Eczanesi",
+    "ilce": "Osmangazi",
     "semt": "",
     "bas": 1798349400000,
     "bit": 1798435800000,
-    "adres": "Bağlaraltı Mah. 2.Cad. No:26B/9 (Şevket Yılmaz Hastanesi Arkası - Erikli Üstü)",
-    "tel": "0224 341 47 41",
-    "konum": "40.1804472,29.1328669"
+    "adres": "Maksem Mah. Maksem Cad. 8.Murat Sok. No:1/2C (Heykel Ptt Yokuşu)",
+    "tel": "0224 224 31 41",
+    "konum": "40.1780741,29.0615147"
    },
    {
     "ad": "Sıhhat Eczanesi",
@@ -848,6 +838,16 @@
     "adres": "Arabayatağı Mah. Yakut Sok. No:62 (Devlet Malzeme Ofisi Altı)",
     "tel": "0224 367 23 33",
     "konum": "40.1963454,29.1279517"
+   },
+   {
+    "ad": "Hansa Eczanesi",
+    "ilce": "Yıldırım",
+    "semt": "",
+    "bas": 1798349400000,
+    "bit": 1798435800000,
+    "adres": "Bağlaraltı Mah. 2.Cad. No:26B/9 (Şevket Yılmaz Hastanesi Arkası - Erikli Üstü)",
+    "tel": "0224 341 47 41",
+    "konum": "40.1804472,29.1328669"
    },
    {
     "ad": "Yeni Orhan Eczanesi",
@@ -900,16 +900,6 @@
     "konum": "39.6791425,29.1549664"
    },
    {
-    "ad": "Demirel Eczanesi",
-    "ilce": "İnegöl",
-    "semt": "",
-    "bas": 1798349400000,
-    "bit": 1798435800000,
-    "adres": "Cuma Mah. Kasım Efendi Cad. No:24/A",
-    "tel": "0224 713 09 90",
-    "konum": "40.076587,29.512669"
-   },
-   {
     "ad": "Hazer Eczanesi",
     "ilce": "İnegöl",
     "semt": "",
@@ -928,6 +918,16 @@
     "adres": "Osmaniye Mah. 6 Eylül Cad. No:12/A (Grand Mavi Düğün Salonu Altı)",
     "tel": "0552 829 22 16",
     "konum": "40.088438,29.507916"
+   },
+   {
+    "ad": "Demirel Eczanesi",
+    "ilce": "İnegöl",
+    "semt": "",
+    "bas": 1798349400000,
+    "bit": 1798435800000,
+    "adres": "Cuma Mah. Kasım Efendi Cad. No:24/A",
+    "tel": "0224 713 09 90",
+    "konum": "40.076587,29.512669"
    },
    {
     "ad": "Bektaş Eczanesi",
@@ -968,16 +968,6 @@
     "adres": "Ahmet Vefik Paşa Mah. Hal Cad. No:4/D (Kestel Devlet Hastanesi Acil Çıkışı)",
     "tel": "0224 341 66 11",
     "konum": "40.198911,29.20351"
-   },
-   {
-    "ad": "Doruk Eczanesi",
-    "ilce": "Nilüfer",
-    "semt": "Çalı",
-    "bas": 1798354800000,
-    "bit": 1798380000000,
-    "adres": "Çalı Mah. Bursa Cad. No:38/B (İcap Nöbetçidir)",
-    "tel": "0535 209 54 15",
-    "konum": "40.1716457,28.9211794"
    },
    {
     "ad": "Arzu Eczanesi",
@@ -1050,6 +1040,6 @@
     "konum": "40.267577,29.651628"
    }
   ],
-  "alindi": 1798357829696
+  "alindi": 1798383095491
  }
 }
