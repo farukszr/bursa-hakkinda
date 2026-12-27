@@ -4,12 +4,6 @@
   "kod": 61,
   "gunler": [
    {
-    "gun": "2026-12-27",
-    "kod": 61,
-    "enYuksek": 7,
-    "enDusuk": 6
-   },
-   {
     "gun": "2026-12-28",
     "kod": 61,
     "enYuksek": 7,
@@ -17,7 +11,7 @@
    },
    {
     "gun": "2026-12-29",
-    "kod": 61,
+    "kod": 45,
     "enYuksek": 9,
     "enDusuk": 4
    },
@@ -32,12 +26,18 @@
     "kod": 3,
     "enYuksek": 11,
     "enDusuk": 1
+   },
+   {
+    "gun": "2027-01-01",
+    "kod": 2,
+    "enYuksek": 17,
+    "enDusuk": 0
    }
   ],
-  "alindi": 1798398806296
+  "alindi": 1798412785962
  },
  "namaz": {
-  "gun": "2026-12-27",
+  "gun": "2026-12-28",
   "vakitler": [
    [
     "İmsak",
@@ -61,10 +61,10 @@
    ],
    [
     "Yatsı",
-    "19:17"
+    "19:18"
    ]
   ],
-  "alindi": 1798398806296
+  "alindi": 1798412785962
  },
  "doviz": {
   "tarih": "25.12.2026",
@@ -85,7 +85,7 @@
     "kod": 61
    },
    "Nilüfer": {
-    "simdi": 7,
+    "simdi": 6,
     "kod": 61
    },
    "Yıldırım": {
@@ -97,7 +97,7 @@
     "kod": 61
    },
    "Gemlik": {
-    "simdi": 8,
+    "simdi": 9,
     "kod": 61
    },
    "Mudanya": {
@@ -137,7 +137,7 @@
     "kod": 61
    },
    "Keles": {
-    "simdi": 4,
+    "simdi": 3,
     "kod": 61
    },
    "Büyükorhan": {
@@ -146,10 +146,10 @@
    },
    "Harmancık": {
     "simdi": 4,
-    "kod": 51
+    "kod": 61
    }
   },
-  "alindi": 1798398806296
+  "alindi": 1798412785962
  },
  "video": {
   "liste": [
@@ -514,7 +514,7 @@
     "kisa": false
    }
   ],
-  "alindi": 1798398806296
+  "alindi": 1798412785962
  },
  "lig": {
   "lig": "1. Lig",
@@ -628,7 +628,7 @@
     0
    ]
   },
-  "alindi": 1798398806296
+  "alindi": 1798412785962
  },
  "deprem": {
   "liste": [
@@ -675,7 +675,7 @@
     "zaman": 1797929892000
    }
   ],
-  "alindi": 1798398806296
+  "alindi": 1798412785962
  },
  "eczane": {
   "liste": [
