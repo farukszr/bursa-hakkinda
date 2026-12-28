@@ -1,11 +1,11 @@
 {
  "hava": {
-  "simdi": 7,
-  "kod": 53,
+  "simdi": 5,
+  "kod": 3,
   "gunler": [
    {
     "gun": "2026-12-28",
-    "kod": 61,
+    "kod": 80,
     "enYuksek": 7,
     "enDusuk": 5
    },
@@ -23,18 +23,18 @@
    },
    {
     "gun": "2026-12-31",
-    "kod": 1,
-    "enYuksek": 11,
+    "kod": 2,
+    "enYuksek": 12,
     "enDusuk": 2
    },
    {
     "gun": "2027-01-01",
     "kod": 3,
-    "enYuksek": 15,
+    "enYuksek": 16,
     "enDusuk": 1
    }
   ],
-  "alindi": 1798453627508
+  "alindi": 1798491531311
  },
  "namaz": {
   "gun": "2026-12-28",
@@ -64,95 +64,191 @@
     "19:18"
    ]
   ],
-  "alindi": 1798453627508
+  "alindi": 1798491531311
  },
  "doviz": {
-  "tarih": "25.12.2026",
-  "dolar": 51.5492,
-  "euro": 55.1722,
-  "sterlin": 66.0705,
+  "tarih": "28.12.2026",
+  "dolar": 51.6504,
+  "euro": 55.1721,
+  "sterlin": 66.0506,
   "degisim": {
-   "dolar": 0.08154199801193585,
-   "euro": 0.2538499977286168,
-   "sterlin": 0.2721152445243069
+   "dolar": 0.19631730463323116,
+   "euro": -0.0001812507023357668,
+   "sterlin": -0.03011934221777146
   },
-  "alindi": 1798453627508
+  "alindi": 1798491531311
  },
  "ilceHava": {
   "ilceler": {
    "Osmangazi": {
-    "simdi": 7,
-    "kod": 53
+    "simdi": 5,
+    "kod": 3
    },
    "Nilüfer": {
-    "simdi": 8,
+    "simdi": 5,
     "kod": 3
    },
    "Yıldırım": {
-    "simdi": 8,
+    "simdi": 5,
     "kod": 3
    },
    "İnegöl": {
-    "simdi": 8,
-    "kod": 3
+    "simdi": 5,
+    "kod": 61
    },
    "Gemlik": {
-    "simdi": 9,
+    "simdi": 7,
     "kod": 3
    },
    "Mudanya": {
-    "simdi": 8,
+    "simdi": 6,
     "kod": 3
    },
    "Gürsu": {
-    "simdi": 8,
+    "simdi": 6,
     "kod": 3
    },
    "Kestel": {
-    "simdi": 8,
-    "kod": 51
+    "simdi": 6,
+    "kod": 3
    },
    "Mustafakemalpaşa": {
-    "simdi": 7,
-    "kod": 61
+    "simdi": 6,
+    "kod": 3
    },
    "Karacabey": {
-    "simdi": 8,
+    "simdi": 6,
     "kod": 3
    },
    "Orhangazi": {
-    "simdi": 8,
+    "simdi": 6,
     "kod": 3
    },
    "İznik": {
-    "simdi": 9,
-    "kod": 61
+    "simdi": 7,
+    "kod": 3
    },
    "Yenişehir": {
-    "simdi": 8,
-    "kod": 3
+    "simdi": 6,
+    "kod": 45
    },
    "Orhaneli": {
-    "simdi": 5,
-    "kod": 3
+    "simdi": 4,
+    "kod": 45
    },
    "Keles": {
-    "simdi": 3,
-    "kod": 3
+    "simdi": 1,
+    "kod": 45
    },
    "Büyükorhan": {
-    "simdi": 3,
-    "kod": 61
+    "simdi": 2,
+    "kod": 3
    },
    "Harmancık": {
-    "simdi": 5,
+    "simdi": 4,
     "kod": 3
    }
   },
-  "alindi": 1798453627508
+  "alindi": 1798491531311
  },
  "video": {
   "liste": [
+   {
+    "id": "1iG707YYHRc",
+    "baslik": "Antalya Kampımızın İlk Antrenmanı | Canlı |",
+    "kanal": "Bursaspor",
+    "hepsi": true,
+    "zaman": 1798475250000,
+    "kisa": false
+   },
+   {
+    "id": "XKHhWFFNpMA",
+    "baslik": "Küçük Bir İşin Sonu Beklenmedik Oldu!",
+    "kanal": "Olay",
+    "hepsi": false,
+    "zaman": 1798461828000,
+    "kisa": true
+   },
+   {
+    "id": "0-O5xd38pHU",
+    "baslik": "Kentsel Dönüşüm Nedeniyle Yıkımı Yapılan Bina Karayola Çöktü!",
+    "kanal": "Bursa Hakimiyet",
+    "hepsi": false,
+    "zaman": 1798460923000,
+    "kisa": true
+   },
+   {
+    "id": "h2bSyXGYL6o",
+    "baslik": "Bursaspor Bu Sahalarda Kamp Yapacak",
+    "kanal": "Olay",
+    "hepsi": false,
+    "zaman": 1798460545000,
+    "kisa": true
+   },
+   {
+    "id": "rq-XmQFZA4s",
+    "baslik": "Bayramov da Bursaspor’daki Performansından Memnun Değildir",
+    "kanal": "Bursa Hakimiyet",
+    "hepsi": false,
+    "zaman": 1798460072000,
+    "kisa": true
+   },
+   {
+    "id": "TkMMGEsV6Jk",
+    "baslik": "Bursa’da Panik Anları!",
+    "kanal": "Olay",
+    "hepsi": false,
+    "zaman": 1798459342000,
+    "kisa": true
+   },
+   {
+    "id": "1aQoV5fRqSU",
+    "baslik": "Domuz Gribi ve Covıd-19’A Karşı Uyarı!",
+    "kanal": "Bursa Hakimiyet",
+    "hepsi": false,
+    "zaman": 1798458975000,
+    "kisa": true
+   },
+   {
+    "id": "ni4rFgYdA0s",
+    "baslik": "Bursada Yeni Dönemin İlk Adımı!",
+    "kanal": "Olay",
+    "hepsi": false,
+    "zaman": 1798458878000,
+    "kisa": true
+   },
+   {
+    "id": "BACgBWCENUE",
+    "baslik": "Sokakta Yaşayan Adamın Battaniyesini Çaldılar!",
+    "kanal": "Bursa Hakimiyet",
+    "hepsi": false,
+    "zaman": 1798457875000,
+    "kisa": true
+   },
+   {
+    "id": "3AAaQHo87s4",
+    "baslik": "4 Yaşındaki Kızı için Go-Kart Aracı Yaptı!",
+    "kanal": "Bursa Hakimiyet",
+    "hepsi": false,
+    "zaman": 1798457471000,
+    "kisa": true
+   },
+   {
+    "id": "tWrOqzEx52Y",
+    "baslik": "Bursaspor’da Kritik Transfer Süreci! Kim Gitmeli, Kim Gelmeli? | Pres",
+    "kanal": "Bursa Hakimiyet",
+    "hepsi": false,
+    "zaman": 1798455956000,
+    "kisa": true
+   },
+   {
+    "id": "h6Gl2TqaIus",
+    "baslik": "Bursaspor’da Kritik Transfer Süreci! Kim Gitmeli, Kim Gelmeli? | Pres",
+    "kanal": "Bursa Hakimiyet",
+    "hepsi": false,
+    "zaman": 1798455873000,
+    "kisa": false
+   },
    {
     "id": "i-vUQXxgj6M",
     "baslik": "Bursa'da iş merkezinden yükselen dumanlar korkuttu",
@@ -282,30 +378,6 @@
     "kisa": true
    },
    {
-    "id": "pKGXGBEXWNI",
-    "baslik": "Uludağ’da telesiyej arızasında 72 kişi mahsur kaldı: 2 vatandaş halatla böyle kurtarıldı.",
-    "kanal": "Bursa Hakimiyet",
-    "hepsi": false,
-    "zaman": 1798279191000,
-    "kisa": true
-   },
-   {
-    "id": "tVhgEdNIkPk",
-    "baslik": "Uludağ’da telesiyej arızası: Mahsur kalan 72 kişiyi kurtarma çalışmaları sürüyor",
-    "kanal": "Bursa Hakimiyet",
-    "hepsi": false,
-    "zaman": 1798278746000,
-    "kisa": true
-   },
-   {
-    "id": "FOiIBUxye-A",
-    "baslik": "Bursa Uludağ'da Telesiyej Arızalandı: 72 Kişi Mahsur Kaldı!",
-    "kanal": "Bursa Hakimiyet",
-    "hepsi": false,
-    "zaman": 1798278743000,
-    "kisa": true
-   },
-   {
     "id": "dXU61WBZgj4",
     "baslik": "Bursada Trafikte Korkutan Dakikalar!",
     "kanal": "Olay",
@@ -322,84 +394,12 @@
     "kisa": true
    },
    {
-    "id": "KphjRdRgYhk",
-    "baslik": "Bursa'da Buz Tutan Göletin Üzerinde Yürüdü, Buzu Kırıp Suya Girdi!",
-    "kanal": "Bursa Hakimiyet",
-    "hepsi": false,
-    "zaman": 1798273466000,
-    "kisa": true
-   },
-   {
-    "id": "9PUvTGDy7MM",
-    "baslik": "Ece Naz Macit Soruşturmasında Yeni Detaylar Ortaya Çıktı!",
-    "kanal": "Bursa Hakimiyet",
-    "hepsi": false,
-    "zaman": 1798272510000,
-    "kisa": true
-   },
-   {
-    "id": "m-h1IJYeXh4",
-    "baslik": "Iphone Alabilmek için Böbreğini Sattı!",
-    "kanal": "Bursa Hakimiyet",
-    "hepsi": false,
-    "zaman": 1798271798000,
-    "kisa": true
-   },
-   {
-    "id": "XAE-k6d7s6A",
-    "baslik": "Bursaspor’un Listesinde Var",
-    "kanal": "Bursa Hakimiyet",
-    "hepsi": false,
-    "zaman": 1798269108000,
-    "kisa": true
-   },
-   {
     "id": "9rzJSlhGKXc",
     "baslik": "Bursa'da Emekliler Yeni Maaşlardan Ne Bekliyor",
     "kanal": "Olay",
     "hepsi": false,
     "zaman": 1798196811000,
     "kisa": true
-   },
-   {
-    "id": "qynfjeSmLcE",
-    "baslik": "Torunundan 87 Yaşındaki Dedeye Unutulmaz Sürpriz!",
-    "kanal": "Olay",
-    "hepsi": false,
-    "zaman": 1798196584000,
-    "kisa": true
-   },
-   {
-    "id": "KLhG5-v5TSs",
-    "baslik": "Bursanın O Mahallesinde Yollar Yenilendi!",
-    "kanal": "Olay",
-    "hepsi": false,
-    "zaman": 1798196073000,
-    "kisa": true
-   },
-   {
-    "id": "NwMQ-HczoaE",
-    "baslik": "Bursada Yıkım Öncesi Şaşırtan Hareket!",
-    "kanal": "Olay",
-    "hepsi": false,
-    "zaman": 1798187374000,
-    "kisa": true
-   },
-   {
-    "id": "RiE8S2CPnK8",
-    "baslik": "Bursada Bir Anda Ortalık Karıştı!",
-    "kanal": "Olay",
-    "hepsi": false,
-    "zaman": 1798186256000,
-    "kisa": true
-   },
-   {
-    "id": "1iG707YYHRc",
-    "baslik": "Antalya Kampımızın İlk Antrenmanı | Canlı |",
-    "kanal": "Bursaspor",
-    "hepsi": true,
-    "zaman": 1798032524000,
-    "kisa": false
    },
    {
     "id": "SqUt2rNigTQ",
@@ -514,7 +514,7 @@
     "kisa": false
    }
   ],
-  "alindi": 1798453627508
+  "alindi": 1798491531311
  },
  "lig": {
   "lig": "1. Lig",
@@ -628,7 +628,7 @@
     0
    ]
   },
-  "alindi": 1798453627508
+  "alindi": 1798491531311
  },
  "deprem": {
   "liste": [
@@ -675,7 +675,7 @@
     "zaman": 1797929892000
    }
   ],
-  "alindi": 1798453627508
+  "alindi": 1798491531311
  },
  "eczane": {
   "liste": [
