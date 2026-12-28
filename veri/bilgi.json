@@ -34,7 +34,7 @@
     "enDusuk": 0
    }
   ],
-  "alindi": 1798412785962
+  "alindi": 1798426092744
  },
  "namaz": {
   "gun": "2026-12-28",
@@ -64,7 +64,7 @@
     "19:18"
    ]
   ],
-  "alindi": 1798412785962
+  "alindi": 1798426092744
  },
  "doviz": {
   "tarih": "25.12.2026",
@@ -76,7 +76,7 @@
    "euro": 0.2538499977286168,
    "sterlin": 0.2721152445243069
   },
-  "alindi": 1798398806296
+  "alindi": 1798426092744
  },
  "ilceHava": {
   "ilceler": {
@@ -89,7 +89,7 @@
     "kod": 61
    },
    "Yıldırım": {
-    "simdi": 7,
+    "simdi": 6,
     "kod": 61
    },
    "İnegöl": {
@@ -97,7 +97,7 @@
     "kod": 61
    },
    "Gemlik": {
-    "simdi": 9,
+    "simdi": 8,
     "kod": 61
    },
    "Mudanya": {
@@ -106,7 +106,7 @@
    },
    "Gürsu": {
     "simdi": 7,
-    "kod": 61
+    "kod": 45
    },
    "Kestel": {
     "simdi": 7,
@@ -125,7 +125,7 @@
     "kod": 61
    },
    "İznik": {
-    "simdi": 9,
+    "simdi": 8,
     "kod": 61
    },
    "Yenişehir": {
@@ -137,19 +137,19 @@
     "kod": 61
    },
    "Keles": {
-    "simdi": 3,
-    "kod": 61
+    "simdi": 2,
+    "kod": 3
    },
    "Büyükorhan": {
     "simdi": 3,
-    "kod": 61
+    "kod": 53
    },
    "Harmancık": {
     "simdi": 4,
     "kod": 61
    }
   },
-  "alindi": 1798412785962
+  "alindi": 1798426092744
  },
  "video": {
   "liste": [
@@ -392,129 +392,9 @@
     "hepsi": false,
     "zaman": 1798110887000,
     "kisa": true
-   },
-   {
-    "id": "1iG707YYHRc",
-    "baslik": "U19 Gelişim Ligi | Bursaspor - Pendikspor | CANLI",
-    "kanal": "Bursaspor",
-    "hepsi": true,
-    "zaman": 1798032524000,
-    "kisa": false
-   },
-   {
-    "id": "SqUt2rNigTQ",
-    "baslik": "U19 Gelişim Ligi | Bursaspor - Pendikspor | CANLI",
-    "kanal": "Bursaspor",
-    "hepsi": true,
-    "zaman": 1798031239000,
-    "kisa": false
-   },
-   {
-    "id": "uRsqMOSrHgM",
-    "baslik": "Çok Çalışacağız, Devam Edeceğiz! | Ümraniyespor Maçının Hikayesi",
-    "kanal": "Bursaspor",
-    "hepsi": true,
-    "zaman": 1797865183000,
-    "kisa": false
-   },
-   {
-    "id": "IuBvl1J8Ikc",
-    "baslik": "Arkamızda Şehrinin Takımını Tutan Çok Büyük Bir Kitle Var! | Sarıyer SK Maçının Hikayesi",
-    "kanal": "Bursaspor",
-    "hepsi": true,
-    "zaman": 1797357570000,
-    "kisa": false
-   },
-   {
-    "id": "UJifDOrRlQs",
-    "baslik": "MAÇ GÜNÜ 18. Hafta Sarıyer SK 19:00 Yusuf Ziya Öniş Stadyumu TRT Spor / Bein Sports 2",
-    "kanal": "Bursaspor",
-    "hepsi": true,
-    "zaman": 1797109381000,
-    "kisa": true
-   },
-   {
-    "id": "k9tYVYC2u1Y",
-    "baslik": "İstediğimiz Yerdeyiz! | Boluspor Maçının Hikayesi!",
-    "kanal": "Bursaspor",
-    "hepsi": true,
-    "zaman": 1796837439000,
-    "kisa": false
-   },
-   {
-    "id": "oOzjtyf0vjw",
-    "baslik": "U19 Gelişim Ligi | Bursaspor - Eskişehirspor | CANLI",
-    "kanal": "Bursaspor",
-    "hepsi": true,
-    "zaman": 1796821504000,
-    "kisa": false
-   },
-   {
-    "id": "fsDiHgd4FjA",
-    "baslik": "Teknik Direktörümüz Mustafa Er Basın Mensuplarına Açıklamalarda Bulunuyor",
-    "kanal": "Bursaspor",
-    "hepsi": true,
-    "zaman": 1796389514000,
-    "kisa": false
-   },
-   {
-    "id": "c6snkdsXK3s",
-    "baslik": "Teknik Direktörümüz Mustafa Er Basın Mensuplarına Açıklamalarda Bulunuyor",
-    "kanal": "Bursaspor",
-    "hepsi": true,
-    "zaman": 1795689102000,
-    "kisa": false
-   },
-   {
-    "id": "Plz4Vl7kdcM",
-    "baslik": "Bu Taraftara Layık Şampiyonluklar! | Sivasspor Maçının Hikayesi",
-    "kanal": "Bursaspor",
-    "hepsi": true,
-    "zaman": 1795618786000,
-    "kisa": false
-   },
-   {
-    "id": "UN5K55AU7cw",
-    "baslik": "U19 Gelişim Ligi | Bursaspor - Bandırmaspor | CANLI",
-    "kanal": "Bursaspor",
-    "hepsi": true,
-    "zaman": 1795612869000,
-    "kisa": false
-   },
-   {
-    "id": "gGG-q-HtlPQ",
-    "baslik": "MAÇ GÜNÜ 15. Hafta Sivasspor 19:00 Atatürk Spor Kompleksi Matlı Stadyumu",
-    "kanal": "Bursaspor",
-    "hepsi": true,
-    "zaman": 1795295215000,
-    "kisa": true
-   },
-   {
-    "id": "qzr2YJ0lk3E",
-    "baslik": "U19 Gelişim Ligi | Bursaspor - Balıkesirspor | CANLI",
-    "kanal": "Bursaspor",
-    "hepsi": true,
-    "zaman": 1794834201000,
-    "kisa": false
-   },
-   {
-    "id": "x1HDdoCbB-c",
-    "baslik": "Lewis Baker ile",
-    "kanal": "Bursaspor",
-    "hepsi": true,
-    "zaman": 1794673794000,
-    "kisa": false
-   },
-   {
-    "id": "6WqL11uujgQ",
-    "baslik": "Her Hafta Daha İyisini Yapmak Zorundayız! | Bandırmaspor Maçının Hikayesi",
-    "kanal": "Bursaspor",
-    "hepsi": true,
-    "zaman": 1793710793000,
-    "kisa": false
    }
   ],
-  "alindi": 1798412785962
+  "alindi": 1798426092744
  },
  "lig": {
   "lig": "1. Lig",
@@ -628,7 +508,7 @@
     0
    ]
   },
-  "alindi": 1798412785962
+  "alindi": 1798426092744
  },
  "deprem": {
   "liste": [
@@ -675,39 +555,19 @@
     "zaman": 1797929892000
    }
   ],
-  "alindi": 1798412785962
+  "alindi": 1798426092744
  },
  "eczane": {
   "liste": [
    {
-    "ad": "Mert Eczanesi",
+    "ad": "Doğanköy Eczanesi",
     "ilce": "Nilüfer",
     "semt": "",
     "bas": 1798349400000,
     "bit": 1798435800000,
-    "adres": "Kurtuluş Mah. 1.(510) Sok. No:1-A/B (Görükle Göçmen Konutları Asm Karşısı ve Psikiyatri Hastanesi Yukarısı)",
-    "tel": "0224 999 52 82",
-    "konum": "40.2178453,28.825136"
-   },
-   {
-    "ad": "Sezgi Eczanesi",
-    "ilce": "Nilüfer",
-    "semt": "",
-    "bas": 1798349400000,
-    "bit": 1798435800000,
-    "adres": "Altınşehir Mah. Uğur Mumcu Bulvarı No:76A/D (Taşyakan Sitesi A-Blok)",
-    "tel": "0224 413 50 75",
-    "konum": "40.2209687,28.9165338"
-   },
-   {
-    "ad": "Emre Eryılmaz Eczanesi",
-    "ilce": "Nilüfer",
-    "semt": "",
-    "bas": 1798349400000,
-    "bit": 1798435800000,
-    "adres": "İhsaniye Mah. Okul Cad. No:68/A (Cavit Çağlar Ortaokulu Altı - Şok Market Yanı)",
-    "tel": "0224 408 48 98",
-    "konum": "40.221059,28.988036"
+    "adres": "Doğanköy Mah. Cumhuriyet Cad. No:62Ad (Şehir Hastanesi Karşısı - Doğanköy Doku Kumova Sitesi Altı)",
+    "tel": "0555 209 16 16",
+    "konum": "40.25805561772355,28.919874114709934"
    },
    {
     "ad": "Merkez Nilüfer Eczanesi",
@@ -740,14 +600,34 @@
     "konum": "40.2205097,28.9423642"
    },
    {
-    "ad": "Doğanköy Eczanesi",
+    "ad": "Mert Eczanesi",
     "ilce": "Nilüfer",
     "semt": "",
     "bas": 1798349400000,
     "bit": 1798435800000,
-    "adres": "Doğanköy Mah. Cumhuriyet Cad. No:62Ad (Şehir Hastanesi Karşısı - Doğanköy Doku Kumova Sitesi Altı)",
-    "tel": "0555 209 16 16",
-    "konum": "40.25805561772355,28.919874114709934"
+    "adres": "Kurtuluş Mah. 1.(510) Sok. No:1-A/B (Görükle Göçmen Konutları Asm Karşısı ve Psikiyatri Hastanesi Yukarısı)",
+    "tel": "0224 999 52 82",
+    "konum": "40.2178453,28.825136"
+   },
+   {
+    "ad": "Sezgi Eczanesi",
+    "ilce": "Nilüfer",
+    "semt": "",
+    "bas": 1798349400000,
+    "bit": 1798435800000,
+    "adres": "Altınşehir Mah. Uğur Mumcu Bulvarı No:76A/D (Taşyakan Sitesi A-Blok)",
+    "tel": "0224 413 50 75",
+    "konum": "40.2209687,28.9165338"
+   },
+   {
+    "ad": "Emre Eryılmaz Eczanesi",
+    "ilce": "Nilüfer",
+    "semt": "",
+    "bas": 1798349400000,
+    "bit": 1798435800000,
+    "adres": "İhsaniye Mah. Okul Cad. No:68/A (Cavit Çağlar Ortaokulu Altı - Şok Market Yanı)",
+    "tel": "0224 408 48 98",
+    "konum": "40.221059,28.988036"
    },
    {
     "ad": "Tolga Eczanesi",
@@ -780,6 +660,16 @@
     "konum": "40.1934607,29.0606269"
    },
    {
+    "ad": "Ayşenur Eczanesi",
+    "ilce": "Osmangazi",
+    "semt": "",
+    "bas": 1798349400000,
+    "bit": 1798435800000,
+    "adres": "Hamitler Mah. 2.Coşkun Sok. No:3/A (Macera Park Yanı ve 53 Nolu Şehit Ütğm. Aykut Köroğlu Asm Karşısı)",
+    "tel": "0224 999 55 76",
+    "konum": "40.2496789,28.9836504"
+   },
+   {
     "ad": "Maksem Sağlık Eczanesi",
     "ilce": "Osmangazi",
     "semt": "",
@@ -798,36 +688,6 @@
     "adres": "Alemdar Mah. 1.Ormanlar Yolu Cad. No:57/A (Alemdar Sağlık Ocağı ve Muhtarlığı Yanı)",
     "tel": "0224 232 01 96",
     "konum": "40.2082641,29.0371281"
-   },
-   {
-    "ad": "Ayşenur Eczanesi",
-    "ilce": "Osmangazi",
-    "semt": "",
-    "bas": 1798349400000,
-    "bit": 1798435800000,
-    "adres": "Hamitler Mah. 2.Coşkun Sok. No:3/A (Macera Park Yanı ve 53 Nolu Şehit Ütğm. Aykut Köroğlu Asm Karşısı)",
-    "tel": "0224 999 55 76",
-    "konum": "40.2496789,28.9836504"
-   },
-   {
-    "ad": "Kardeş Eczanesi",
-    "ilce": "Yıldırım",
-    "semt": "",
-    "bas": 1798349400000,
-    "bit": 1798435800000,
-    "adres": "Arabayatağı Mah. Yakut Sok. No:62 (Devlet Malzeme Ofisi Altı)",
-    "tel": "0224 367 23 33",
-    "konum": "40.1963454,29.1279517"
-   },
-   {
-    "ad": "Hansa Eczanesi",
-    "ilce": "Yıldırım",
-    "semt": "",
-    "bas": 1798349400000,
-    "bit": 1798435800000,
-    "adres": "Bağlaraltı Mah. 2.Cad. No:26B/9 (Şevket Yılmaz Hastanesi Arkası - Erikli Üstü)",
-    "tel": "0224 341 47 41",
-    "konum": "40.1804472,29.1328669"
    },
    {
     "ad": "Sıhhat Eczanesi",
@@ -850,6 +710,26 @@
     "konum": "40.173795,29.099232"
    },
    {
+    "ad": "Kardeş Eczanesi",
+    "ilce": "Yıldırım",
+    "semt": "",
+    "bas": 1798349400000,
+    "bit": 1798435800000,
+    "adres": "Arabayatağı Mah. Yakut Sok. No:62 (Devlet Malzeme Ofisi Altı)",
+    "tel": "0224 367 23 33",
+    "konum": "40.1963454,29.1279517"
+   },
+   {
+    "ad": "Hansa Eczanesi",
+    "ilce": "Yıldırım",
+    "semt": "",
+    "bas": 1798349400000,
+    "bit": 1798435800000,
+    "adres": "Bağlaraltı Mah. 2.Cad. No:26B/9 (Şevket Yılmaz Hastanesi Arkası - Erikli Üstü)",
+    "tel": "0224 341 47 41",
+    "konum": "40.1804472,29.1328669"
+   },
+   {
     "ad": "Yeni Orhan Eczanesi",
     "ilce": "Büyükorhan",
     "semt": "",
@@ -858,16 +738,6 @@
     "adres": "Orhan Mah. Dr.İbrahim Öktem Cad. No:35",
     "tel": "0506 226 03 44",
     "konum": "39.7753387,28.881834"
-   },
-   {
-    "ad": "Beyza Akgün Eczanesi",
-    "ilce": "Gemlik",
-    "semt": "",
-    "bas": 1798349400000,
-    "bit": 1798405200000,
-    "adres": "Demirsubaşı Mah. Şehit Gökhan Aydınlı Sok. No:1",
-    "tel": "0224 514 72 62",
-    "konum": "40.431942,29.155044"
    },
    {
     "ad": "Denizyıldızı Eczanesi",
@@ -900,16 +770,6 @@
     "konum": "39.6791425,29.1549664"
    },
    {
-    "ad": "Sevim Eczanesi",
-    "ilce": "İnegöl",
-    "semt": "",
-    "bas": 1798349400000,
-    "bit": 1798408800000,
-    "adres": "Osmaniye Mah. 6 Eylül Cad. No:12/A (Grand Mavi Düğün Salonu Altı)",
-    "tel": "0552 829 22 16",
-    "konum": "40.088438,29.507916"
-   },
-   {
     "ad": "Demirel Eczanesi",
     "ilce": "İnegöl",
     "semt": "",
@@ -918,16 +778,6 @@
     "adres": "Cuma Mah. Kasım Efendi Cad. No:24/A",
     "tel": "0224 713 09 90",
     "konum": "40.076587,29.512669"
-   },
-   {
-    "ad": "Hazer Eczanesi",
-    "ilce": "İnegöl",
-    "semt": "",
-    "bas": 1798349400000,
-    "bit": 1798408800000,
-    "adres": "Mahmudiye Mah. Kasım Efendi Cad. No:232/A (Mahmudiye Mah. Muhtarlığı Karşısı)",
-    "tel": "0224 715 63 00",
-    "konum": "40.06813,29.51746"
    },
    {
     "ad": "Bektaş Eczanesi",
@@ -948,16 +798,6 @@
     "adres": "Runguçpaşa Mah. Park Cad. No:3/B",
     "tel": "0224 676 60 81",
     "konum": "40.21744,28.358747"
-   },
-   {
-    "ad": "Keles Eczanesi",
-    "ilce": "Keles",
-    "semt": "",
-    "bas": 1798318800000,
-    "bit": 1798405200000,
-    "adres": "Cuma Mah. Atatürk Cad. No:20/A",
-    "tel": "0224 861 23 63",
-    "konum": "39.9132133,29.2329712"
    },
    {
     "ad": "Bera Eczanesi",
@@ -1040,6 +880,6 @@
     "konum": "40.267577,29.651628"
    }
   ],
-  "alindi": 1798398806296
+  "alindi": 1798426092744
  }
 }
