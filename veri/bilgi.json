@@ -4,14 +4,8 @@
   "kod": 3,
   "gunler": [
    {
-    "gun": "2026-12-28",
-    "kod": 80,
-    "enYuksek": 7,
-    "enDusuk": 5
-   },
-   {
     "gun": "2026-12-29",
-    "kod": 61,
+    "kod": 80,
     "enYuksek": 9,
     "enDusuk": 4
    },
@@ -32,39 +26,45 @@
     "kod": 3,
     "enYuksek": 16,
     "enDusuk": 1
+   },
+   {
+    "gun": "2027-01-02",
+    "kod": 3,
+    "enYuksek": 18,
+    "enDusuk": 8
    }
   ],
-  "alindi": 1798491531311
+  "alindi": 1798515497655
  },
  "namaz": {
-  "gun": "2026-12-28",
+  "gun": "2026-12-29",
   "vakitler": [
    [
     "İmsak",
-    "06:37"
+    "06:38"
    ],
    [
     "Güneş",
-    "08:18"
+    "08:19"
    ],
    [
     "Öğle",
-    "13:10"
+    "13:11"
    ],
    [
     "İkindi",
-    "15:31"
+    "15:32"
    ],
    [
     "Akşam",
-    "17:52"
+    "17:53"
    ],
    [
     "Yatsı",
     "19:18"
    ]
   ],
-  "alindi": 1798491531311
+  "alindi": 1798515497655
  },
  "doviz": {
   "tarih": "28.12.2026",
@@ -76,7 +76,7 @@
    "euro": -0.0001812507023357668,
    "sterlin": -0.03011934221777146
   },
-  "alindi": 1798491531311
+  "alindi": 1798515497655
  },
  "ilceHava": {
   "ilceler": {
@@ -85,71 +85,71 @@
     "kod": 3
    },
    "Nilüfer": {
-    "simdi": 5,
+    "simdi": 4,
     "kod": 3
    },
    "Yıldırım": {
-    "simdi": 5,
+    "simdi": 4,
     "kod": 3
    },
    "İnegöl": {
-    "simdi": 5,
-    "kod": 61
+    "simdi": 4,
+    "kod": 45
    },
    "Gemlik": {
-    "simdi": 7,
+    "simdi": 5,
     "kod": 3
    },
    "Mudanya": {
-    "simdi": 6,
-    "kod": 3
+    "simdi": 5,
+    "kod": 61
    },
    "Gürsu": {
-    "simdi": 6,
+    "simdi": 5,
     "kod": 3
    },
    "Kestel": {
-    "simdi": 6,
+    "simdi": 5,
     "kod": 3
    },
    "Mustafakemalpaşa": {
-    "simdi": 6,
-    "kod": 3
+    "simdi": 3,
+    "kod": 45
    },
    "Karacabey": {
-    "simdi": 6,
-    "kod": 3
+    "simdi": 4,
+    "kod": 61
    },
    "Orhangazi": {
     "simdi": 6,
     "kod": 3
    },
    "İznik": {
-    "simdi": 7,
+    "simdi": 6,
     "kod": 3
    },
    "Yenişehir": {
-    "simdi": 6,
+    "simdi": 4,
     "kod": 45
    },
    "Orhaneli": {
-    "simdi": 4,
+    "simdi": 2,
     "kod": 45
    },
    "Keles": {
     "simdi": 1,
-    "kod": 45
+    "kod": 3
    },
    "Büyükorhan": {
-    "simdi": 2,
+    "simdi": 1,
     "kod": 3
    },
    "Harmancık": {
-    "simdi": 4,
-    "kod": 3
+    "simdi": 2,
+    "kod": 45
    }
   },
-  "alindi": 1798491531311
+  "alindi": 1798515497655
  },
  "video": {
   "liste": [
@@ -628,7 +628,7 @@
     0
    ]
   },
-  "alindi": 1798491531311
+  "alindi": 1798515497655
  },
  "deprem": {
   "liste": [
@@ -675,7 +675,7 @@
     "zaman": 1797929892000
    }
   ],
-  "alindi": 1798491531311
+  "alindi": 1798515497655
  },
  "eczane": {
   "liste": [
@@ -840,16 +840,6 @@
     "konum": "40.428978,29.155887"
    },
    {
-    "ad": "Erçek Eczanesi",
-    "ilce": "Gemlik",
-    "semt": "",
-    "bas": 1798471800000,
-    "bit": 1798491600000,
-    "adres": "Demirsubaşı Mah. Ahmet Dural Paşa Meydanı Çeşme Sok. No:7",
-    "tel": "0224 513 20 05",
-    "konum": "40.432026,29.154947"
-   },
-   {
     "ad": "Gökçe Eczanesi",
     "ilce": "Gürsu",
     "semt": "",
@@ -868,26 +858,6 @@
     "adres": "Merkez Mah. Fevzi Paşa Cad. No:11/1",
     "tel": "0224 881 22 95",
     "konum": "39.6792308,29.1551839"
-   },
-   {
-    "ad": "Ayşenur Akan Eczanesi",
-    "ilce": "İnegöl",
-    "semt": "",
-    "bas": 1798470000000,
-    "bit": 1798495200000,
-    "adres": "Mahmudiye Mah. Kasım Efendi Cad. No:185/A (Mahmudiye Mah. Muhtarlığı Yanı)",
-    "tel": "0224 713 23 31",
-    "konum": "40.06864,29.51746"
-   },
-   {
-    "ad": "Yaşam Eczanesi",
-    "ilce": "İnegöl",
-    "semt": "",
-    "bas": 1798470000000,
-    "bit": 1798495200000,
-    "adres": "Yeni Mah. Kent Cad. No:9/B Alanyurt (SGK Kavşağı)",
-    "tel": "0224 719 27 26",
-    "konum": "40.10731,29.51666"
    },
    {
     "ad": "Akan Eczanesi",
@@ -938,16 +908,6 @@
     "adres": "Ahmet Vefik Paşa Mah. Bursa Cad. No:45/2A",
     "tel": "0224 504 11 60",
     "konum": "40.198505,29.208124"
-   },
-   {
-    "ad": "Çalı Derman Eczanesi",
-    "ilce": "Nilüfer",
-    "semt": "Çalı",
-    "bas": 1798470000000,
-    "bit": 1798477200000,
-    "adres": "Çalı Mah. Bursa Cad. No:3 (İcap Nöbetçidir)",
-    "tel": "0224 482 32 18",
-    "konum": "40.1686614,28.9193624"
    },
    {
     "ad": "Güzelyalı Eczanesi",
@@ -1020,6 +980,6 @@
     "konum": "40.267959,29.651851"
    }
   ],
-  "alindi": 1798453627508
+  "alindi": 1798515497655
  }
 }
