@@ -1,19 +1,19 @@
 {
  "hava": {
-  "simdi": 9,
-  "kod": 0,
+  "simdi": 5,
+  "kod": 1,
   "gunler": [
    {
     "gun": "2026-12-31",
     "kod": 2,
-    "enYuksek": 11,
+    "enYuksek": 12,
     "enDusuk": 1
    },
    {
     "gun": "2027-01-01",
     "kod": 3,
     "enYuksek": 17,
-    "enDusuk": 1
+    "enDusuk": 2
    },
    {
     "gun": "2027-01-02",
@@ -24,17 +24,17 @@
    {
     "gun": "2027-01-03",
     "kod": 3,
-    "enYuksek": 18,
-    "enDusuk": 6
+    "enYuksek": 19,
+    "enDusuk": 7
    },
    {
     "gun": "2027-01-04",
     "kod": 61,
-    "enYuksek": 15,
-    "enDusuk": 6
+    "enYuksek": 16,
+    "enDusuk": 7
    }
   ],
-  "alindi": 1798708726760
+  "alindi": 1798737989348
  },
  "namaz": {
   "gun": "2026-12-31",
@@ -64,95 +64,207 @@
     "19:20"
    ]
   ],
-  "alindi": 1798708726760
+  "alindi": 1798737989348
  },
  "doviz": {
-  "tarih": "30.12.2026",
-  "dolar": 51.701,
-  "euro": 54.8758,
-  "sterlin": 65.8464,
+  "tarih": "31.12.2026",
+  "dolar": 51.6922,
+  "euro": 54.7361,
+  "sterlin": 65.7827,
   "degisim": {
-   "dolar": 0.04818475078420814,
-   "euro": -0.49646778943093217,
-   "sterlin": -0.5054328363621408
+   "dolar": -0.01702094737046078,
+   "euro": -0.2545748763571498,
+   "sterlin": -0.09674029255964944
   },
-  "alindi": 1798708726760
+  "alindi": 1798737989348
  },
  "ilceHava": {
   "ilceler": {
    "Osmangazi": {
-    "simdi": 9,
-    "kod": 0
+    "simdi": 5,
+    "kod": 1
    },
    "Nilüfer": {
-    "simdi": 8,
-    "kod": 0
+    "simdi": 4,
+    "kod": 1
    },
    "Yıldırım": {
-    "simdi": 9,
-    "kod": 0
+    "simdi": 4,
+    "kod": 2
    },
    "İnegöl": {
+    "simdi": 3,
+    "kod": 45
+   },
+   "Gemlik": {
+    "simdi": 5,
+    "kod": 2
+   },
+   "Mudanya": {
+    "simdi": 6,
+    "kod": 2
+   },
+   "Gürsu": {
+    "simdi": 7,
+    "kod": 2
+   },
+   "Kestel": {
+    "simdi": 5,
+    "kod": 3
+   },
+   "Mustafakemalpaşa": {
+    "simdi": 5,
+    "kod": 45
+   },
+   "Karacabey": {
     "simdi": 5,
     "kod": 0
    },
-   "Gemlik": {
-    "simdi": 10,
-    "kod": 0
-   },
-   "Mudanya": {
-    "simdi": 10,
-    "kod": 0
-   },
-   "Gürsu": {
-    "simdi": 10,
-    "kod": 0
-   },
-   "Kestel": {
-    "simdi": 9,
-    "kod": 0
-   },
-   "Mustafakemalpaşa": {
-    "simdi": 7,
-    "kod": 0
-   },
-   "Karacabey": {
-    "simdi": 7,
-    "kod": 0
-   },
    "Orhangazi": {
-    "simdi": 8,
-    "kod": 0
+    "simdi": 7,
+    "kod": 1
    },
    "İznik": {
-    "simdi": 10,
-    "kod": 0
+    "simdi": 8,
+    "kod": 1
    },
    "Yenişehir": {
     "simdi": 4,
-    "kod": 0
+    "kod": 1
    },
    "Orhaneli": {
-    "simdi": 7,
-    "kod": 0
+    "simdi": 4,
+    "kod": 1
    },
    "Keles": {
-    "simdi": 4,
-    "kod": 0
+    "simdi": 3,
+    "kod": 3
    },
    "Büyükorhan": {
-    "simdi": 6,
-    "kod": 0
+    "simdi": 4,
+    "kod": 1
    },
    "Harmancık": {
-    "simdi": 6,
-    "kod": 0
+    "simdi": 2,
+    "kod": 2
    }
   },
-  "alindi": 1798708726760
+  "alindi": 1798737989348
  },
  "video": {
   "liste": [
+   {
+    "id": "MRsTrAJKvUk",
+    "baslik": "Bursa’da 2027 yılına saatler kala yılbaşı alışverişi hareketliliği yaşandı...",
+    "kanal": "Olay",
+    "hepsi": false,
+    "zaman": 1798721358000,
+    "kisa": true
+   },
+   {
+    "id": "HfTabbf6wJM",
+    "baslik": "Uludağ’da yılbaşı öncesi tedbirler artırıldı",
+    "kanal": "Bursa Hakimiyet",
+    "hepsi": false,
+    "zaman": 1798720155000,
+    "kisa": true
+   },
+   {
+    "id": "3wVQuG_guM0",
+    "baslik": "Sokaktan Geçen Jandarma Ekipleri Faciayı Önledi!",
+    "kanal": "Olay",
+    "hepsi": false,
+    "zaman": 1798719518000,
+    "kisa": true
+   },
+   {
+    "id": "fPVPxEmNe10",
+    "baslik": "Bursa'da 1 Milyar TL Heyecanı!",
+    "kanal": "Olay",
+    "hepsi": false,
+    "zaman": 1798717153000,
+    "kisa": true
+   },
+   {
+    "id": "WGeGQSMs-jU",
+    "baslik": "Bursa’nın simge noktalarından Tarihi Abdal Meydanı’nda yılın son gününde yoğunluk yaşandı...",
+    "kanal": "Olay",
+    "hepsi": false,
+    "zaman": 1798716918000,
+    "kisa": true
+   },
+   {
+    "id": "Itz584G9CCs",
+    "baslik": "Bursada Panik Anları!",
+    "kanal": "Olay",
+    "hepsi": false,
+    "zaman": 1798716834000,
+    "kisa": true
+   },
+   {
+    "id": "bYCreAMufHA",
+    "baslik": "Uludağ’da Pes Dedirten Görüntüler!",
+    "kanal": "Olay",
+    "hepsi": false,
+    "zaman": 1798716690000,
+    "kisa": true
+   },
+   {
+    "id": "kGk1qM8VABE",
+    "baslik": "Aidatlarda Fahiş Zam Tartışması",
+    "kanal": "Bursa Hakimiyet",
+    "hepsi": false,
+    "zaman": 1798716235000,
+    "kisa": true
+   },
+   {
+    "id": "iOjppYPIArk",
+    "baslik": "Yeni Pandemi Kapıda mı?",
+    "kanal": "Bursa Hakimiyet",
+    "hepsi": false,
+    "zaman": 1798714225000,
+    "kisa": true
+   },
+   {
+    "id": "r3pdyV9K8-Q",
+    "baslik": "Erzurum'daki Kazadan Yaralı Kurtarılan Vatandaş Dehşet Anlarını Anlattı",
+    "kanal": "Bursa Hakimiyet",
+    "hepsi": false,
+    "zaman": 1798714059000,
+    "kisa": true
+   },
+   {
+    "id": "OLbyw1TOehk",
+    "baslik": "Erzurum'daki Otobüs Kazası, 3D Animasyon ile Canlandırıldı",
+    "kanal": "Bursa Hakimiyet",
+    "hepsi": false,
+    "zaman": 1798712755000,
+    "kisa": true
+   },
+   {
+    "id": "fmeGgcuxmN4",
+    "baslik": "Bursaspor’un Radarındaki İsimler Kimler? Başkan Enes Çelik ve Mustafa Er Ne Dedi?",
+    "kanal": "Bursa Hakimiyet",
+    "hepsi": false,
+    "zaman": 1798711978000,
+    "kisa": true
+   },
+   {
+    "id": "71XqUxqTPaU",
+    "baslik": "Bursaspor’un Radarındaki İsimler Kimler? Başkan Enes Çelik ve Mustafa Er Ne Dedi? | Yorumlayalım",
+    "kanal": "Bursa Hakimiyet",
+    "hepsi": false,
+    "zaman": 1798711944000,
+    "kisa": false
+   },
+   {
+    "id": "fWdSJTuZiio",
+    "baslik": "Bursa'da Kavşakta Ortalık Savaş Alanına Döndü",
+    "kanal": "Olay",
+    "hepsi": false,
+    "zaman": 1798711177000,
+    "kisa": true
+   },
    {
     "id": "a_37wz2U1Rk",
     "baslik": "Bursa'da otomobil ile motosiklet kafa kafaya çarpıştı",
@@ -234,27 +346,11 @@
     "kisa": true
    },
    {
-    "id": "H2wU4rIDkxk",
-    "baslik": "Siz 2026’dan ne öğrendiniz?",
-    "kanal": "Bursa Hakimiyet",
-    "hepsi": false,
-    "zaman": 1798627453000,
-    "kisa": true
-   },
-   {
     "id": "hZ1IhGKsxAE",
     "baslik": "Bursa’da Ekipler Harekete Geçti!",
     "kanal": "Olay",
     "hepsi": false,
     "zaman": 1798627084000,
-    "kisa": true
-   },
-   {
-    "id": "shq8LbJ-Rvw",
-    "baslik": "Giresun'un Tek Kadın Erkek Berberi!",
-    "kanal": "Bursa Hakimiyet",
-    "hepsi": false,
-    "zaman": 1798624613000,
     "kisa": true
    },
    {
@@ -282,38 +378,6 @@
     "kisa": true
    },
    {
-    "id": "wdpE2bTF_Ks",
-    "baslik": "Pendik Anadolu Lisesi Müdürü İsmail Bayram'ın Son Görüntüleri Ortaya Çıktı",
-    "kanal": "Bursa Hakimiyet",
-    "hepsi": false,
-    "zaman": 1798622512000,
-    "kisa": true
-   },
-   {
-    "id": "hyNCq7ZFNrk",
-    "baslik": "Hollywood Starlarının Islak İmzalı Fotoğraflarına Gözü Gibi Bakıyor",
-    "kanal": "Bursa Hakimiyet",
-    "hepsi": false,
-    "zaman": 1798621790000,
-    "kisa": true
-   },
-   {
-    "id": "VrQCCeUorOc",
-    "baslik": "Teknosab'da Şirket Devirlerine Rant Uyarısı!",
-    "kanal": "Bursa Hakimiyet",
-    "hepsi": false,
-    "zaman": 1798621257000,
-    "kisa": true
-   },
-   {
-    "id": "MpdF3BIFCFo",
-    "baslik": "Mohamed Salah ve Vıctor Osımhen Oyuncakları İlgi Çekiyor",
-    "kanal": "Bursa Hakimiyet",
-    "hepsi": false,
-    "zaman": 1798620626000,
-    "kisa": true
-   },
-   {
     "id": "C26KQNLvdnE",
     "baslik": "Bursa’ya Üniversite, Ücretsiz Hastane, Dev Aşevi! Cavit Çağlar’dan Dikkat Çeken Projeler!",
     "kanal": "Olay",
@@ -330,35 +394,11 @@
     "kisa": true
    },
    {
-    "id": "kMKrFJjXtzI",
-    "baslik": "Bursa’da Saldırı!",
-    "kanal": "Olay",
-    "hepsi": false,
-    "zaman": 1798618324000,
-    "kisa": true
-   },
-   {
-    "id": "Syy7Ij50H0I",
-    "baslik": "Bursa'da yağmur suyu toplanıyor, pazarların temizliğinde kullanılıyor",
-    "kanal": "Bursa Hakimiyet",
-    "hepsi": false,
-    "zaman": 1798616974000,
-    "kisa": true
-   },
-   {
     "id": "Kncj3mhub2o",
     "baslik": "Canlı Yayın | Divan Kurulu Toplantısı",
     "kanal": "Bursaspor",
     "hepsi": true,
     "zaman": 1798561996000,
-    "kisa": false
-   },
-   {
-    "id": "2yTNoQo6OSE",
-    "baslik": "Devlet eski Bakanı Cavit Çağlar’dan Bursa’ya binlerce kişinin faydalanacağı Vakıf müjdesi",
-    "kanal": "Olay",
-    "hepsi": false,
-    "zaman": 1798556422000,
     "kisa": false
    },
    {
@@ -378,52 +418,12 @@
     "kisa": false
    },
    {
-    "id": "JeC4LIRzNNQ",
-    "baslik": "Cavit Çağlar’dan sitem; ‘Bursa’ya kalıcı eser bırakmak istiyorum ama gerekli ilgiyi görmüyorum’",
-    "kanal": "Olay",
-    "hepsi": false,
-    "zaman": 1798547757000,
-    "kisa": false
-   },
-   {
-    "id": "u_4fAmR_NKE",
-    "baslik": "Mudanya’da Bir Anda Ortalık Karıştı",
-    "kanal": "Olay",
-    "hepsi": false,
-    "zaman": 1798534493000,
-    "kisa": true
-   },
-   {
-    "id": "shPCs3o-9aM",
-    "baslik": "Aynı Numarayı 15 Kez Yaptı!",
-    "kanal": "Olay",
-    "hepsi": false,
-    "zaman": 1798534086000,
-    "kisa": true
-   },
-   {
-    "id": "SpHyHFHIzeo",
-    "baslik": "Yapay Zekâ Şantajı İddiası!",
-    "kanal": "Olay",
-    "hepsi": false,
-    "zaman": 1798533975000,
-    "kisa": true
-   },
-   {
     "id": "1iG707YYHRc",
     "baslik": "Antalya Kampımızın İlk Antrenmanı | Canlı |",
     "kanal": "Bursaspor",
     "hepsi": true,
     "zaman": 1798475250000,
     "kisa": false
-   },
-   {
-    "id": "XKHhWFFNpMA",
-    "baslik": "Küçük Bir İşin Sonu Beklenmedik Oldu!",
-    "kanal": "Olay",
-    "hepsi": false,
-    "zaman": 1798461828000,
-    "kisa": true
    },
    {
     "id": "SqUt2rNigTQ",
@@ -514,7 +514,7 @@
     "kisa": true
    }
   ],
-  "alindi": 1798708726760
+  "alindi": 1798737989348
  },
  "lig": {
   "lig": "1. Lig",
@@ -628,10 +628,38 @@
     0
    ]
   },
-  "alindi": 1798708726760
+  "alindi": 1798737989348
  },
  "deprem": {
   "liste": [
+   {
+    "yer": "Gümüşpınar, Mustafakemalpaşa",
+    "il": "Bursa",
+    "buyukluk": 1,
+    "derinlik": 7.05,
+    "zaman": 1798724088000
+   },
+   {
+    "yer": "Yağmurlu, Kestel",
+    "il": "Bursa",
+    "buyukluk": 1.3,
+    "derinlik": 6.99,
+    "zaman": 1798714080000
+   },
+   {
+    "yer": "Gümüşpınar, Mustafakemalpaşa",
+    "il": "Bursa",
+    "buyukluk": 1.2,
+    "derinlik": 7,
+    "zaman": 1798712280000
+   },
+   {
+    "yer": "Çakıryenice, Büyükorhan",
+    "il": "Bursa",
+    "buyukluk": 1.1,
+    "derinlik": 7,
+    "zaman": 1798711780000
+   },
    {
     "yer": "Zaferiye, Büyükorhan",
     "il": "Bursa",
@@ -675,20 +703,10 @@
     "zaman": 1798089170000
    }
   ],
-  "alindi": 1798708726760
+  "alindi": 1798737989348
  },
  "eczane": {
   "liste": [
-   {
-    "ad": "Kurucu Eczanesi",
-    "ilce": "Nilüfer",
-    "semt": "",
-    "bas": 1798731000000,
-    "bit": 1798781400000,
-    "adres": "Ertuğrul Mah. 135.Sok. B-Blok No:6B/A (Dörtçelik Çocuk Hastanesi Arka Çıkışı - Atışkent Sitesi Altı)",
-    "tel": "0224 413 11 21",
-    "konum": "40.2176769,28.9214584"
-   },
    {
     "ad": "Görükle Cihan Eczanesi",
     "ilce": "Nilüfer",
@@ -740,6 +758,36 @@
     "konum": "40.2114707,28.998905"
    },
    {
+    "ad": "Kurucu Eczanesi",
+    "ilce": "Nilüfer",
+    "semt": "",
+    "bas": 1798731000000,
+    "bit": 1798781400000,
+    "adres": "Ertuğrul Mah. 135.Sok. B-Blok No:6B/A (Dörtçelik Çocuk Hastanesi Arka Çıkışı - Atışkent Sitesi Altı)",
+    "tel": "0224 413 11 21",
+    "konum": "40.2176769,28.9214584"
+   },
+   {
+    "ad": "Yekta Kavçın Eczanesi",
+    "ilce": "Osmangazi",
+    "semt": "",
+    "bas": 1798731000000,
+    "bit": 1798781400000,
+    "adres": "Hamitler Mah. 1.Fatih Cad. No:17/D (Hamitler Yeni Kapalı Pazar Alanı Karşısı)",
+    "tel": "0224 240 15 16",
+    "konum": "40.2499815,28.9898247"
+   },
+   {
+    "ad": "Genç Eczanesi",
+    "ilce": "Osmangazi",
+    "semt": "",
+    "bas": 1798731000000,
+    "bit": 1798781400000,
+    "adres": "Soğukkuyu Mah. 1.Hürriyet Cad. No:36/B (Hürriyet Askeri Lojmanları Yanı)",
+    "tel": "0224 502 78 05",
+    "konum": "40.2178228,29.0101231"
+   },
+   {
     "ad": "Soğanlı Koç Eczanesi",
     "ilce": "Osmangazi",
     "semt": "",
@@ -768,26 +816,6 @@
     "adres": "Bahar Mah. Nasip Sok. No:9 (Çınar Lisesi Altı - Bahar Aile Sağlığı Merkezi Karşısı)",
     "tel": "0224 272 72 85",
     "konum": "40.2031409,29.0663052"
-   },
-   {
-    "ad": "Yekta Kavçın Eczanesi",
-    "ilce": "Osmangazi",
-    "semt": "",
-    "bas": 1798731000000,
-    "bit": 1798781400000,
-    "adres": "Hamitler Mah. 1.Fatih Cad. No:17/D (Hamitler Yeni Kapalı Pazar Alanı Karşısı)",
-    "tel": "0224 240 15 16",
-    "konum": "40.2499815,28.9898247"
-   },
-   {
-    "ad": "Genç Eczanesi",
-    "ilce": "Osmangazi",
-    "semt": "",
-    "bas": 1798731000000,
-    "bit": 1798781400000,
-    "adres": "Soğukkuyu Mah. 1.Hürriyet Cad. No:36/B (Hürriyet Askeri Lojmanları Yanı)",
-    "tel": "0224 502 78 05",
-    "konum": "40.2178228,29.0101231"
    },
    {
     "ad": "Millet Filiz Eczanesi",
@@ -870,16 +898,6 @@
     "konum": "39.6791425,29.1549664"
    },
    {
-    "ad": "Ege Eczanesi",
-    "ilce": "İnegöl",
-    "semt": "",
-    "bas": 1798729200000,
-    "bit": 1798754400000,
-    "adres": "Osmaniye Mah. İstiklal Cad. No:31/A (Kıbrıs Lokantası Karşısı)",
-    "tel": "0224 712 33 73",
-    "konum": "40.080888,29.507624"
-   },
-   {
     "ad": "Ömer Eczanesi",
     "ilce": "İnegöl",
     "semt": "",
@@ -898,6 +916,16 @@
     "adres": "Kemalpaşa Mah. Dilek Sok. No:2/A",
     "tel": "0224 711 93 62",
     "konum": "40.070405,29.502004"
+   },
+   {
+    "ad": "Ege Eczanesi",
+    "ilce": "İnegöl",
+    "semt": "",
+    "bas": 1798729200000,
+    "bit": 1798754400000,
+    "adres": "Osmaniye Mah. İstiklal Cad. No:31/A (Kıbrıs Lokantası Karşısı)",
+    "tel": "0224 712 33 73",
+    "konum": "40.080888,29.507624"
    },
    {
     "ad": "Gülşah Eczanesi",
@@ -938,16 +966,6 @@
     "adres": "Ahmet Vefik Paşa Mah. Hal Cad. No:4/A-B-C",
     "tel": "0224 502 49 42",
     "konum": "40.198428,29.203367"
-   },
-   {
-    "ad": "Doruk Eczanesi",
-    "ilce": "Nilüfer",
-    "semt": "Çalı",
-    "bas": 1798729200000,
-    "bit": 1798736400000,
-    "adres": "Çalı Mah. Bursa Cad. No:38/B (İcap Nöbetçidir)",
-    "tel": "0535 209 54 15",
-    "konum": "40.1716457,28.9211794"
    },
    {
     "ad": "Şerif Deniz Eczanesi",
@@ -1020,6 +1038,6 @@
     "konum": "40.26866,29.652327"
    }
   ],
-  "alindi": 1798708726760
+  "alindi": 1798737989348
  }
 }
