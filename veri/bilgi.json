@@ -1,14 +1,8 @@
 {
  "hava": {
-  "simdi": 5,
+  "simdi": 3,
   "kod": 1,
   "gunler": [
-   {
-    "gun": "2026-12-31",
-    "kod": 2,
-    "enYuksek": 12,
-    "enDusuk": 1
-   },
    {
     "gun": "2027-01-01",
     "kod": 3,
@@ -17,31 +11,37 @@
    },
    {
     "gun": "2027-01-02",
-    "kod": 80,
+    "kod": 3,
     "enYuksek": 18,
-    "enDusuk": 7
+    "enDusuk": 8
    },
    {
     "gun": "2027-01-03",
-    "kod": 3,
+    "kod": 2,
     "enYuksek": 19,
-    "enDusuk": 7
+    "enDusuk": 6
    },
    {
     "gun": "2027-01-04",
     "kod": 61,
-    "enYuksek": 16,
+    "enYuksek": 14,
     "enDusuk": 7
+   },
+   {
+    "gun": "2027-01-05",
+    "kod": 61,
+    "enYuksek": 12,
+    "enDusuk": 5
    }
   ],
-  "alindi": 1798737989348
+  "alindi": 1798757159320
  },
  "namaz": {
-  "gun": "2026-12-31",
+  "gun": "2027-01-01",
   "vakitler": [
    [
     "İmsak",
-    "06:38"
+    "06:39"
    ],
    [
     "Güneş",
@@ -53,7 +53,7 @@
    ],
    [
     "İkindi",
-    "15:33"
+    "15:34"
    ],
    [
     "Akşam",
@@ -64,7 +64,7 @@
     "19:20"
    ]
   ],
-  "alindi": 1798737989348
+  "alindi": 1798757159320
  },
  "doviz": {
   "tarih": "31.12.2026",
@@ -76,80 +76,80 @@
    "euro": -0.2545748763571498,
    "sterlin": -0.09674029255964944
   },
-  "alindi": 1798737989348
+  "alindi": 1798757159320
  },
  "ilceHava": {
   "ilceler": {
    "Osmangazi": {
-    "simdi": 5,
+    "simdi": 3,
     "kod": 1
    },
    "Nilüfer": {
-    "simdi": 4,
-    "kod": 1
+    "simdi": 0,
+    "kod": 45
    },
    "Yıldırım": {
-    "simdi": 4,
+    "simdi": 2,
     "kod": 2
    },
    "İnegöl": {
-    "simdi": 3,
+    "simdi": 2,
     "kod": 45
    },
    "Gemlik": {
-    "simdi": 5,
+    "simdi": 3,
     "kod": 2
    },
    "Mudanya": {
-    "simdi": 6,
+    "simdi": 5,
     "kod": 2
    },
    "Gürsu": {
-    "simdi": 7,
-    "kod": 2
-   },
-   "Kestel": {
-    "simdi": 5,
+    "simdi": 6,
     "kod": 3
    },
-   "Mustafakemalpaşa": {
-    "simdi": 5,
-    "kod": 45
-   },
-   "Karacabey": {
-    "simdi": 5,
-    "kod": 0
-   },
-   "Orhangazi": {
-    "simdi": 7,
-    "kod": 1
-   },
-   "İznik": {
-    "simdi": 8,
-    "kod": 1
-   },
-   "Yenişehir": {
-    "simdi": 4,
-    "kod": 1
-   },
-   "Orhaneli": {
-    "simdi": 4,
-    "kod": 1
-   },
-   "Keles": {
+   "Kestel": {
     "simdi": 3,
     "kod": 3
    },
-   "Büyükorhan": {
+   "Mustafakemalpaşa": {
+    "simdi": 1,
+    "kod": 3
+   },
+   "Karacabey": {
     "simdi": 4,
+    "kod": 3
+   },
+   "Orhangazi": {
+    "simdi": 5,
+    "kod": 3
+   },
+   "İznik": {
+    "simdi": 8,
+    "kod": 0
+   },
+   "Yenişehir": {
+    "simdi": 2,
+    "kod": 2
+   },
+   "Orhaneli": {
+    "simdi": 2,
+    "kod": 1
+   },
+   "Keles": {
+    "simdi": 2,
+    "kod": 3
+   },
+   "Büyükorhan": {
+    "simdi": 2,
     "kod": 1
    },
    "Harmancık": {
-    "simdi": 2,
-    "kod": 2
+    "simdi": 0,
+    "kod": 1
    }
   },
-  "alindi": 1798737989348
+  "alindi": 1798757159320
  },
  "video": {
   "liste": [
@@ -514,7 +514,7 @@
     "kisa": true
    }
   ],
-  "alindi": 1798737989348
+  "alindi": 1798757159320
  },
  "lig": {
   "lig": "1. Lig",
@@ -628,7 +628,7 @@
     0
    ]
   },
-  "alindi": 1798737989348
+  "alindi": 1798757159320
  },
  "deprem": {
   "liste": [
@@ -703,7 +703,7 @@
     "zaman": 1798089170000
    }
   ],
-  "alindi": 1798737989348
+  "alindi": 1798757159320
  },
  "eczane": {
   "liste": [
@@ -858,16 +858,6 @@
     "konum": "39.7746398,28.8825165"
    },
    {
-    "ad": "Oksijen Eczanesi",
-    "ilce": "Gemlik",
-    "semt": "",
-    "bas": 1798731000000,
-    "bit": 1798750800000,
-    "adres": "Dr.Ziya Kaya Mah. Orhangazi Cad. Kılıç Apt. No:118/A (Tarım Kredi Market Yanı)",
-    "tel": "0224 502 66 28",
-    "konum": "40.427793,29.164234"
-   },
-   {
     "ad": "Elif Kara Eczanesi",
     "ilce": "Gemlik",
     "semt": "",
@@ -898,16 +888,6 @@
     "konum": "39.6791425,29.1549664"
    },
    {
-    "ad": "Ömer Eczanesi",
-    "ilce": "İnegöl",
-    "semt": "",
-    "bas": 1798729200000,
-    "bit": 1798754400000,
-    "adres": "Mesudiye Mah. Temiz Sok. No:13/A",
-    "tel": "0224 715 00 16",
-    "konum": "40.0817394,29.5330408"
-   },
-   {
     "ad": "Özgün Eczanesi",
     "ilce": "İnegöl",
     "semt": "",
@@ -916,16 +896,6 @@
     "adres": "Kemalpaşa Mah. Dilek Sok. No:2/A",
     "tel": "0224 711 93 62",
     "konum": "40.070405,29.502004"
-   },
-   {
-    "ad": "Ege Eczanesi",
-    "ilce": "İnegöl",
-    "semt": "",
-    "bas": 1798729200000,
-    "bit": 1798754400000,
-    "adres": "Osmaniye Mah. İstiklal Cad. No:31/A (Kıbrıs Lokantası Karşısı)",
-    "tel": "0224 712 33 73",
-    "konum": "40.080888,29.507624"
    },
    {
     "ad": "Gülşah Eczanesi",
@@ -1038,6 +1008,6 @@
     "konum": "40.26866,29.652327"
    }
   ],
-  "alindi": 1798737989348
+  "alindi": 1798757159320
  }
 }
