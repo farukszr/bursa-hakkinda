@@ -1,7 +1,7 @@
 {
  "hava": {
-  "simdi": 16,
-  "kod": 2,
+  "simdi": 15,
+  "kod": 0,
   "gunler": [
    {
     "gun": "2027-01-02",
@@ -11,8 +11,8 @@
    },
    {
     "gun": "2027-01-03",
-    "kod": 2,
-    "enYuksek": 19,
+    "kod": 3,
+    "enYuksek": 18,
     "enDusuk": 8
    },
    {
@@ -23,18 +23,18 @@
    },
    {
     "gun": "2027-01-05",
-    "kod": 61,
+    "kod": 80,
     "enYuksek": 14,
     "enDusuk": 5
    },
    {
     "gun": "2027-01-06",
-    "kod": 63,
-    "enYuksek": 11,
+    "kod": 61,
+    "enYuksek": 14,
     "enDusuk": 6
    }
   ],
-  "alindi": 1798901036658
+  "alindi": 1798918933088
  },
  "namaz": {
   "gun": "2027-01-02",
@@ -64,7 +64,7 @@
     "19:21"
    ]
   ],
-  "alindi": 1798901036658
+  "alindi": 1798918933088
  },
  "doviz": {
   "tarih": "31.12.2026",
@@ -76,83 +76,107 @@
    "euro": -0.2545748763571498,
    "sterlin": -0.09674029255964944
   },
-  "alindi": 1798901036658
+  "alindi": 1798918933088
  },
  "ilceHava": {
   "ilceler": {
    "Osmangazi": {
-    "simdi": 16,
-    "kod": 2
+    "simdi": 15,
+    "kod": 0
    },
    "Nilüfer": {
-    "simdi": 16,
-    "kod": 1
+    "simdi": 14,
+    "kod": 0
    },
    "Yıldırım": {
-    "simdi": 15,
-    "kod": 2
-   },
-   "İnegöl": {
-    "simdi": 15,
-    "kod": 2
-   },
-   "Gemlik": {
-    "simdi": 16,
-    "kod": 2
-   },
-   "Mudanya": {
-    "simdi": 16,
-    "kod": 3
-   },
-   "Gürsu": {
-    "simdi": 16,
-    "kod": 2
-   },
-   "Kestel": {
-    "simdi": 15,
-    "kod": 2
-   },
-   "Mustafakemalpaşa": {
-    "simdi": 16,
+    "simdi": 8,
     "kod": 1
    },
+   "İnegöl": {
+    "simdi": 11,
+    "kod": 1
+   },
+   "Gemlik": {
+    "simdi": 12,
+    "kod": 0
+   },
+   "Mudanya": {
+    "simdi": 15,
+    "kod": 1
+   },
+   "Gürsu": {
+    "simdi": 9,
+    "kod": 1
+   },
+   "Kestel": {
+    "simdi": 8,
+    "kod": 0
+   },
+   "Mustafakemalpaşa": {
+    "simdi": 15,
+    "kod": 2
+   },
    "Karacabey": {
-    "simdi": 16,
+    "simdi": 13,
     "kod": 1
    },
    "Orhangazi": {
-    "simdi": 16,
-    "kod": 1
+    "simdi": 13,
+    "kod": 0
    },
    "İznik": {
-    "simdi": 16,
-    "kod": 3
+    "simdi": 13,
+    "kod": 0
    },
    "Yenişehir": {
-    "simdi": 15,
-    "kod": 2
+    "simdi": 13,
+    "kod": 0
    },
    "Orhaneli": {
-    "simdi": 14,
+    "simdi": 10,
     "kod": 2
    },
    "Keles": {
-    "simdi": 9,
-    "kod": 3
+    "simdi": 7,
+    "kod": 2
    },
    "Büyükorhan": {
-    "simdi": 11,
+    "simdi": 9,
     "kod": 2
    },
    "Harmancık": {
-    "simdi": 12,
-    "kod": 2
+    "simdi": 8,
+    "kod": 1
    }
   },
-  "alindi": 1798901036658
+  "alindi": 1798918933088
  },
  "video": {
   "liste": [
+   {
+    "id": "0iDiR_dNwhI",
+    "baslik": "Başkanımız Enes Çelik Antalya Kampı'nda Açıklamalarda Bulunuyor",
+    "kanal": "Bursaspor",
+    "hepsi": true,
+    "zaman": 1798916200000,
+    "kisa": false
+   },
+   {
+    "id": "MKFXOsTbOvI",
+    "baslik": "Başkanımız Enes Çelik Antalya Kampı'nda Açıklamalarda Bulunuyor",
+    "kanal": "Bursaspor",
+    "hepsi": true,
+    "zaman": 1798914708000,
+    "kisa": false
+   },
+   {
+    "id": "cHq4ec2oAgA",
+    "baslik": "Başkanımız Enes Çelik Antalya Kampı'nda Açıklamalarda Bulunuyor",
+    "kanal": "Bursaspor",
+    "hepsi": true,
+    "zaman": 1798914132000,
+    "kisa": false
+   },
    {
     "id": "mJf3no3f884",
     "baslik": "Köfteci Yusuf’a Yeni Yıl Zammı: İşte 2027 Güncel Fiyat Listesi!",
@@ -488,33 +512,9 @@
     "hepsi": true,
     "zaman": 1795689102000,
     "kisa": false
-   },
-   {
-    "id": "Plz4Vl7kdcM",
-    "baslik": "Bu Taraftara Layık Şampiyonluklar! | Sivasspor Maçının Hikayesi",
-    "kanal": "Bursaspor",
-    "hepsi": true,
-    "zaman": 1795618786000,
-    "kisa": false
-   },
-   {
-    "id": "UN5K55AU7cw",
-    "baslik": "U19 Gelişim Ligi | Bursaspor - Bandırmaspor | CANLI",
-    "kanal": "Bursaspor",
-    "hepsi": true,
-    "zaman": 1795612869000,
-    "kisa": false
-   },
-   {
-    "id": "gGG-q-HtlPQ",
-    "baslik": "MAÇ GÜNÜ 15. Hafta Sivasspor 19:00 Atatürk Spor Kompleksi Matlı Stadyumu",
-    "kanal": "Bursaspor",
-    "hepsi": true,
-    "zaman": 1795295215000,
-    "kisa": true
    }
   ],
-  "alindi": 1798901036658
+  "alindi": 1798918933088
  },
  "lig": {
   "lig": "1. Lig",
@@ -628,7 +628,7 @@
     0
    ]
   },
-  "alindi": 1798901036658
+  "alindi": 1798918933088
  },
  "deprem": {
   "liste": [
@@ -675,7 +675,7 @@
     "zaman": 1798203550000
    }
   ],
-  "alindi": 1798901036658
+  "alindi": 1798918933088
  },
  "eczane": {
   "liste": [
@@ -970,16 +970,6 @@
     "konum": "40.198428,29.203367"
    },
    {
-    "ad": "Çalı Ceren Eczanesi",
-    "ilce": "Nilüfer",
-    "semt": "Çalı",
-    "bas": 1798873200000,
-    "bit": 1798909200000,
-    "adres": "Çalı Mah. 149. Sokak No:4/A (İcap Nöbetçidir)",
-    "tel": "0224 482 28 28",
-    "konum": "40.1721521,28.9203544"
-   },
-   {
     "ad": "Mutlu Eczanesi",
     "ilce": "Mudanya",
     "semt": "Güzelyalı",
@@ -1050,6 +1040,6 @@
     "konum": "40.261891,29.650179"
    }
   ],
-  "alindi": 1798901036658
+  "alindi": 1798918933088
  }
 }
